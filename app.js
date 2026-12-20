@@ -154,7 +154,7 @@ async function renderHome() {
   try {
     catalogs = await fetchCatalogs();
   } catch (err) {
-    app.innerHTML = `<div class="card">Fragen konnten nicht geladen werden (${esc(err.message)}). Starte die App lokal mit <code>node server.mjs</code>.</div>`;
+    app.innerHTML = `<div class="card">Fragen konnten nicht geladen werden (${esc(err.message)}). Bitte lade die Seite erneut.</div>`;
     return;
   }
   if (!catalogs.length) {

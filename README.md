@@ -63,10 +63,10 @@ zweimal erneut erscheinen.
 [GitHub-Workflow](.github/workflows/build.yml) prüft den Build bei
 Pull Requests und Änderungen an `main`.
 
-Für Cloudflare Pages lässt sich das Repository direkt verbinden. Die
-Einstellungen sind Produktionsbranch `main`, Build-Befehl `node build.mjs`
-und Ausgabeverzeichnis `dist`. Die vorgesehene Domain ist `lernen.agreon.de`.
-Nach dem ersten Deployment lässt sie sich unter **Custom domains** verbinden.
+Der Cloudflare Worker `lernen` bezieht Änderungen aus `main`. Cloudflare
+Workers Builds verwendet `npx wrangler deploy` im Repository-Stamm. Die
+[Wrangler-Konfiguration](wrangler.jsonc) führt den Build aus, veröffentlicht
+`dist/` und bindet [lernen.agreon.de](https://lernen.agreon.de/) an den Worker.
 
 ## Lizenz
 
