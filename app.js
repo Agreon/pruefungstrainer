@@ -360,6 +360,19 @@ function onAction() {
   }
 }
 
+function errorReportUrl({ catalog, item }) {
+  const subject = `Prüfungstrainer: Fehler bei Frage ${item.id}`;
+  const body = [
+    `Katalog: ${catalog.category} (${catalog.id})`,
+    `Fragen-ID: ${item.id}`,
+    `Frage: ${item.question}`,
+    '',
+    'Was ist dir aufgefallen?',
+    '',
+  ].join('\r\n');
+  return `mailto:huth@duck.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
 function check() {
   const cur = session.current;
   const { entry } = cur;
@@ -403,7 +416,11 @@ function check() {
     <div class="feedback ${ok ? 'ok' : 'bad'}">
       <strong>${ok ? 'Richtig!' : 'Leider falsch.'}${willRepeat ? ' <span class="small muted">Kommt in dieser Runde nochmal.</span>' : ''}</strong>
       ${item.explanation ? `<div>${esc(item.explanation)}</div>` : ''}
-      ${sources.length ? `<div class="source">Quelle: ${sources.map(esc).join(' · ')}</div>` : ''}
+      <details class="answer-details">
+        <summary>${sources.length === 1 ? 'Quelle und Fehler melden' : sources.length ? 'Quellen und Fehler melden' : 'Fehler melden'}</summary>
+        ${sources.length ? `<ul class="source-list">${sources.map((source) => `<li>${esc(source)}</li>`).join('')}</ul>` : ''}
+        <a class="btn report-link" href="${esc(errorReportUrl(entry))}">Fehler melden</a>
+      </details>
     </div>`;
   const btn = app.querySelector('#action');
   btn.hidden = false;
@@ -440,6 +457,7 @@ function renderSummary() {
 
 document.addEventListener('keydown', (e) => {
   if (!session || !session.current || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.target.closest?.('a, summary')) return;
   const cur = session.current;
   const n = Number(e.key);
   if (n >= 1 && n <= cur.options.length && !cur.answered) {
