@@ -1,0 +1,1365 @@
+{
+  "version": 1,
+  "category": "Plattentektonik, Vulkanismus und Erdbeben",
+  "description": "Übungsfragen mit Einfach- und Mehrfachauswahl. Nach der Antwort erscheinen die Erklärung und die zugehörigen Quellen.",
+  "items": [
+    {
+      "id": "endogen-001",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Plattentektonik und Krustenbewegungen",
+      "level": "Definition",
+      "question": "Wie heißt das Abtauchen einer Lithosphärenplatte unter eine andere an einer konvergierenden Grenze?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Subduktion"
+        },
+        {
+          "id": "B",
+          "text": "Epirogenese"
+        },
+        {
+          "id": "C",
+          "text": "Obduktion"
+        },
+        {
+          "id": "D",
+          "text": "Tektogenese"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei der Subduktion sinkt die dichtere Platte ab. Im Bereich der abtauchenden Platte kann ein Tiefseegraben entstehen.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Plattentektonik und Krustenbewegungen“"
+      ]
+    },
+    {
+      "id": "endogen-002",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Plattentektonik und Krustenbewegungen",
+      "level": "Definition",
+      "question": "Ozeanische Kruste wird auf den Kontinentalrand aufgeschoben. Welcher Prozess ist gemeint?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tektogenese"
+        },
+        {
+          "id": "B",
+          "text": "Orogenese"
+        },
+        {
+          "id": "C",
+          "text": "Obduktion"
+        },
+        {
+          "id": "D",
+          "text": "Epirogenese"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei der Obduktion gelangt ein Teil der ozeanischen Kruste auf die kontinentale Kruste. Die Vorlesung nennt Oman als Beispiel.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Plattentektonik und Krustenbewegungen“"
+      ]
+    },
+    {
+      "id": "endogen-003",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Plattentektonik und Krustenbewegungen",
+      "level": "Definition",
+      "question": "Wie heißt eine langsame, großräumige Krustenverbiegung, bei der die Lagerung weitgehend erhalten bleibt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Epirogenese"
+        },
+        {
+          "id": "B",
+          "text": "Taphrogenese"
+        },
+        {
+          "id": "C",
+          "text": "Orogenese"
+        },
+        {
+          "id": "D",
+          "text": "Tektogenese"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Für Epirogenese sind die räumliche Ausdehnung und die weitgehend ungestörte Lagerung entscheidend.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Plattentektonik und Krustenbewegungen“"
+      ]
+    },
+    {
+      "id": "endogen-004",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Plattentektonik und Krustenbewegungen",
+      "level": "Definition",
+      "question": "Welcher Oberbegriff umfasst die Veränderung des Krustengefüges durch Faltung, Bruch oder Überschiebung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Epirogenese"
+        },
+        {
+          "id": "B",
+          "text": "Orogenese"
+        },
+        {
+          "id": "C",
+          "text": "Tektogenese"
+        },
+        {
+          "id": "D",
+          "text": "Taphrogenese"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Tektogenese verändert Gefüge und Lagerung. Dazu gehören auch Faltungen ohne Bruch.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Plattentektonik und Krustenbewegungen“"
+      ]
+    },
+    {
+      "id": "endogen-005",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Plattentektonik und Krustenbewegungen",
+      "level": "Definition",
+      "question": "Welcher Begriff bezeichnet die Gebirgsbildung, etwa bei der Kontinentkollision im Himalaya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Epirogenese"
+        },
+        {
+          "id": "B",
+          "text": "Taphrogenese"
+        },
+        {
+          "id": "C",
+          "text": "Orogenese"
+        },
+        {
+          "id": "D",
+          "text": "Obduktion"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Orogenese fasst die Vorgänge der Gebirgsbildung zusammen. Taphrogenese bezeichnet die Grabenbildung.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Plattentektonik und Krustenbewegungen“"
+      ]
+    },
+    {
+      "id": "endogen-006",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Plattentektonik und Krustenbewegungen",
+      "level": "Definition",
+      "question": "Wie nennt man die Bildung eines tektonischen Grabens bei Dehnung der Erdkruste?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Taphrogenese"
+        },
+        {
+          "id": "B",
+          "text": "Epirogenese"
+        },
+        {
+          "id": "C",
+          "text": "Orogenese"
+        },
+        {
+          "id": "D",
+          "text": "Subduktion"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Taphrogenese bezeichnet die Grabenbildung. Ein Tiefseegraben an einer Subduktionszone hat eine andere Entstehung.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Plattentektonik und Krustenbewegungen“"
+      ]
+    },
+    {
+      "id": "endogen-007",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe zur Krustenverformung",
+      "level": "Definition",
+      "question": "Gesteinsschichten sind entlang einer Bruchfläche gegeneinander versetzt. Wie heißt diese Struktur?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Synklinale"
+        },
+        {
+          "id": "B",
+          "text": "Antiklinale"
+        },
+        {
+          "id": "C",
+          "text": "Verwerfung"
+        },
+        {
+          "id": "D",
+          "text": "Orogenese"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Versatz der Gesteinskörper kennzeichnet eine Verwerfung. Bei einer Falte bleiben die Schichten durchgehend gebogen.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Begriffe zur Krustenverformung“"
+      ]
+    },
+    {
+      "id": "endogen-008",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe zur Krustenverformung",
+      "level": "Definition",
+      "question": "Wie heißt der nach oben gewölbte Teil einer einfachen aufrechten Falte?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Verwerfung"
+        },
+        {
+          "id": "B",
+          "text": "Orogenese"
+        },
+        {
+          "id": "C",
+          "text": "Synklinale"
+        },
+        {
+          "id": "D",
+          "text": "Antiklinale"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Antiklinale bildet den Sattel. Die benachbarte Mulde heißt Synklinale.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Begriffe zur Krustenverformung“"
+      ]
+    },
+    {
+      "id": "endogen-009",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe zur Krustenverformung",
+      "level": "Definition",
+      "question": "Wie heißt die nach unten gebogene Mulde einer einfachen aufrechten Falte?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Synklinale"
+        },
+        {
+          "id": "B",
+          "text": "Verwerfung"
+        },
+        {
+          "id": "C",
+          "text": "Orogenese"
+        },
+        {
+          "id": "D",
+          "text": "Antiklinale"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Synklinale ist die Mulde, die Antiklinale der Sattel. Entscheidend ist die Lage der Schichten.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Begriffe zur Krustenverformung“"
+      ]
+    },
+    {
+      "id": "endogen-010",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteinsschmelzen",
+      "level": "Definition",
+      "question": "Wie heißt eine Gesteinsschmelze, solange sie sich im Erdinneren befindet?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vulkanismus"
+        },
+        {
+          "id": "B",
+          "text": "Lava"
+        },
+        {
+          "id": "C",
+          "text": "Magma"
+        },
+        {
+          "id": "D",
+          "text": "Plutonismus"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Magma kann innerhalb der Kruste erstarren oder als Lava die Oberfläche erreichen.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Magma, Lava und Erstarrung“"
+      ]
+    },
+    {
+      "id": "endogen-011",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteinsschmelzen",
+      "level": "Definition",
+      "question": "Eine Gesteinsschmelze fließt aus einer Spalte über die Erdoberfläche. Wie heißt das Material jetzt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Magma"
+        },
+        {
+          "id": "B",
+          "text": "Lava"
+        },
+        {
+          "id": "C",
+          "text": "Plutonismus"
+        },
+        {
+          "id": "D",
+          "text": "Vulkanismus"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Mit dem Austritt an die Erdoberfläche wird aus Magma Lava.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Magma, Lava und Erstarrung“"
+      ]
+    },
+    {
+      "id": "endogen-012",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteinsschmelzen",
+      "level": "Definition",
+      "question": "Wie heißt der Vorgang, bei dem Schmelze in die Kruste eindringt und dort erstarrt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lava"
+        },
+        {
+          "id": "B",
+          "text": "Magma"
+        },
+        {
+          "id": "C",
+          "text": "Plutonismus"
+        },
+        {
+          "id": "D",
+          "text": "Vulkanismus"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Plutonismus kühlt das Magma häufig langsam ab. So kann ein grobkörniges Gefüge wie bei Granit entstehen.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Magma, Lava und Erstarrung“"
+      ]
+    },
+    {
+      "id": "endogen-013",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteinsschmelzen",
+      "level": "Definition",
+      "question": "Welcher Prozess führt zum Austritt von Schmelze und Gasen an der Erdoberfläche?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plutonismus"
+        },
+        {
+          "id": "B",
+          "text": "Lava"
+        },
+        {
+          "id": "C",
+          "text": "Vulkanismus"
+        },
+        {
+          "id": "D",
+          "text": "Magma"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Vulkanismus umfasst ausfließende und explosionsartig auswerfende Tätigkeit. Beim Plutonismus erstarrt Magma in der Kruste.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Magma, Lava und Erstarrung“"
+      ]
+    },
+    {
+      "id": "endogen-014",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Vulkanische Begriffe und Zahlen",
+      "level": "Definition",
+      "question": "Wie heißt der Sammelbegriff für unverfestigtes vulkanisches Auswurfmaterial verschiedener Korngrößen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tephra"
+        },
+        {
+          "id": "B",
+          "text": "Lapilli"
+        },
+        {
+          "id": "C",
+          "text": "Vulkanasche"
+        },
+        {
+          "id": "D",
+          "text": "Tuff"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Tephra kann unter anderem Asche und Lapilli enthalten. Die Bezeichnung legt keine einzelne Korngröße fest.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Vulkanische Begriffe und Zahlen“"
+      ]
+    },
+    {
+      "id": "endogen-015",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Vulkanische Begriffe und Zahlen",
+      "level": "Definition",
+      "question": "Welches Gestein geht aus der Verfestigung vulkanischen Lockermaterials hervor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lapilli"
+        },
+        {
+          "id": "B",
+          "text": "Vulkanische Bomben"
+        },
+        {
+          "id": "C",
+          "text": "Vulkanasche"
+        },
+        {
+          "id": "D",
+          "text": "Tuff"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Tuff kann durch Verschweißung oder durch Diagenese entstehen. Das unverfestigte Material heißt Tephra.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Vulkanische Begriffe und Zahlen“"
+      ]
+    },
+    {
+      "id": "endogen-016",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Eruptionen und Förderprodukte",
+      "level": "Definition",
+      "question": "In welche Korngrößenklasse fallen ausgeworfene Partikel von 0,5 mm Durchmesser?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lapilli"
+        },
+        {
+          "id": "B",
+          "text": "Vulkanasche"
+        },
+        {
+          "id": "C",
+          "text": "Vulkanische Bomben"
+        },
+        {
+          "id": "D",
+          "text": "Tephra"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Vulkanasche ist kleiner als 2 mm. Sie besteht aus zerkleinertem vulkanischem Material.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Eruptionen und Förderprodukte“"
+      ]
+    },
+    {
+      "id": "endogen-017",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Eruptionen und Förderprodukte",
+      "level": "Definition",
+      "question": "Wie heißen pyroklastische Partikel mit 15 mm Durchmesser in der Korngrößeneinteilung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vulkanische Bomben"
+        },
+        {
+          "id": "B",
+          "text": "Vulkanasche"
+        },
+        {
+          "id": "C",
+          "text": "Tephra"
+        },
+        {
+          "id": "D",
+          "text": "Lapilli"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Lapilli liegen zwischen 2 und 64 mm. Kleinere Partikel zählen zur Vulkanasche.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Eruptionen und Förderprodukte“"
+      ]
+    },
+    {
+      "id": "endogen-018",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Eruptionen und Förderprodukte",
+      "level": "Definition",
+      "question": "Welche Größenklasse der vereinfachten Kurstabelle trifft auf 8 cm große, beim Auswurf noch plastische Pyroklasten zu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vulkanische Bomben"
+        },
+        {
+          "id": "B",
+          "text": "Tephra"
+        },
+        {
+          "id": "C",
+          "text": "Vulkanasche"
+        },
+        {
+          "id": "D",
+          "text": "Lapilli"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "8 cm entsprechen 80 mm. Damit ist die Grenze von 64 mm für vulkanische Bomben überschritten.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Eruptionen und Förderprodukte“"
+      ]
+    },
+    {
+      "id": "endogen-019",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Verteilung und Nachwirkungen",
+      "level": "Definition",
+      "question": "Welchen allgemeinen Begriff verwendet die Vorlesung für einen postvulkanischen Dampfaustritt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mofette"
+        },
+        {
+          "id": "B",
+          "text": "Sinterterrasse"
+        },
+        {
+          "id": "C",
+          "text": "Fumarole"
+        },
+        {
+          "id": "D",
+          "text": "Solfatare"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Fumarole ist der allgemeine Dampfaustritt. Für schwefelhaltige Ausgasungen nennt die Tabelle die speziellere Bezeichnung Solfatare.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Verteilung und Nachwirkungen“"
+      ]
+    },
+    {
+      "id": "endogen-020",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Verteilung und Nachwirkungen",
+      "level": "Definition",
+      "question": "Welcher Fachbegriff bezeichnet speziell eine schwefelhaltige vulkanische Ausgasung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fumarole"
+        },
+        {
+          "id": "B",
+          "text": "Solfatare"
+        },
+        {
+          "id": "C",
+          "text": "Sinterterrasse"
+        },
+        {
+          "id": "D",
+          "text": "Mofette"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Charakteristisch für Solfataren sind die Schwefelverbindungen. Mofetten sind kalte CO₂-Austritte.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Verteilung und Nachwirkungen“"
+      ]
+    },
+    {
+      "id": "endogen-021",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Verteilung und Nachwirkungen",
+      "level": "Definition",
+      "question": "Aus einer Öffnung in einem Vulkangebiet tritt kaltes CO₂ aus. Wie heißt diese Erscheinung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Solfatare"
+        },
+        {
+          "id": "B",
+          "text": "Mofette"
+        },
+        {
+          "id": "C",
+          "text": "Fumarole"
+        },
+        {
+          "id": "D",
+          "text": "Sinterterrasse"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Kombination aus niedriger Temperatur und Kohlendioxid kennzeichnet eine Mofette.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Verteilung und Nachwirkungen“"
+      ]
+    },
+    {
+      "id": "endogen-022",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Verteilung und Nachwirkungen",
+      "level": "Definition",
+      "question": "Welche Stufenform entsteht durch Ausfällung gelöster Stoffe aus mineralreichem Wasser?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mofette"
+        },
+        {
+          "id": "B",
+          "text": "Sinterterrasse"
+        },
+        {
+          "id": "C",
+          "text": "Solfatare"
+        },
+        {
+          "id": "D",
+          "text": "Fumarole"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "An einer Sinterterrasse lagert sich ausgefälltes Material schrittweise ab.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Verteilung und Nachwirkungen“"
+      ]
+    },
+    {
+      "id": "endogen-023",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Isostasie und Plattenbewegung",
+      "level": "Verständnis",
+      "question": "Ein mächtiger Eisschild schmilzt ab. Wie reagiert die zuvor belastete Kruste im Modell der Isostasie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sie verbleibt dauerhaft auf dem abgesenkten Niveau."
+        },
+        {
+          "id": "B",
+          "text": "Sie hebt sich durch die Entlastung."
+        },
+        {
+          "id": "C",
+          "text": "Sie gleitet als Ganzes seitlich ab."
+        },
+        {
+          "id": "D",
+          "text": "Sie sinkt tiefer in den Untergrund ein."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Eis hat die Kruste belastet. Schwindet die Last, stellt sich durch Hebung ein neues Gleichgewicht ein.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Isostasie und Plattenbewegung“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 15"
+      ]
+    },
+    {
+      "id": "endogen-024",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Plattengrenzen",
+      "level": "Verständnis",
+      "question": "Warum taucht an einer ozeanisch-kontinentalen Subduktionszone typischerweise die ozeanische Platte ab?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ihre Dichte ist geringer."
+        },
+        {
+          "id": "B",
+          "text": "Ihre Dichte ist höher."
+        },
+        {
+          "id": "C",
+          "text": "Die kontinentale Platte zieht sich an dieser Grenze auseinander."
+        },
+        {
+          "id": "D",
+          "text": "Sie bewegt sich stets schneller als die kontinentale Platte."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Dichteunterschied begünstigt das Absinken der ozeanischen Lithosphäre bei Konvergenz.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Subduktion und Reliefformen“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 30"
+      ]
+    },
+    {
+      "id": "endogen-025",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Plattengrenzen",
+      "level": "Verständnis",
+      "question": "Welche Reliefformen können an konvergierenden Plattengrenzen auftreten?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiefseegraben"
+        },
+        {
+          "id": "B",
+          "text": "Gebirgskette durch Kontinentkollision"
+        },
+        {
+          "id": "C",
+          "text": "Mittelozeanischer Spreizungsrücken"
+        },
+        {
+          "id": "D",
+          "text": "Kontinentaler Dehnungsgraben"
+        },
+        {
+          "id": "E",
+          "text": "Inselbogen"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "E"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Tiefseegräben und Inselbögen sind mit Subduktion verbunden. Bei einer Kontinentkollision können Gebirge entstehen. Spreizungsrücken gehören zu divergierenden Grenzen.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Subduktion und Reliefformen“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 30"
+      ]
+    },
+    {
+      "id": "endogen-026",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Isostasie und Plattenbewegung",
+      "level": "Verständnis",
+      "question": "Zwei ozeanische Platten driften auseinander. Welche Vorgänge passen dazu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Magma steigt im Bereich der Plattengrenze auf."
+        },
+        {
+          "id": "B",
+          "text": "Ein Tiefseegraben bildet sich durch Konvergenz."
+        },
+        {
+          "id": "C",
+          "text": "Eine Platte taucht unter die andere ab."
+        },
+        {
+          "id": "D",
+          "text": "Neue ozeanische Kruste entsteht."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "An mittelozeanischen Rücken füllt aufsteigendes Magma den Raum zwischen den auseinanderweichenden Platten.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Isostasie und Plattenbewegung“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 17"
+      ]
+    },
+    {
+      "id": "endogen-027",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Isostasie und Plattenbewegung",
+      "level": "Verständnis",
+      "question": "Zwei Platten gleiten seitlich aneinander vorbei und verhaken sich zeitweise. Was ist zu erwarten?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eine Subduktionszone mit abtauchender Platte"
+        },
+        {
+          "id": "B",
+          "text": "Eine Transformstörung mit ruckartiger Spannungsentladung"
+        },
+        {
+          "id": "C",
+          "text": "Eine Kollision mit Überschiebung beider Kontinentränder"
+        },
+        {
+          "id": "D",
+          "text": "Ein Spreizungsrücken mit Neubildung von Kruste"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die seitliche Scherbewegung kennzeichnet die Transformstörung. Lösen sich Verhakungen abrupt, entstehen Erdbeben.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Isostasie und Plattenbewegung“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 17"
+      ]
+    },
+    {
+      "id": "endogen-028",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Eigenschaften von Schmelzen",
+      "level": "Verständnis",
+      "question": "Welche Änderungen lassen eine Schmelze unter sonst gleichen Bedingungen zähflüssiger werden?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Steigende Temperatur"
+        },
+        {
+          "id": "B",
+          "text": "Steigender SiO₂-Gehalt"
+        },
+        {
+          "id": "C",
+          "text": "Sinkende Temperatur"
+        },
+        {
+          "id": "D",
+          "text": "Sinkender SiO₂-Gehalt"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Ein höherer SiO₂-Gehalt und eine Abkühlung erhöhen die Viskosität. Heiße basaltische Lava ist vergleichsweise dünnflüssig.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Magma, Lava und Erstarrung“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folien 22 und 31"
+      ]
+    },
+    {
+      "id": "endogen-029",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Eruptionen und Förderprodukte",
+      "level": "Verständnis",
+      "question": "Welches Ereignis kennzeichnet die phreatomagmatische Eruption bei der Entstehung eines Maars?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Magma kommt mit Grundwasser in Kontakt."
+        },
+        {
+          "id": "B",
+          "text": "Eine entleerte Magmakammer bricht ein."
+        },
+        {
+          "id": "C",
+          "text": "Gas entweicht beim Erstarren in der Tiefe."
+        },
+        {
+          "id": "D",
+          "text": "Lava fließt wiederholt über eine Hochfläche."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Kontakt mit Wasser ist das entscheidende Merkmal. Die Formulierung „glasreich“ aus der Tutoriumsfrage beschreibt diesen Mechanismus nicht.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Eruptionen und Förderprodukte“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 31"
+      ]
+    },
+    {
+      "id": "endogen-030",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Vulkanische Begriffe und Zahlen",
+      "level": "Verständnis",
+      "question": "Welche Angaben führt die VEI-Tabelle als Maße für den Auswurf eines Vulkanausbruchs auf?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Volumen des ausgestoßenen Materials"
+        },
+        {
+          "id": "B",
+          "text": "SiO₂-Anteil der Schmelze"
+        },
+        {
+          "id": "C",
+          "text": "Tiefe der Magmakammer"
+        },
+        {
+          "id": "D",
+          "text": "Höhe der Eruptionssäule"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Ausstoßvolumen und Säulenhöhe beschreiben die Eruption. Die zusätzlich aufgeführte Häufigkeit bezieht sich auf das Auftreten solcher Ereignisse.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Vulkanische Begriffe und Zahlen“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 31"
+      ]
+    },
+    {
+      "id": "endogen-031",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Erdbeben",
+      "level": "Verständnis",
+      "question": "Welche Zuordnungen zu Erdbebenskalen sind richtig?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mercalli – beobachtete Auswirkungen am jeweiligen Ort"
+        },
+        {
+          "id": "B",
+          "text": "Richter – Beschreibung örtlicher Gebäudeschäden"
+        },
+        {
+          "id": "C",
+          "text": "Richter – Messung anhand seismischer Wellenamplituden"
+        },
+        {
+          "id": "D",
+          "text": "Mercalli – Bestimmung aus der Wellenamplitude allein"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Richterskala gibt eine Magnitude an. Die Intensität nach Mercalli kann bei demselben Beben von Ort zu Ort variieren.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Erdbeben“"
+      ]
+    },
+    {
+      "id": "endogen-032",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Verteilung und Nachwirkungen",
+      "level": "Verständnis",
+      "question": "Warum kann im Inneren einer Platte eine Kette unterschiedlich alter Vulkane entstehen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die Platte bewegt sich über einen Hotspot hinweg."
+        },
+        {
+          "id": "B",
+          "text": "Die Platte sinkt über ihre gesamte Länge gleichmäßig ein."
+        },
+        {
+          "id": "C",
+          "text": "Die Vulkane bilden sich gleichzeitig an einer Transformstörung."
+        },
+        {
+          "id": "D",
+          "text": "Ein einzelner Krater vergrößert sich bei jedem Ausbruch."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Bewegung verlagert ältere Vulkane vom heißen Bereich weg. Über dem Hotspot können neue Vulkane entstehen, etwa auf Hawaii.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Verteilung und Nachwirkungen“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 27"
+      ]
+    },
+    {
+      "id": "endogen-033",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Magma, Lava und Erstarrung",
+      "level": "Verständnis",
+      "question": "Welche Zuordnungen von Abkühlung, Gefüge und Beispiel passen zusammen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rasche Abkühlung an der Oberfläche – grobes Gefüge – Granit"
+        },
+        {
+          "id": "B",
+          "text": "Rasche Abkühlung an der Oberfläche – feines Gefüge – Basalt"
+        },
+        {
+          "id": "C",
+          "text": "Langsame Abkühlung in der Kruste – feines Gefüge – Basalt"
+        },
+        {
+          "id": "D",
+          "text": "Langsame Abkühlung in der Kruste – grobes Gefüge – Granit"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Langsame Abkühlung lässt Kristallen mehr Zeit zum Wachsen. Rasch abgekühlte Lava bleibt häufig feinkörnig.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Magma, Lava und Erstarrung“"
+      ]
+    },
+    {
+      "id": "endogen-034",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Eruptionen und Förderprodukte",
+      "level": "Verständnis",
+      "question": "Wie unterscheiden sich Eruptionsart und Austrittsort?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eine Spalteneruption ist definitionsgemäß explosiv."
+        },
+        {
+          "id": "B",
+          "text": "Explosiv beschreibt explosionsartigen Auswurf."
+        },
+        {
+          "id": "C",
+          "text": "Eine Zentraleruption ist definitionsgemäß effusiv."
+        },
+        {
+          "id": "D",
+          "text": "Effusiv beschreibt das Ausfließen von Lava."
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Zentral- und Spalteneruption bezeichnen die Geometrie der Austrittsstelle. Effusiv und explosiv beschreiben den Ablauf.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Eruptionen und Förderprodukte“"
+      ]
+    },
+    {
+      "id": "endogen-035",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Eruptionen und Förderprodukte",
+      "level": "Verständnis",
+      "question": "Welche Vulkanform ist durch wechselnde Schichten aus Lava und Asche gekennzeichnet?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Maar"
+        },
+        {
+          "id": "B",
+          "text": "Stratovulkan"
+        },
+        {
+          "id": "C",
+          "text": "Plateaubasalt"
+        },
+        {
+          "id": "D",
+          "text": "Caldera"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Stratovulkan wechseln sich Ablagerungen explosiver Ausbrüche und Lavaergüsse ab. Plateaubasalte entstehen aus wiederholten Lavaergüssen.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Eruptionen und Förderprodukte“"
+      ]
+    },
+    {
+      "id": "endogen-036",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Erdbeben",
+      "level": "Verständnis",
+      "question": "Welche beiden Bebenarten nennt das Tutorium nach ihrer Entstehungsursache?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hauptbeben"
+        },
+        {
+          "id": "B",
+          "text": "Einsturzbeben"
+        },
+        {
+          "id": "C",
+          "text": "Tektonische Beben"
+        },
+        {
+          "id": "D",
+          "text": "Nachbeben"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die im Tutorium gesuchten Bebenarten unterscheiden sich nach ihrer Ursache. Tektonische Beben gehen auf Spannungen in der Erdkruste zurück, Einsturzbeben auf den Einbruch von Hohlräumen.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Erdbeben“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 27"
+      ]
+    },
+    {
+      "id": "endogen-037",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Verteilung und Nachwirkungen",
+      "level": "Verständnis",
+      "question": "Welche Beispiele passen zum jeweiligen tektonischen Umfeld des Vulkanismus?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mittelozeanischer Rücken – divergierende Plattengrenze"
+        },
+        {
+          "id": "B",
+          "text": "Hawaii – Intraplattenvulkanismus über einem Hotspot"
+        },
+        {
+          "id": "C",
+          "text": "Hawaii – Kontinentkollision"
+        },
+        {
+          "id": "D",
+          "text": "Westküste Südamerikas – Subduktionsvulkanismus"
+        },
+        {
+          "id": "E",
+          "text": "Indonesischer Inselbogen – divergierende Plattengrenze"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Vulkanismus tritt an konvergierenden und divergierenden Grenzen sowie innerhalb von Platten auf. Ein Inselbogen wie in Indonesien steht mit Subduktion in Verbindung.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Verteilung und Nachwirkungen“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 27"
+      ]
+    },
+    {
+      "id": "endogen-038",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Plattentektonik und Krustenbewegungen",
+      "level": "Verständnis",
+      "question": "Was erwartet man bei der Meeresbodenspreizung mit zunehmendem Abstand vom aktiven Rücken?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die gesamte Kruste ist gleich alt."
+        },
+        {
+          "id": "B",
+          "text": "Das Alter der ozeanischen Kruste nimmt ab."
+        },
+        {
+          "id": "C",
+          "text": "Das Alter der ozeanischen Kruste nimmt zu."
+        },
+        {
+          "id": "D",
+          "text": "Die jüngste Kruste liegt unmittelbar am Tiefseegraben."
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Neue Kruste entsteht am Rücken. Mit der Plattenbewegung gelangt früher gebildete Kruste weiter nach außen.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Plattentektonik und Krustenbewegungen“"
+      ]
+    },
+    {
+      "id": "endogen-039",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Vulkanische Begriffe und Zahlen",
+      "level": "Verständnis",
+      "question": "Welche Gegenüberstellung von Maar und Caldera ist durch die Vorlesung belegt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Maar durch phreatomagmatische Eruption, Einsturzcaldera durch Einbruch über einer entleerten Magmakammer"
+        },
+        {
+          "id": "B",
+          "text": "Maar durch Einbruch über einer entleerten Magmakammer, Einsturzcaldera durch Kontakt von Lava und Meerwasser"
+        },
+        {
+          "id": "C",
+          "text": "Maar durch wiederholte effusive Lavaergüsse, Einsturzcaldera durch Aufschüttung von Asche"
+        },
+        {
+          "id": "D",
+          "text": "Maar durch plutonische Erstarrung, Einsturzcaldera durch Aufwölbung einer Lavakuppe"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Maar spielt der Kontakt von Magma mit Wasser eine zentrale Rolle. Die Vorlesung erklärt Calderen durch Einsturz oder Explosion.",
+      "source": [
+        "../lernnotizen/2026-10-23-plattentektonik-vulkanismus-und-erdbeben.md, Abschnitt „Vulkanische Begriffe und Zahlen“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 26"
+      ]
+    }
+  ],
+  "reviewItems": []
+}

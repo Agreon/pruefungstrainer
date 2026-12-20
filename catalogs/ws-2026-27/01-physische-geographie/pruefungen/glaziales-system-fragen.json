@@ -1,0 +1,2137 @@
+{
+  "version": 1,
+  "category": "Glaziales System",
+  "description": "Übungsfragen mit Einfach- und Mehrfachauswahl. Nach der Antwort erscheinen die Erklärung und die zugehörigen Quellen. Zwei ungeklärte Originalfragen bleiben außerhalb der Wertung.",
+  "items": [
+    {
+      "id": "glazial-001",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Grundbegriffe",
+      "question": "Was umfasst das glaziale System?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nur die Bewegung heutiger Gletscher."
+        },
+        {
+          "id": "B",
+          "text": "Formen und Prozesse, mit denen Gletscher die Landoberfläche gestalten."
+        },
+        {
+          "id": "C",
+          "text": "Ausschließlich die Ablagerung von Moränen."
+        },
+        {
+          "id": "D",
+          "text": "Nur die Schmelzwasserflüsse außerhalb des Eises."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Zum glazialen System gehören die Formen und Prozesse, die mit der Gestaltung der Landoberfläche durch Gletscher zusammenhängen.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Kerngedanke“",
+        "../material/Kap8 glaziales system1.pdf, S. 4"
+      ],
+      "level": "Definition"
+    },
+    {
+      "id": "glazial-002",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Grundbegriffe",
+      "question": "Welche Zuordnung von glaziofluvialen und glaziolimnischen Formen ist richtig?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Glaziofluvial: Schmelzwasserstausee. Glaziolimnisch: Gletscherschliff."
+        },
+        {
+          "id": "B",
+          "text": "Glaziofluvial: Gletscherschmelzwasser. Glaziolimnisch: Schmelzwasserstausee."
+        },
+        {
+          "id": "C",
+          "text": "Glaziofluvial: Windtransport. Glaziolimnisch: Eistransport."
+        },
+        {
+          "id": "D",
+          "text": "Beide Begriffe bezeichnen ausschließlich Ablagerungen im Gletschereis."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Glaziofluviale Formen entstehen durch Schmelzwasser. Glaziolimnische Formen gehen auf Schmelzwasserstauseen zurück.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Begriffe“",
+        "../material/Kap8 glaziales system1.pdf, S. 4"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-003",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Gletscherbildung",
+      "question": "Welche Voraussetzung ist für die Entstehung eines Gletschers entscheidend?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ein anhaltender jährlicher Schneeüberschuss."
+        },
+        {
+          "id": "B",
+          "text": "Eine sehr kalte, aber trockene Wintersaison."
+        },
+        {
+          "id": "C",
+          "text": "Hoher Schneefall bei noch höherem sommerlichem Verlust."
+        },
+        {
+          "id": "D",
+          "text": "Eine jährliche Bilanz von genau null ab dem ersten Schneefall."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Entscheidend ist, dass jährlich mehr Schnee hinzukommt als vollständig abschmilzt. Besonders kalte Winter sind laut Folien keine zwingende Voraussetzung.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Entstehung, Bewegung und Massenbilanz“",
+        "../material/Kap8 glaziales system1.pdf, S. 8",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folie 9"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-004",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gletscherbildung",
+      "question": "In welcher Reihenfolge wird frischer Schnee zu Gletschereis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gletschereis → Firn → frischer Schnee."
+        },
+        {
+          "id": "B",
+          "text": "Frischer Schnee → Firn → Gletschereis."
+        },
+        {
+          "id": "C",
+          "text": "Firn → frischer Schnee → Gletschereis."
+        },
+        {
+          "id": "D",
+          "text": "Frischer Schnee → Gletschereis → Firn."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Mehrjähriger körniger Schnee verfestigt sich zunächst zu Firn. Unter weiterer Auflast und Umkristallisation entsteht daraus Eis.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Entstehung, Bewegung und Massenbilanz“",
+        "../material/Kap8 glaziales system1.pdf, S. 9"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-005",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gletscherbewegung",
+      "question": "Woran orientiert sich die Bewegungsrichtung eines Gletschers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Allein am Gefälle des Felsbetts."
+        },
+        {
+          "id": "B",
+          "text": "Am Gefälle der Gletscheroberfläche."
+        },
+        {
+          "id": "C",
+          "text": "An der Neigung der Talflanken quer zur Gletscherzunge."
+        },
+        {
+          "id": "D",
+          "text": "Am Verlauf der klimatischen Schneegrenze."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Die Folien betonen, dass der Gletscher dem Gefälle seiner Oberfläche folgt, das vom Untergrundgefälle abweichen kann.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Entstehung, Bewegung und Massenbilanz“",
+        "../material/Kap8 glaziales system1.pdf, S. 12"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-006",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gletscherbewegung",
+      "question": "Welche Gruppe enthält ausschließlich die vier in der Vorlesung genannten Einflüsse auf die Eisbewegung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eisbeschaffenheit, Gefälle, Rauigkeit des Untergrunds und Temperatur des Eises."
+        },
+        {
+          "id": "B",
+          "text": "Eisbeschaffenheit, Gefälle, Talbreite und Windrichtung."
+        },
+        {
+          "id": "C",
+          "text": "Gesteinshärte, Eistemperatur, Gefälle und Talbreite."
+        },
+        {
+          "id": "D",
+          "text": "Rauigkeit des Untergrunds, Windrichtung, Schneefall und Hangexposition."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Das Oberflächengefälle gibt die Bewegungsrichtung vor. Temperatur und Eisbeschaffenheit beeinflussen die Verformbarkeit, die Rauigkeit die Reibung an der Basis.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Entstehung, Bewegung und Massenbilanz“",
+        "../material/Kap8 glaziales system1.pdf, S. 12"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-007",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gletscherbewegung",
+      "question": "Was geschieht mit der Schmelztemperatur von Eis, wenn der Druck zunimmt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sie steigt mit dem Druck."
+        },
+        {
+          "id": "B",
+          "text": "Sie sinkt."
+        },
+        {
+          "id": "C",
+          "text": "Sie bleibt auch bei zunehmender Eisauflast konstant."
+        },
+        {
+          "id": "D",
+          "text": "Sie steigt nur im Bereich der Gletschersohle."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Die Schmelztemperatur ist druckabhängig und sinkt mit steigender Eisauflast.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Entstehung, Bewegung und Massenbilanz“",
+        "../material/Kap8 glaziales system1.pdf, S. 12"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-008",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Massenbilanz",
+      "question": "Was bezeichnet Ablation bei der Massenbilanz eines Gletschers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die Zufuhr von Schnee und Eis."
+        },
+        {
+          "id": "B",
+          "text": "Den Verlust von Masse, etwa durch Schmelzen, Verdunstung oder Schmelzwasserabfluss."
+        },
+        {
+          "id": "C",
+          "text": "Die Umwandlung von Schnee in Firn."
+        },
+        {
+          "id": "D",
+          "text": "Die seitliche Bewegung des Eises."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Ablation umfasst Verlustgrößen des Gletschers. Die Folien nennen Abschmelzen, Verdunstung und Schmelzwässer.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Entstehung, Bewegung und Massenbilanz“",
+        "../material/Kap8 glaziales system1.pdf, S. 16"
+      ],
+      "level": "Definition"
+    },
+    {
+      "id": "glazial-009",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Massenbilanz",
+      "question": "Welche Aussage zu Nähr- und Zehrgebiet ist richtig?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Im Nährgebiet ist der Verlust größer als die Zufuhr, im Zehrgebiet ist es umgekehrt."
+        },
+        {
+          "id": "B",
+          "text": "Im Nährgebiet ist die Bilanz positiv, im Zehrgebiet übersteigt der Verlust die Zufuhr."
+        },
+        {
+          "id": "C",
+          "text": "Die Bilanz ist im Nährgebiet ausgeglichen und im Zehrgebiet positiv."
+        },
+        {
+          "id": "D",
+          "text": "Im Nährgebiet und im Zehrgebiet überwiegt jeweils der Massenverlust."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Das Nährgebiet hat eine positive Bilanz. Im Zehrgebiet überwiegen Ablation und Massenverlust.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Entstehung, Bewegung und Massenbilanz“",
+        "../material/Kap8 glaziales system1.pdf, S. 17–19",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folie 12"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-010",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gletschertypen",
+      "question": "Welche Gruppe besteht ausschließlich aus reliefübergeordneten Gletschertypen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inlandeis, Plateaugletscher und Eiskappen."
+        },
+        {
+          "id": "B",
+          "text": "Kargletscher, Talgletscher und Hängegletscher."
+        },
+        {
+          "id": "C",
+          "text": "Eiskappen, Kargletscher und Plateaugletscher."
+        },
+        {
+          "id": "D",
+          "text": "Inlandeis, Talgletscher und Kargletscher."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Bei reliefübergeordneten Gletschern bestimmt das Relief unter dem Eis die Gletscherform nicht maßgeblich.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Gletschertypen“",
+        "../material/Kap8 glaziales system1.pdf, S. 21, 24, 26"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-011",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gletschertypen",
+      "question": "Welche Beschreibung unterscheidet kalte von warmen beziehungsweise temperierten Gletschern?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kalte Gletscher sind wenig verformbar. Warme oder temperierte Gletscher können in der Tiefe fließen."
+        },
+        {
+          "id": "B",
+          "text": "Kalte Gletscher liegen am Druckschmelzpunkt, temperierte deutlich darunter."
+        },
+        {
+          "id": "C",
+          "text": "Bei kalten Gletschern verformt sich das Eis in der Tiefe leichter als bei temperierten."
+        },
+        {
+          "id": "D",
+          "text": "Die Unterscheidung erfolgt anhand der Höhenlage der Gletscherzunge."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Kalte Gletscher sind wenig verformbar. Bei warmen beziehungsweise temperierten Gletschern erfolgt Fließbewegung in der Tiefe.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Firn, Gletschertypen und Schneegrenze“",
+        "../material/Kap8 glaziales system1.pdf, S. 14"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-012",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Glazialerosion",
+      "question": "Was ist Detersion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Das Schleifen und Glätten des anstehenden Gesteins durch mitgeführten Schutt."
+        },
+        {
+          "id": "B",
+          "text": "Das Herausbrechen von Felsblöcken entlang von Klüften."
+        },
+        {
+          "id": "C",
+          "text": "Die Ablagerung fein sortierter Schmelzwassersedimente."
+        },
+        {
+          "id": "D",
+          "text": "Die Anreicherung von Schutt auf dem abschmelzenden Eis."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Mitgeführter Schutt wirkt schleifend auf den Fels. Dabei können Schrammen in Eisbewegungsrichtung entstehen.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Glazialerosion“",
+        "../material/Kap8 glaziales system1.pdf, S. 50"
+      ],
+      "level": "Definition"
+    },
+    {
+      "id": "glazial-013",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Glazialerosion",
+      "question": "Wie hängen Gletschermehl und Gletschermilch zusammen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gletschermehl ist fein zerriebenes Gestein. In Schmelzwasser transportiert, bildet es die grünlich-weiße Gletschermilch."
+        },
+        {
+          "id": "B",
+          "text": "Gletschermehl ist gefrorener Sprühnebel, Gletschermilch sein Schmelzwasser."
+        },
+        {
+          "id": "C",
+          "text": "Gletschermehl besteht aus chemisch gelöstem Kalk, Gletschermilch aus ausgefälltem Kalksinter."
+        },
+        {
+          "id": "D",
+          "text": "Gletschermehl entsteht durch das Verdichten von Firn, Gletschermilch durch dessen Auftauen."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Gestein wird im Gletscher fein aufgemahlen. Das feine Material wird als Schwebfracht im Schmelzwasser transportiert.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Glazialerosion“",
+        "../material/Kap8 glaziales system1.pdf, S. 50",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folie 17",
+        "../notizen/2026-12-17 Tutorium 4 Karst und Glaziales System.md"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-014",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Glazialerosion",
+      "question": "Wo und wodurch wirkt Detraktion vor allem?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An der Leeseite von Erhebungen, wo gelöster Blockschutt mitgenommen wird."
+        },
+        {
+          "id": "B",
+          "text": "An der Luvseite durch Schleifen mitgeführter Gesteinspartikel."
+        },
+        {
+          "id": "C",
+          "text": "Vor der Endmoräne durch den Abtransport von Sand und Kies."
+        },
+        {
+          "id": "D",
+          "text": "Auf dem Eis durch Anreicherung von Schutt bei der Ablation."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Detraktion ist Blockschutterosion an der Leeseite. Klüfte sowie Druckentlastung und Gefrieren beziehungsweise Auftauen helfen, Blöcke zu lösen.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Glazialerosion“",
+        "../material/Kap8 glaziales system1.pdf, S. 57"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-015",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Erosionsformen",
+      "question": "Wie ist ein glazialer Rundhöcker typischerweise geformt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die Luvseite ist flach geschliffen, die Leeseite steiler und kantiger."
+        },
+        {
+          "id": "B",
+          "text": "Beide Seiten sind annähernd gleich steil und gleich stark geschliffen."
+        },
+        {
+          "id": "C",
+          "text": "Die Luvseite ist steil und kantig, die Leeseite rundgeschliffen."
+        },
+        {
+          "id": "D",
+          "text": "Beide Seiten sind steil und durch Blockausbrüche geprägt."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Die Luvseite wird vorwiegend durch Detersion gerundet. An der Leeseite wirkt Detraktion.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Erosionsformen“",
+        "../material/Kap8 glaziales system1.pdf, S. 60"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-016",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Erosionsformen",
+      "question": "Was ist ein Kar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eine sessel- oder halbkesselartige Erosionsform eines Kargletschers im Gebirge."
+        },
+        {
+          "id": "B",
+          "text": "Ein langgezogener Damm aus sortiertem Schmelzwasserschutt."
+        },
+        {
+          "id": "C",
+          "text": "Ein breites Tal mit ausschließlich fluvialem V-Profil."
+        },
+        {
+          "id": "D",
+          "text": "Ein Hügel aus glazial transportiertem Lockermaterial."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Kare sind charakteristische Erosionsformen von Kargletschern. Erosion und Frostverwitterung wirken an der Ausbildung mit.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Erosionsformen“",
+        "../material/Kap8 glaziales system1.pdf, S. 65"
+      ],
+      "level": "Definition"
+    },
+    {
+      "id": "glazial-017",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Akkumulation",
+      "question": "Welche Aussage beschreibt Moränenmaterial am besten?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Es ist vom Gletscher mitgeführtes und abgelagertes Gesteinsmaterial, oft unsortiert."
+        },
+        {
+          "id": "B",
+          "text": "Es ist durch Schmelzwasser nach der Korngröße sortiert und geschichtet."
+        },
+        {
+          "id": "C",
+          "text": "Es umfasst ausschließlich den groben Blockschutt der Gletscheroberfläche."
+        },
+        {
+          "id": "D",
+          "text": "Es besteht aus der in Schmelzwasserseen abgesetzten Feinfraktion."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Moränen bestehen aus vom Gletscher transportiertem und abgelagertem Material. Der Transport im Eis sortiert die Bestandteile nicht wie fließendes Wasser.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und glazigene Ablagerungen“",
+        "../material/Kap8 glaziales system2.pdf, S. 4 und 20"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-018",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Akkumulation",
+      "question": "Was ist ein Erratikum?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ein Gestein, das im Ablagerungsgebiet nicht ansteht und durch den Transport dorthin gelangt ist."
+        },
+        {
+          "id": "B",
+          "text": "Ein aus anstehendem Fels geschliffener Rundhöcker."
+        },
+        {
+          "id": "C",
+          "text": "Ein nach Abschmelzen des Toteises freigelegter Schutthügel."
+        },
+        {
+          "id": "D",
+          "text": "Ein in einer Schmelzwasserrinne aufgeschütteter Kiesrücken."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Erratische Geschiebe stammen aus einem anderen Gesteinsgebiet. Große erratische Blöcke heißen Findlinge.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und glazigene Ablagerungen“",
+        "../material/Kap8 glaziales system2.pdf, S. 23"
+      ],
+      "level": "Definition"
+    },
+    {
+      "id": "glazial-019",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Akkumulation",
+      "question": "Wie entsteht ein Toteisloch beziehungsweise Söll?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zurückgebliebenes Toteis schmilzt unter einer Ablagerung. Das Material darüber sackt ein."
+        },
+        {
+          "id": "B",
+          "text": "Ein Kargletscher schürft eine Felsmulde hinter einer Schwelle aus."
+        },
+        {
+          "id": "C",
+          "text": "Schmelzwasser schneidet sich in eine ältere Sanderfläche ein."
+        },
+        {
+          "id": "D",
+          "text": "Ein Gletscher überformt einen Lockermaterialhügel in Fließrichtung."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Beim Abschmelzen von Toteis kann die darüberliegende Ablationsmoräne einsacken und eine rundliche bis wannenartige Form hinterlassen.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und glazigene Ablagerungen“",
+        "../material/Kap8 glaziales system2.pdf, S. 37"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-020",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Akkumulation",
+      "question": "Welche Beschreibung passt zu einem Drumlin?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ein stromlinienförmiger Hügel aus Lockermaterial, längs der Eisfließrichtung gestreckt."
+        },
+        {
+          "id": "B",
+          "text": "Eine kesselförmige Erosionsmulde im Hochgebirge."
+        },
+        {
+          "id": "C",
+          "text": "Ein U-förmiges Tal, das vom Meer überflutet wurde."
+        },
+        {
+          "id": "D",
+          "text": "Ein See, der in einem Kar zurückbleibt."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Drumlins sind stromlinienförmige Hügel aus glazigenem oder glaziofluvialem Lockermaterial.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und glazigene Ablagerungen“",
+        "../material/Kap8 glaziales system2.pdf, S. 45"
+      ],
+      "level": "Definition"
+    },
+    {
+      "id": "glazial-021",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Schmelzwasserformen",
+      "question": "Was kennzeichnet einen Sander?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eine Schmelzwasser-Schwemmfläche vor der Endmoräne, auf der Gefälle und Korngröße nach außen abnehmen."
+        },
+        {
+          "id": "B",
+          "text": "Eine unsortierte Ablagerung direkt unter der Gletschersohle."
+        },
+        {
+          "id": "C",
+          "text": "Eine Felsmulde, die durch einen Kargletscher ausgeschürft wurde."
+        },
+        {
+          "id": "D",
+          "text": "Ein von Eis eingeschlossener Schuttstreifen."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Schmelzwässer lagern Schutt im Gletschervorland ab. Sander schließen an Endmoränen an und dachen nach außen ab.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Glaziofluviale und glaziolimnische Formen“",
+        "../material/Kap8 glaziales system2.pdf, S. 65"
+      ],
+      "level": "Definition"
+    },
+    {
+      "id": "glazial-022",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Schmelzwasserformen",
+      "question": "Wie entsteht ein Os (Esker)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Als langgezogener Damm aus sortiertem und geschichtetem Material in einer subglazialen Schmelzwasserrinne."
+        },
+        {
+          "id": "B",
+          "text": "Als bogenförmiger Wall aus unsortiertem Schutt am Ende der Gletscherzunge."
+        },
+        {
+          "id": "C",
+          "text": "Durch seitliche Schmelzwasserablagerung zwischen Gletscher und Talhang."
+        },
+        {
+          "id": "D",
+          "text": "Durch Überformung eines Lockermaterialhügels beim Überfahren durch Eis."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "foliengestuetzt",
+      "explanation": "Oser sind langgezogene, häufig gewundene Dämme aus sortiertem und geschichtetem Schmelzwassermaterial.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Glaziofluviale und glaziolimnische Formen“",
+        "../material/Kap8 glaziales system2.pdf, S. 60"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-023",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Glaziale Serie",
+      "question": "Welche Folge entspricht der elfteiligen Lernfolge aus dem Tutorium vom Gebirge ins Vorland?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kar → Karschwelle → Trogtal → Seitenmoränen → Zungenbecken → Drumlins → Sölle → Sander → Endmoräne → Urstromtal → Lössauswehung."
+        },
+        {
+          "id": "B",
+          "text": "Kar → Karschwelle → Trogtal → Seitenmoränen → Zungenbecken → Drumlins → Sölle → Endmoräne → Sander → Urstromtal → Lössauswehung."
+        },
+        {
+          "id": "C",
+          "text": "Karschwelle → Kar → Trogtal → Seitenmoränen → Zungenbecken → Drumlins → Sölle → Endmoräne → Sander → Urstromtal → Lössauswehung."
+        },
+        {
+          "id": "D",
+          "text": "Kar → Karschwelle → Trogtal → Seitenmoränen → Zungenbecken → Drumlins → Sölle → Endmoräne → Urstromtal → Sander → Lössauswehung."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die notierte Lernfolge führt vom Kar ins Vorland. Seitenmoränen begleiten das Eis seitlich. Drumlins und Sölle können nebeneinander liegen. Die Lössauswehung am Ende der Liste bezeichnet einen Prozess.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Glaziale Serie“",
+        "../notizen/2026-11-20 Glaziales System.md",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folie 23",
+        "../notizen/2026-12-17 Tutorium 4 Karst und Glaziales System.md"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-024",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Gletscher",
+      "question": "Welche Aussage zur Landschaftsgeschichte und zur Wirkung von Gletschern trifft zu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gletscher nutzen stets präglaziale Talformen."
+        },
+        {
+          "id": "B",
+          "text": "Gletscher ermöglichen eine Rekonstruktion der Landschaftsgeschichte."
+        },
+        {
+          "id": "C",
+          "text": "Gletscher sortieren Moränenmaterial lediglich nach der Plastizität des Eises."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "mit_vorlesungsfolien_abgeglichen",
+      "explanation": "Nicht alle Gletscher folgen präglazialen Talformen. Glaziale Formen und Ablagerungen können zur Rekonstruktion der Landschaftsgeschichte dienen. Eis transportiert Moränenmaterial weitgehend unsortiert.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Gletscher, Folie 24“",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folie 24",
+        "../material/Kap8 glaziales system1.pdf, S. 12",
+        "../material/Kap8 glaziales system2.pdf, S. 20"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-027",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Gletscherbewegung",
+      "question": "Welche Kombination enthält die in den Unterlagen genannten Kräfte und Einflussgrößen der Gletscherbewegung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Winddruck, Lufttemperatur, Firndichte und Länge der Endmoräne."
+        },
+        {
+          "id": "B",
+          "text": "Hangabtrieb, Eisdruck, Temperatur, Eisplastizität, Gefälle und Rauigkeit des Untergrunds."
+        },
+        {
+          "id": "C",
+          "text": "Eisdruck, Gefälle, Korngröße der Sander und Höhe der Ufermoränen."
+        },
+        {
+          "id": "D",
+          "text": "Schwerkraft, Eistemperatur, Tiefe des Zungenbeckens und Sortierung der Schmelzwassersande."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Mitschrift nennt Hangabtriebskraft beziehungsweise Schwerkraft, Temperatur, Eisdruck und Eisplastizität. Die Vorlesungsfolien ergänzen Gefälle und Rauigkeit des Untergrunds als Einflussgrößen.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Bewegung von Gletschern, Folie 27“",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folie 27",
+        "../notizen/2026-12-17 Tutorium 4 Karst und Glaziales System.md",
+        "../material/Kap8 glaziales system1.pdf, S. 12–14"
+      ],
+      "level": "Verständnis"
+    },
+    {
+      "id": "glazial-028",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Erosionsformen",
+      "level": "Definition",
+      "question": "Wie heißt die Geländestufe, über die das Eis am offenen Ende eines Kars ins Tal übertreten kann?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bergschrund"
+        },
+        {
+          "id": "B",
+          "text": "Karling"
+        },
+        {
+          "id": "C",
+          "text": "Karrückwand"
+        },
+        {
+          "id": "D",
+          "text": "Karschwelle"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Karschwelle begrenzt das Karbecken zur Talseite hin. Der Bergschrund liegt dagegen an der Karrückwand.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Erosionsformen“"
+      ]
+    },
+    {
+      "id": "glazial-029",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Erosionsformen",
+      "level": "Definition",
+      "question": "Mehrere Karwände weichen zurück und lassen einen spitzen Gipfel stehen. Wie heißt diese Form?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rundhöcker"
+        },
+        {
+          "id": "B",
+          "text": "Karsee"
+        },
+        {
+          "id": "C",
+          "text": "Karling"
+        },
+        {
+          "id": "D",
+          "text": "Nunatak"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Ein Karling heißt auch Horn. Das Matterhorn ist das Beispiel aus der Mitschrift.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Erosionsformen“"
+      ]
+    },
+    {
+      "id": "glazial-030",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Erosionsformen",
+      "level": "Definition",
+      "question": "Ein Seitental mündet deutlich über dem Boden des glazial ausgeschürften Haupttals. Wie heißt das Seitental?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urstromtal"
+        },
+        {
+          "id": "B",
+          "text": "Hängetal"
+        },
+        {
+          "id": "C",
+          "text": "Trogtal"
+        },
+        {
+          "id": "D",
+          "text": "Fjord"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Hängetal blieb gegenüber dem Haupttal weniger tief eingeschnitten. Am Übergang können Wasserfälle entstehen.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Erosionsformen“"
+      ]
+    },
+    {
+      "id": "glazial-031",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Erosionsformen",
+      "level": "Definition",
+      "question": "Wie nennt man einen Gletschertrog, in den nach dem Eisrückzug das Meer eingedrungen ist?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fjord"
+        },
+        {
+          "id": "B",
+          "text": "Hängetal"
+        },
+        {
+          "id": "C",
+          "text": "Zungenbecken"
+        },
+        {
+          "id": "D",
+          "text": "Urstromtal"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Fjord ist ein vom Meer eingenommener Gletschertrog. Entscheidend ist die Kombination aus glazialer Formung und Überflutung.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Erosionsformen“"
+      ]
+    },
+    {
+      "id": "glazial-032",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Erosionsformen",
+      "level": "Definition",
+      "question": "Welche Talform bezeichnet das typische glaziale U-Profil mit steilen Seitenhängen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kastental"
+        },
+        {
+          "id": "B",
+          "text": "Trogtal"
+        },
+        {
+          "id": "C",
+          "text": "Canyon"
+        },
+        {
+          "id": "D",
+          "text": "Kerbtal"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Trogtal entsteht durch glaziale Formung. Ein fluviales Kerbtal weist dagegen einen V-förmigen Querschnitt auf.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Erosionsformen“"
+      ]
+    },
+    {
+      "id": "glazial-033",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Moränen und Drumlins",
+      "level": "Definition",
+      "question": "Wie heißt nach der Kursdefinition der Randschutt unmittelbar am heutigen Gletscher?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ufermoräne"
+        },
+        {
+          "id": "B",
+          "text": "Seitenmoräne"
+        },
+        {
+          "id": "C",
+          "text": "Ablationsmoräne"
+        },
+        {
+          "id": "D",
+          "text": "Drumlin"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Seitenmoräne begleitet den bestehenden Gletscher. Nach dem Rückschmelzen heißt der zurückbleibende Randschutt im Kurs Ufermoräne.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und Drumlins“"
+      ]
+    },
+    {
+      "id": "glazial-034",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Moränen und Drumlins",
+      "level": "Definition",
+      "question": "Seitlich über einem eisfreien Tal liegt ein Schuttwall, den der frühere Gletscherrand hinterlassen hat. Wie heißt er im Kurs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Drumlin"
+        },
+        {
+          "id": "B",
+          "text": "Ablationsmoräne"
+        },
+        {
+          "id": "C",
+          "text": "Seitenmoräne"
+        },
+        {
+          "id": "D",
+          "text": "Ufermoräne"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Ufermoräne bezeugt eine ehemalige Vergletscherung. Die Seitenmoräne bezeichnet im Kurs den Randschutt am aktuellen Gletscher.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und Drumlins“"
+      ]
+    },
+    {
+      "id": "glazial-035",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Moränen und Drumlins",
+      "level": "Definition",
+      "question": "Wie heißt die Obermoräne, deren Schutt sich beim Abschmelzen oder Sublimieren von Eis im Zehrgebiet anreichert?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ablationsmoräne"
+        },
+        {
+          "id": "B",
+          "text": "Ufermoräne"
+        },
+        {
+          "id": "C",
+          "text": "Seitenmoräne"
+        },
+        {
+          "id": "D",
+          "text": "Drumlin"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Ablationsmoräne entsteht, wenn an der Oberfläche Eis verloren geht und der Schutt zurückbleibt.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und Drumlins“"
+      ]
+    },
+    {
+      "id": "glazial-036",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Moränen und glazigene Ablagerungen",
+      "level": "Definition",
+      "question": "Zwei Gletscher vereinigen sich. Wie heißt der Schuttstreifen, der aus den beiden einander zugewandten Seitenmoränen entsteht?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Endmoräne"
+        },
+        {
+          "id": "B",
+          "text": "Seitenmoräne"
+        },
+        {
+          "id": "C",
+          "text": "Mittelmoräne"
+        },
+        {
+          "id": "D",
+          "text": "Grundmoräne"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Schuttstreifen liegen nach dem Zusammenfluss in der Mitte des gemeinsamen Eisstroms und bilden eine Mittelmoräne.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und glazigene Ablagerungen“"
+      ]
+    },
+    {
+      "id": "glazial-037",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Moränen und glazigene Ablagerungen",
+      "level": "Definition",
+      "question": "Welche Moräne besteht aus Schutt, der im Inneren des Eises mittransportiert wird?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eiskernmoräne"
+        },
+        {
+          "id": "B",
+          "text": "Innenmoräne"
+        },
+        {
+          "id": "C",
+          "text": "Obermoräne"
+        },
+        {
+          "id": "D",
+          "text": "Grundmoräne"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Innenmoräne liegt im Eis. Bei einer Eiskernmoräne umschließt umgekehrt der Schutt einen Eiskern.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und glazigene Ablagerungen“"
+      ]
+    },
+    {
+      "id": "glazial-038",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Moränen und glazigene Ablagerungen",
+      "level": "Definition",
+      "question": "Welche Moräne bildet häufig einen bogenförmigen Wall vor der Gletscherzunge?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seitenmoräne"
+        },
+        {
+          "id": "B",
+          "text": "Mittelmoräne"
+        },
+        {
+          "id": "C",
+          "text": "Endmoräne"
+        },
+        {
+          "id": "D",
+          "text": "Grundmoräne"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Endmoräne markiert eine Lage des Eisrandes und kann nach dem Abschmelzen sichtbar bleiben.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und glazigene Ablagerungen“"
+      ]
+    },
+    {
+      "id": "glazial-039",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Moränen und glazigene Ablagerungen",
+      "level": "Definition",
+      "question": "Wie heißt das Material an der Gletscherbasis beziehungsweise die daraus hervorgegangene Ablagerung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Endmoräne"
+        },
+        {
+          "id": "B",
+          "text": "Innenmoräne"
+        },
+        {
+          "id": "C",
+          "text": "Seitenmoräne"
+        },
+        {
+          "id": "D",
+          "text": "Grundmoräne"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Grundmoräne liegt an der Sohle. Am Ende der Gletscherzunge entsteht die Endmoräne.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und glazigene Ablagerungen“"
+      ]
+    },
+    {
+      "id": "glazial-040",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Moränen und glazigene Ablagerungen",
+      "level": "Definition",
+      "question": "Welcher Begriff hebt hervor, dass eine mächtige Schuttdecke einen verbliebenen Eiskörper umschließt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eiskernmoräne"
+        },
+        {
+          "id": "B",
+          "text": "Mittelmoräne"
+        },
+        {
+          "id": "C",
+          "text": "Innenmoräne"
+        },
+        {
+          "id": "D",
+          "text": "Geschiebemergel"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Eiskernmoräne enthält einen Kern aus Eis. Bei der Innenmoräne ist dagegen Schutt in Eis eingeschlossen.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und glazigene Ablagerungen“"
+      ]
+    },
+    {
+      "id": "glazial-041",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Moränen und glazigene Ablagerungen",
+      "level": "Definition",
+      "question": "Welche Bezeichnung weist ausdrücklich auf den Kalkgehalt eines glazigenen Sediments hin?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gletschermehl"
+        },
+        {
+          "id": "B",
+          "text": "Geschiebemergel"
+        },
+        {
+          "id": "C",
+          "text": "Erratikum"
+        },
+        {
+          "id": "D",
+          "text": "Geschiebelehm"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Kalkgehalt kennzeichnet den Geschiebemergel. Die Bezeichnung Erratikum verweist auf ortsfremdes Gestein.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und glazigene Ablagerungen“"
+      ]
+    },
+    {
+      "id": "glazial-042",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Schmelzwasserformen",
+      "level": "Definition",
+      "question": "Welche Hügel bleiben zurück, wenn Ablagerungen in Spalten stagnierenden Eises nach dem Abschmelzen freigelegt werden?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urstromtal"
+        },
+        {
+          "id": "B",
+          "text": "Kames"
+        },
+        {
+          "id": "C",
+          "text": "Sander"
+        },
+        {
+          "id": "D",
+          "text": "Kameterrasse"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Kames entstehen im Kontakt mit stagnierendem Eis. Ein Os zeichnet dagegen eine langgestreckte Schmelzwasserrinne nach.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Schmelzwasserformen“"
+      ]
+    },
+    {
+      "id": "glazial-043",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Schmelzwasserformen",
+      "level": "Definition",
+      "question": "Schmelzwasser setzt Sediment zwischen dem seitlichen Eisrand und dem Talhang ab. Welche Form bleibt zurück?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sander"
+        },
+        {
+          "id": "B",
+          "text": "Urstromtal"
+        },
+        {
+          "id": "C",
+          "text": "Kameterrasse"
+        },
+        {
+          "id": "D",
+          "text": "Kames"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Kameterrasse verdankt ihre Lage der seitlichen Begrenzung zwischen Eis und Hang.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Schmelzwasserformen“"
+      ]
+    },
+    {
+      "id": "glazial-044",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Schmelzwasserformen",
+      "level": "Definition",
+      "question": "Wie heißt die große Abflussbahn, durch die Schmelzwasser am äußeren Rand der Sanderflächen entlang des Eisrandes floss?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urstromtal"
+        },
+        {
+          "id": "B",
+          "text": "Sander"
+        },
+        {
+          "id": "C",
+          "text": "Kames"
+        },
+        {
+          "id": "D",
+          "text": "Kameterrasse"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Urstromtal sammelt Schmelzwasser am Eisrand. Die Vorlesung nennt besonders Norddeutschland.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Schmelzwasserformen“"
+      ]
+    },
+    {
+      "id": "glazial-045",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gletschertypen",
+      "level": "Definition",
+      "question": "Wie heißt die Randspalte, die sich an der Karrückwand bei der Ablösung des Eises öffnet?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Karschwelle"
+        },
+        {
+          "id": "B",
+          "text": "Karling"
+        },
+        {
+          "id": "C",
+          "text": "Bergschrund"
+        },
+        {
+          "id": "D",
+          "text": "Karrückwand"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Bergschrund ist eine Spalte am oberen Gletscherrand. Die Karschwelle liegt am Ausgang des Kars.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Gletschertypen“"
+      ]
+    },
+    {
+      "id": "glazial-046",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gletschertypen",
+      "level": "Definition",
+      "question": "Ein Felsgipfel ragt aus einer weitgehend geschlossenen Eismasse heraus. Wie heißt er?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rundhöcker"
+        },
+        {
+          "id": "B",
+          "text": "Karling"
+        },
+        {
+          "id": "C",
+          "text": "Drumlin"
+        },
+        {
+          "id": "D",
+          "text": "Nunatak"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Ein Nunatak ist durch seine Lage über dem umgebenden Eis definiert. Ein Karling wird durch die Entstehung zwischen Karwänden bestimmt.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Gletschertypen“"
+      ]
+    },
+    {
+      "id": "glazial-047",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gletschertypen",
+      "level": "Definition",
+      "question": "Welcher Gletschertyp füllt eine sesselförmige Gebirgsmulde und kann bei zunehmender Eismasse über deren Schwelle fließen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Auslassgletscher"
+        },
+        {
+          "id": "B",
+          "text": "Kargletscher"
+        },
+        {
+          "id": "C",
+          "text": "Hängegletscher"
+        },
+        {
+          "id": "D",
+          "text": "Plateaugletscher"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Kargletscher liegt in einem Kar. Das Relief gibt ihm die Form vor.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Gletschertypen“"
+      ]
+    },
+    {
+      "id": "glazial-048",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gletschertypen",
+      "level": "Definition",
+      "question": "Welcher Gletschertyp haftet an einer steilen Gebirgsflanke, von der Eis abbrechen kann?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plateaugletscher"
+        },
+        {
+          "id": "B",
+          "text": "Hängegletscher"
+        },
+        {
+          "id": "C",
+          "text": "Talgletscher"
+        },
+        {
+          "id": "D",
+          "text": "Kargletscher"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Lage an einer steilen Flanke kennzeichnet den Hängegletscher. Der Talgletscher folgt dagegen einem Tal.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Gletschertypen“"
+      ]
+    },
+    {
+      "id": "glazial-049",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Schnee und Eis",
+      "level": "Verständnis",
+      "question": "Was ist Firn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frischer lockerer Neuschnee"
+        },
+        {
+          "id": "B",
+          "text": "Eingeschüttetes, vom Gletscher abgetrenntes Eis"
+        },
+        {
+          "id": "C",
+          "text": "Vollständig umkristallisiertes Gletschereis"
+        },
+        {
+          "id": "D",
+          "text": "Mehrjähriger verfestigter, körniger Schnee"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Firn ist die Zwischenstufe vom Schnee zum dichteren Gletschereis. Abgetrenntes Eis heißt Toteis.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Firn, Gletschertypen und Schneegrenze“"
+      ]
+    },
+    {
+      "id": "glazial-050",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Formen im Vergleich",
+      "level": "Verständnis",
+      "question": "Woran lassen sich Rundhöcker und Drumlin im Gelände unterscheiden?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Der Drumlin aus Lockermaterial ist im Luv steiler als im Lee."
+        },
+        {
+          "id": "B",
+          "text": "Der Rundhöcker besitzt die steilere Seite im Luv."
+        },
+        {
+          "id": "C",
+          "text": "Der Drumlin besteht aus freigelegtem anstehendem Fels."
+        },
+        {
+          "id": "D",
+          "text": "Der Rundhöcker hat typischerweise eine flache, geschliffene Luvseite."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Asymmetrie ist entgegengesetzt. Beim Rundhöcker wird Fels im Luv geschliffen und im Lee herausgebrochen, der Drumlin besteht aus überformtem Lockermaterial.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und Drumlins“"
+      ]
+    },
+    {
+      "id": "glazial-051",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Schmelzwasserformen",
+      "level": "Verständnis",
+      "question": "Welche Aussagen über Kames treffen nach den Vorlesungsfolien zu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die Ablagerung kann in Kontakt mit stagnierendem Eis entstehen."
+        },
+        {
+          "id": "B",
+          "text": "Vollständige Korngrößensortierung ist ein zwingendes Merkmal."
+        },
+        {
+          "id": "C",
+          "text": "Eine durchgehende subglaziale Rinne ist Voraussetzung."
+        },
+        {
+          "id": "D",
+          "text": "Es kommen sortierte und unsortierte Kames vor."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Entstehung im Eiskontakt ist das gemeinsame Merkmal. Die Sortierung kann je nach Ablagerungsprozess variieren.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Schmelzwasserformen“"
+      ]
+    },
+    {
+      "id": "glazial-052",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Glaziofluviale und glaziolimnische Formen",
+      "level": "Verständnis",
+      "question": "Welche Zuordnungen von Schmelzwasserwegen sind richtig?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supraglazial – auf dem Eis"
+        },
+        {
+          "id": "B",
+          "text": "Englazial – im Eis"
+        },
+        {
+          "id": "C",
+          "text": "Englazial – vor dem Eisrand"
+        },
+        {
+          "id": "D",
+          "text": "Supraglazial – unter der Gletschersohle"
+        },
+        {
+          "id": "E",
+          "text": "Subglazial – unter dem Eis"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "E"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Vorsilben bezeichnen die Lage des Wasserwegs relativ zum Gletscher. Der subglaziale Weg liegt an seiner Basis.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Glaziofluviale und glaziolimnische Formen“"
+      ]
+    },
+    {
+      "id": "glazial-053",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Erosionsformen",
+      "level": "Verständnis",
+      "question": "Warum kann nach dem Eisrückzug ein Wasserfall zwischen Seiten- und Haupttal entstehen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Beide Talsohlen wurden bis auf dasselbe Niveau ausgeschürft."
+        },
+        {
+          "id": "B",
+          "text": "Der Seitengletscher hat sein Tal stärker eingetieft als der Hauptgletscher."
+        },
+        {
+          "id": "C",
+          "text": "Die Haupttalsohle wurde bis auf das Niveau des Seitentals aufgefüllt."
+        },
+        {
+          "id": "D",
+          "text": "Der Hauptgletscher hat sein Tal stärker eingetieft als der Seitengletscher."
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die höher gelegene Sohle des Hängetals endet an einer Stufe. Der Bach überwindet sie als Wasserfall oder schneidet eine Klamm ein.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Erosionsformen“"
+      ]
+    },
+    {
+      "id": "glazial-054",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Glazialerosion",
+      "level": "Verständnis",
+      "question": "Welche Beobachtungen an einem Felshindernis sprechen für Detersion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Im Eis mitgeführter Schutt hat Schleifspuren hinterlassen."
+        },
+        {
+          "id": "B",
+          "text": "Auf der Leeseite wurden entlang von Klüften Blöcke herausgerissen."
+        },
+        {
+          "id": "C",
+          "text": "Der Fels ist auf der Luvseite glatt geschliffen."
+        },
+        {
+          "id": "D",
+          "text": "Schmelzwasser hat Sand und Kies nach Größe sortiert."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Mitgeführter Schutt schleift den Fels vor allem im Luv. Der Ausbruch von Blöcken entlang von Klüften im Lee kennzeichnet die Detraktion.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Glazialerosion“",
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Detersion, Folie 25“",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folien 17 und 25"
+      ]
+    },
+    {
+      "id": "glazial-055",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Moränen und glazigene Ablagerungen",
+      "level": "Verständnis",
+      "question": "Welche Schlüsse lassen sich aus Moränen für die Landschaftsgeschichte ziehen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gut sortierte Schmelzwassersande sind zwingend eine Grundmoräne."
+        },
+        {
+          "id": "B",
+          "text": "Ein Endmoränenbogen liefert Hinweise auf eine frühere Eisrandlage."
+        },
+        {
+          "id": "C",
+          "text": "Die Lage einer Mittelmoräne belegt den äußersten Vorstoß der Gletscherzunge."
+        },
+        {
+          "id": "D",
+          "text": "Eine Ufermoräne kann eine ehemalige seitliche Begrenzung des Gletschers anzeigen."
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Moränen dokumentieren Transport und Ablagerung durch Eis. Eine Mittelmoräne weist auf den Zusammenfluss zweier Eisströme hin.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und glazigene Ablagerungen“",
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen, Folie 26“",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folien 19 und 26"
+      ]
+    },
+    {
+      "id": "glazial-056",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Entstehung, Bewegung und Massenbilanz",
+      "level": "Verständnis",
+      "question": "Welche Beiträge zählen auf der Zufuhrseite der Massenbilanz eines Gletschers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Abfluss von Schmelzwasser aus dem Gletscher"
+        },
+        {
+          "id": "B",
+          "text": "Zufluss von Eis aus einem Nebengletscher"
+        },
+        {
+          "id": "C",
+          "text": "Schneefall auf den Gletscher"
+        },
+        {
+          "id": "D",
+          "text": "Eintrag von Schnee durch Lawinen"
+        },
+        {
+          "id": "E",
+          "text": "Abgabe von Eis durch Abbrüche"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Für die Bilanz zählt die Richtung des Massentransports. Ein Lawineneintrag erhöht die Masse, eine Abgabe verringert sie.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Entstehung, Bewegung und Massenbilanz“",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folie 12"
+      ]
+    },
+    {
+      "id": "glazial-057",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Schnee und Eis",
+      "level": "Verständnis",
+      "question": "Was versteht die Vorlesung unter der klimatischen Schneegrenze?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die tiefste Lage einer Gletscherzunge im letzten Winter"
+        },
+        {
+          "id": "B",
+          "text": "Die aktuelle Untergrenze der Schneedecke nach einem Schneefall"
+        },
+        {
+          "id": "C",
+          "text": "Die Höhenlage der höchsten erhaltenen Endmoräne"
+        },
+        {
+          "id": "D",
+          "text": "Die mittlere Höhe der realen Schneegrenze in einer Gebirgsregion"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die klimatische Schneegrenze beschreibt einen regionalen Mittelwert. Eine kurzfristig beobachtete Schneelinie kann davon abweichen.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Firn, Gletschertypen und Schneegrenze“",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folie 12"
+      ]
+    },
+    {
+      "id": "glazial-058",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Moränen und glazigene Ablagerungen",
+      "level": "Verständnis",
+      "question": "Wie heißt die Hohlform im Bereich einer ehemaligen Gletscherzunge, die nach dem Eisrückzug einen See enthalten kann?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zungenbecken"
+        },
+        {
+          "id": "B",
+          "text": "Karling"
+        },
+        {
+          "id": "C",
+          "text": "Trompetentälchen"
+        },
+        {
+          "id": "D",
+          "text": "Urstromtal"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Zungenbecken liegt im früheren Zungenbereich. Ein Karsee füllt dagegen ein Karbecken im Gebirge.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen und glazigene Ablagerungen“"
+      ]
+    },
+    {
+      "id": "glazial-059",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Glaziofluviale und glaziolimnische Formen",
+      "level": "Verständnis",
+      "question": "Welches Merkmal kennzeichnet ein Trompetentälchen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ein bogenförmiger Schuttwall vor der Gletscherzunge"
+        },
+        {
+          "id": "B",
+          "text": "Ein sich verbreiternder Einschnitt in eine ältere Schmelzwasserfläche"
+        },
+        {
+          "id": "C",
+          "text": "Ein vom Meer überfluteter Gletschertrog"
+        },
+        {
+          "id": "D",
+          "text": "Eine schmale Randspalte an der Karrückwand"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Tal ist in ältere Schmelzwasserablagerungen eingeschnitten und erweitert sich trompetenartig.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Glaziofluviale und glaziolimnische Formen“"
+      ]
+    },
+    {
+      "id": "glazial-060",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Entstehung, Bewegung und Massenbilanz",
+      "level": "Verständnis",
+      "question": "Wo lag die klimatische Schneegrenze in Eiszeiten im Vergleich zu heute in derselben Gebirgsregion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unverändert auf dem heutigen Niveau"
+        },
+        {
+          "id": "B",
+          "text": "Unabhängig vom Gebirge genau auf Meereshöhe"
+        },
+        {
+          "id": "C",
+          "text": "In geringerer Höhe"
+        },
+        {
+          "id": "D",
+          "text": "In größerer Höhe"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei tiefer liegender Schneegrenze konnte sich Schnee auch in niedrigeren Höhenlagen über längere Zeit halten.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Entstehung, Bewegung und Massenbilanz“",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folie 12"
+      ]
+    },
+    {
+      "id": "glazial-061",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Glaziale Serie",
+      "level": "Verständnis",
+      "question": "Welche Aussagen helfen, die glaziale Serie als Landschaft im Gelände zu lesen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sölle müssen in jedem Profil genau hinter Drumlins liegen."
+        },
+        {
+          "id": "B",
+          "text": "Lössauswehung bezeichnet einen vom Eis aufgeschobenen Wall."
+        },
+        {
+          "id": "C",
+          "text": "Drumlins und Sölle können innerhalb derselben Landschaft auftreten."
+        },
+        {
+          "id": "D",
+          "text": "Seitenmoränen begleiten den Eisstrom seitlich."
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Lernfolge orientiert räumlich vom Gebirge zum Vorland. Auswehung beschreibt die Verlagerung von Feinmaterial durch Wind.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Glaziale Serie“"
+      ]
+    }
+  ],
+  "reviewItems": [
+    {
+      "id": "glazial-025",
+      "origin": "tutorium_original",
+      "format": "multiple",
+      "topic": "Glazialerosion",
+      "question": "Welche Aussagen zu Detersion treffen zu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sie hängt von der Gesteinshärte des anstehenden Gesteins und des mitgeführten Schutts ab."
+        },
+        {
+          "id": "B",
+          "text": "Sie hängt von der Eismächtigkeit ab."
+        },
+        {
+          "id": "C",
+          "text": "Sie ist eine indirekte Folge der Längs- und Querklüfte im anstehenden Gestein."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B"
+      ],
+      "answerKeyStatus": "mitschrift_unbestaetigt",
+      "explanation": "Die Mitschrift ordnet dieser Tutoriumsfrage die Antworten 1 und 2 zu. Das PDF enthält keinen offiziellen Lösungsschlüssel; Antwortschlüssel vor Verwendung im Abfragetool prüfen.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Detersion, Folie 25“",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folie 25",
+        "../notizen/2026-12-17 Tutorium 4 Karst und Glaziales System.md"
+      ],
+      "reviewReason": "Die Mitschrift enthält eine Lösung. Die Folien bestätigen die einzelnen Aussagen nur teilweise. Das Original bleibt außerhalb der Wertung."
+    },
+    {
+      "id": "glazial-026",
+      "origin": "tutorium_original",
+      "format": "multiple",
+      "topic": "Moränen",
+      "question": "Welche Aussagen zu Moränen treffen zu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Moränen können aus Primär- und Sekundärmineralen bestehen."
+        },
+        {
+          "id": "B",
+          "text": "Moränen sind ausschließlich eine Folge exogener Prozesse."
+        },
+        {
+          "id": "C",
+          "text": "Moränen ermöglichen eine Rekonstruktion des Prozessgeschehens ihrer Entstehung."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerKeyStatus": "mitschrift_unbestaetigt",
+      "explanation": "Die Mitschrift vermerkt „alles stimmt“ und begründet Aussage 2 mit Klima- und Sonneneinwirkung statt Tektonik oder Vulkanismus. Das PDF enthält keinen offiziellen Lösungsschlüssel; Antwortschlüssel vor Verwendung im Abfragetool prüfen.",
+      "source": [
+        "../lernnotizen/2026-12-19-glaziales-system.md, Abschnitt „Moränen, Folie 26“",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folie 26",
+        "../notizen/2026-12-17 Tutorium 4 Karst und Glaziales System.md"
+      ],
+      "reviewReason": "Die Mitschrift enthält eine Lösung. Die Folien bestätigen die einzelnen Aussagen nur teilweise. Das Original bleibt außerhalb der Wertung."
+    }
+  ]
+}

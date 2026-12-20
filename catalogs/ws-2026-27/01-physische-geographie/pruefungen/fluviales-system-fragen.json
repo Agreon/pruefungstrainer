@@ -1,0 +1,1761 @@
+{
+  "version": 1,
+  "category": "Fluviales System",
+  "description": "Übungsfragen mit Einfach- und Mehrfachauswahl. Nach der Antwort erscheinen die Erklärung und die zugehörigen Quellen.",
+  "items": [
+    {
+      "id": "fluvial-001",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Flusssysteme",
+      "level": "Definition",
+      "question": "Wie heißt der charakteristische Jahresgang des Abflusses eines Flusses?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Scheitelabfluss"
+        },
+        {
+          "id": "B",
+          "text": "Oberflächenabfluss"
+        },
+        {
+          "id": "C",
+          "text": "Abflussregime"
+        },
+        {
+          "id": "D",
+          "text": "Zwischenabfluss"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Abflussregime beschreibt die Verteilung über das Jahr. Ein einfaches Regime hat ein ausgeprägtes Maximum, ein komplexes mehrere.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Abflussregime und Flusssysteme“"
+      ]
+    },
+    {
+      "id": "fluvial-002",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Flusssysteme",
+      "level": "Definition",
+      "question": "Ein Fluss endet wie der Jordan in einem abflusslosen Binnenbecken. Wie heißt diese Art der Entwässerung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diarheischer Fluss"
+        },
+        {
+          "id": "B",
+          "text": "Endorheische Entwässerung"
+        },
+        {
+          "id": "C",
+          "text": "Rivier"
+        },
+        {
+          "id": "D",
+          "text": "Exorheische Entwässerung"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei endorheischer Entwässerung endet der Abfluss im Binnenland. Der Jordan mündet zum Beispiel ins Tote Meer.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Abflussregime und Flusssysteme“"
+      ]
+    },
+    {
+      "id": "fluvial-003",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Flusssysteme",
+      "level": "Definition",
+      "question": "Welcher Begriff bezeichnet die Entwässerung eines Einzugsgebiets ins offene Meer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Endorheische Entwässerung"
+        },
+        {
+          "id": "B",
+          "text": "Rivier"
+        },
+        {
+          "id": "C",
+          "text": "Diarheischer Fluss"
+        },
+        {
+          "id": "D",
+          "text": "Exorheische Entwässerung"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Exorheische Entwässerung führt zum Meer. Die Einteilung bezieht sich auf das Mündungsgebiet.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Abflussregime und Flusssysteme“"
+      ]
+    },
+    {
+      "id": "fluvial-004",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Flusssysteme",
+      "level": "Definition",
+      "question": "Welche Bezeichnung weist darauf hin, dass ein Fluss wie der Nil mehrere Klimazonen durchquert?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diarheischer Fluss"
+        },
+        {
+          "id": "B",
+          "text": "Rivier"
+        },
+        {
+          "id": "C",
+          "text": "Wadi"
+        },
+        {
+          "id": "D",
+          "text": "Exorheische Entwässerung"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Diarheisch bezieht sich auf die durchquerten Klimazonen. Der Fluss kann zugleich exorheisch entwässern.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Abflussregime und Flusssysteme“"
+      ]
+    },
+    {
+      "id": "fluvial-005",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Flusssysteme",
+      "level": "Definition",
+      "question": "Welcher Begriff bezeichnet im Kurs einen periodisch, etwa in jeder Regenzeit, wasserführenden Fluss?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Talmäander"
+        },
+        {
+          "id": "B",
+          "text": "Rivier"
+        },
+        {
+          "id": "C",
+          "text": "Diarheischer Fluss"
+        },
+        {
+          "id": "D",
+          "text": "Wadi"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Rivier führt regelmäßig zu bestimmten Zeiten Wasser. Ein Wadi führt es nur episodisch.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Abflussregime und Flusssysteme“"
+      ]
+    },
+    {
+      "id": "fluvial-006",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Flusssysteme",
+      "level": "Definition",
+      "question": "Wie heißt das normalerweise trockene Flussbett im Trockengebiet, durch das nur nach einzelnen Regenereignissen Wasser fließt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Priel"
+        },
+        {
+          "id": "B",
+          "text": "Wadi"
+        },
+        {
+          "id": "C",
+          "text": "Rivier"
+        },
+        {
+          "id": "D",
+          "text": "Trockental"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Wadi ist die Wasserführung episodisch. Eine feste jährliche Wasserführungsphase ist kein Erkennungsmerkmal.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Abflussregime und Flusssysteme“"
+      ]
+    },
+    {
+      "id": "fluvial-007",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Wasserhaushalt und Hydraulik",
+      "level": "Definition",
+      "question": "Regentropfen bleiben im Kronendach hängen, bevor sie den Boden erreichen. Wie heißt der Vorgang?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Infiltration"
+        },
+        {
+          "id": "B",
+          "text": "Kapillarer Aufstieg"
+        },
+        {
+          "id": "C",
+          "text": "Zwischenabfluss"
+        },
+        {
+          "id": "D",
+          "text": "Interzeption"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Interzeption ist das Auffangen von Niederschlag durch Pflanzen. Infiltration setzt erst am Boden an.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Wasserhaushalt und Hydraulik“"
+      ]
+    },
+    {
+      "id": "fluvial-008",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Wasserhaushalt und Hydraulik",
+      "level": "Definition",
+      "question": "Wie heißt der seitliche Wasserfluss im Untergrund, der auch als Hangzugwasser oder Interflow bezeichnet wird?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sickerwasser"
+        },
+        {
+          "id": "B",
+          "text": "Zwischenabfluss"
+        },
+        {
+          "id": "C",
+          "text": "Gesättigte Zone"
+        },
+        {
+          "id": "D",
+          "text": "Interzeption"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Zwischenabfluss bewegt sich seitlich. Sickerwasser hat eine abwärts gerichtete Bewegung.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Wasserhaushalt und Hydraulik“",
+        "../material/Tutorium3.pdf, Folie 43"
+      ]
+    },
+    {
+      "id": "fluvial-009",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Wasserhaushalt und Hydraulik",
+      "level": "Definition",
+      "question": "Wasser bewegt sich unter der Bodenoberfläche abwärts. Wie heißt es in der Wasserhaushaltsgrafik?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sickerwasser"
+        },
+        {
+          "id": "B",
+          "text": "Haftwasser"
+        },
+        {
+          "id": "C",
+          "text": "Zwischenabfluss"
+        },
+        {
+          "id": "D",
+          "text": "Oberflächenabfluss"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Sickerwasser bewegt sich in die Tiefe. Die Bewegung gegen die Schwerkraft heißt kapillarer Aufstieg.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Wasserhaushalt und Hydraulik“"
+      ]
+    },
+    {
+      "id": "fluvial-010",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Wasserhaushalt und Hydraulik",
+      "level": "Definition",
+      "question": "Welcher Bereich unterhalb der Grundwasseroberfläche weist vollständig wassergefüllte Poren auf?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gesättigte Zone"
+        },
+        {
+          "id": "B",
+          "text": "Sickerwasser"
+        },
+        {
+          "id": "C",
+          "text": "Interzeption"
+        },
+        {
+          "id": "D",
+          "text": "Zwischenabfluss"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "In der gesättigten Zone sind die Poren wassergefüllt. Darüber zeigt die Grafik die ungesättigte Zone.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Wasserhaushalt und Hydraulik“"
+      ]
+    },
+    {
+      "id": "fluvial-011",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe zum Wasserhaushalt",
+      "level": "Definition",
+      "question": "Wie heißt der Übertritt von Wasser von der Oberfläche in den Boden?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kapillarer Aufstieg"
+        },
+        {
+          "id": "B",
+          "text": "Evapotranspiration"
+        },
+        {
+          "id": "C",
+          "text": "Infiltration"
+        },
+        {
+          "id": "D",
+          "text": "Haftwasser"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Infiltration bezeichnet das Eindringen in den Boden. Die weitere Bewegung kann abwärts oder seitlich verlaufen.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Begriffe zum Wasserhaushalt“"
+      ]
+    },
+    {
+      "id": "fluvial-012",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe zum Wasserhaushalt",
+      "level": "Definition",
+      "question": "Wie heißt durch Adhäsion an Bodenbestandteilen festgehaltenes Wasser?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Infiltration"
+        },
+        {
+          "id": "B",
+          "text": "Haftwasser"
+        },
+        {
+          "id": "C",
+          "text": "Evapotranspiration"
+        },
+        {
+          "id": "D",
+          "text": "Kapillarer Aufstieg"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Haftwasser bleibt an den Oberflächen der Bodenbestandteile gebunden.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Begriffe zum Wasserhaushalt“"
+      ]
+    },
+    {
+      "id": "fluvial-013",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe zum Wasserhaushalt",
+      "level": "Definition",
+      "question": "Wasser bewegt sich in engen Poren gegen die Schwerkraft nach oben. Welcher Prozess ist gemeint?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Haftwasser"
+        },
+        {
+          "id": "B",
+          "text": "Kapillarer Aufstieg"
+        },
+        {
+          "id": "C",
+          "text": "Infiltration"
+        },
+        {
+          "id": "D",
+          "text": "Evapotranspiration"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Kapillarkräfte ermöglichen den Aufstieg. Sickerwasser bewegt sich in entgegengesetzter Richtung.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Begriffe zum Wasserhaushalt“"
+      ]
+    },
+    {
+      "id": "fluvial-014",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe zum Wasserhaushalt",
+      "level": "Definition",
+      "question": "Welcher Begriff steht in der Wasserbilanz für die zusammengefasste Verdunstung von Boden und Pflanzen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Infiltration"
+        },
+        {
+          "id": "B",
+          "text": "Haftwasser"
+        },
+        {
+          "id": "C",
+          "text": "Kapillarer Aufstieg"
+        },
+        {
+          "id": "D",
+          "text": "Evapotranspiration"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Evapotranspiration gibt Wasser an die Atmosphäre ab und steht deshalb auf der Verlustseite der Bilanz.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Begriffe zum Wasserhaushalt“"
+      ]
+    },
+    {
+      "id": "fluvial-015",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Flussfracht, Erosion und Hjulström-Diagramm",
+      "level": "Definition",
+      "question": "Welche Frachtart transportiert ein Fluss, wenn er gelöste Calciumionen mitführt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Abrasion"
+        },
+        {
+          "id": "B",
+          "text": "Lösungsfracht"
+        },
+        {
+          "id": "C",
+          "text": "Schwebfracht"
+        },
+        {
+          "id": "D",
+          "text": "Geröllfracht"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Ionen gehören zur Lösungsfracht. Feine Feststoffteilchen würden zur Schwebfracht zählen.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Flussfracht, Erosion und Hjulström-Diagramm“"
+      ]
+    },
+    {
+      "id": "fluvial-016",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Flussfracht, Erosion und Hjulström-Diagramm",
+      "level": "Definition",
+      "question": "Welche Frachtart bilden Ton- und Schluffpartikel, die von Turbulenzen in der Wassersäule gehalten werden?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lösungsfracht"
+        },
+        {
+          "id": "B",
+          "text": "Abrasion"
+        },
+        {
+          "id": "C",
+          "text": "Schwebfracht"
+        },
+        {
+          "id": "D",
+          "text": "Geröllfracht"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Schwebfracht besteht aus festen Partikeln, die durch die Strömung in Schwebe bleiben.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Flussfracht, Erosion und Hjulström-Diagramm“"
+      ]
+    },
+    {
+      "id": "fluvial-017",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Flussfracht, Erosion und Hjulström-Diagramm",
+      "level": "Definition",
+      "question": "Wie heißt die Fracht, die an der Flusssohle rollend, schiebend oder springend bewegt wird?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lösungsfracht"
+        },
+        {
+          "id": "B",
+          "text": "Abrasion"
+        },
+        {
+          "id": "C",
+          "text": "Schwebfracht"
+        },
+        {
+          "id": "D",
+          "text": "Geröllfracht"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Geröllfracht bewegt sich vorwiegend an der Sohle und kann dort das anstehende Gestein abschleifen.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Flussfracht, Erosion und Hjulström-Diagramm“"
+      ]
+    },
+    {
+      "id": "fluvial-018",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Flussfracht, Erosion und Hjulström-Diagramm",
+      "level": "Definition",
+      "question": "Wie heißt das Abschleifen anstehenden Felses durch mitgeführte Gerölle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Geröllfracht"
+        },
+        {
+          "id": "B",
+          "text": "Abrasion"
+        },
+        {
+          "id": "C",
+          "text": "Schwebfracht"
+        },
+        {
+          "id": "D",
+          "text": "Lösungsfracht"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Abrasion ist der Schleifprozess. Geröllfracht ist das Material, das ihn bewirken kann.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Flussfracht, Erosion und Hjulström-Diagramm“"
+      ]
+    },
+    {
+      "id": "fluvial-019",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Gleichgewicht und Talformen",
+      "level": "Definition",
+      "question": "Welche Talform ist besonders eng, weil sich der Fluss wesentlich schneller eintieft, als sich die Talflanken zurückverlagern?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kerbtal"
+        },
+        {
+          "id": "B",
+          "text": "Klamm"
+        },
+        {
+          "id": "C",
+          "text": "Schlucht"
+        },
+        {
+          "id": "D",
+          "text": "Kastental"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "In einer Klamm dominiert Tiefenerosion. Bei einer Schlucht ist die seitliche Erweiterung stärker.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Gleichgewicht und Talformen“",
+        "../material/Tutorium3.pdf, Folien 25–26"
+      ]
+    },
+    {
+      "id": "fluvial-020",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gleichgewicht und Talformen",
+      "level": "Definition",
+      "question": "Tiefenerosion und Hangabtragung erzeugen einen V-förmigen Querschnitt ohne breite Sohle. Welche Talform liegt vor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kerbtal"
+        },
+        {
+          "id": "B",
+          "text": "Kastental"
+        },
+        {
+          "id": "C",
+          "text": "Klamm"
+        },
+        {
+          "id": "D",
+          "text": "Kerbsohlental"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Kerbtal laufen die Hänge zur Talsohle hin zusammen. Ein Kerbsohlental hat bereits einen ausgeprägten Talboden.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Gleichgewicht und Talformen“"
+      ]
+    },
+    {
+      "id": "fluvial-021",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Gleichgewicht und Talformen",
+      "level": "Definition",
+      "question": "Ein Fluss zerschneidet ein Sedimentplateau. Unterschiedlich widerständige Schichten bilden stufenförmige Talwände. Welche spezielle Talform ist gesucht?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kerbsohlental"
+        },
+        {
+          "id": "B",
+          "text": "Canyon"
+        },
+        {
+          "id": "C",
+          "text": "Kastental"
+        },
+        {
+          "id": "D",
+          "text": "Klamm"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Canyon ist in der Kursdarstellung eine besondere Kerbtalform. Die Stufen spiegeln den Wechsel der Gesteinswiderstände wider.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Gleichgewicht und Talformen“",
+        "../material/Tutorium3.pdf, Folien 23 und 27"
+      ]
+    },
+    {
+      "id": "fluvial-022",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gleichgewicht und Talformen",
+      "level": "Definition",
+      "question": "Ein ursprünglich V-förmiges Tal hat durch Aufschüttung einen erkennbaren Talboden erhalten. Wie heißt diese Übergangsform?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Klamm"
+        },
+        {
+          "id": "B",
+          "text": "Kerbtal"
+        },
+        {
+          "id": "C",
+          "text": "Muldental"
+        },
+        {
+          "id": "D",
+          "text": "Kerbsohlental"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Kerbsohlental verbindet sich die Form der Kerbtalhänge mit einer ausgebildeten Sohle.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Gleichgewicht und Talformen“"
+      ]
+    },
+    {
+      "id": "fluvial-023",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gleichgewicht und Talformen",
+      "level": "Definition",
+      "question": "Welcher Taltyp besitzt durch starke Seitenerosion einen kastenartigen Querschnitt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kastental"
+        },
+        {
+          "id": "B",
+          "text": "Canyon"
+        },
+        {
+          "id": "C",
+          "text": "Kerbtal"
+        },
+        {
+          "id": "D",
+          "text": "Klamm"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Kastental verbreitert Seitenerosion die Sohle. In einer Klamm überwiegt dagegen die Eintiefung.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Gleichgewicht und Talformen“"
+      ]
+    },
+    {
+      "id": "fluvial-024",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Verzweigungen und Mäander",
+      "level": "Definition",
+      "question": "Wie heißt das Ufer einer Flussschlinge, an dem die Strömung besonders stark erodiert?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gleithang"
+        },
+        {
+          "id": "B",
+          "text": "Prallhang"
+        },
+        {
+          "id": "C",
+          "text": "Freier Mäander"
+        },
+        {
+          "id": "D",
+          "text": "Talmäander"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Am Prallhang wird Material abgetragen. Gegenüber lagert sich am Gleithang Material ab.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Verzweigungen und Mäander“"
+      ]
+    },
+    {
+      "id": "fluvial-025",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Verzweigungen und Mäander",
+      "level": "Definition",
+      "question": "Wie heißt die Uferseite eines Mäanders, an der der Fluss vorwiegend Material ablagert?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gleithang"
+        },
+        {
+          "id": "B",
+          "text": "Prallhang"
+        },
+        {
+          "id": "C",
+          "text": "Freier Mäander"
+        },
+        {
+          "id": "D",
+          "text": "Talmäander"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Am Gleithang wächst die Ablagerung, während der Fluss am Prallhang das Ufer abträgt.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Verzweigungen und Mäander“"
+      ]
+    },
+    {
+      "id": "fluvial-026",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Verzweigungen und Mäander",
+      "level": "Definition",
+      "question": "Welche Flussschlinge kann ihren Lauf in einem breiten Tal auf eigenen Ablagerungen seitlich verlagern?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Freier Mäander"
+        },
+        {
+          "id": "B",
+          "text": "Vererbter Mäander"
+        },
+        {
+          "id": "C",
+          "text": "Talmäander"
+        },
+        {
+          "id": "D",
+          "text": "Gleitmäander"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Ein freier Mäander entwickelt sich in den Ablagerungen des Flusses. Ein Talmäander ist ins Gelände eingeschnitten.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Verzweigungen und Mäander“"
+      ]
+    },
+    {
+      "id": "fluvial-027",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Verzweigungen und Mäander",
+      "level": "Definition",
+      "question": "Wie heißt eine durch Tiefenerosion in das Gelände eingeschnittene Flussschlinge?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Breitenverzweigung"
+        },
+        {
+          "id": "B",
+          "text": "Erosionsverzweigung"
+        },
+        {
+          "id": "C",
+          "text": "Freier Mäander"
+        },
+        {
+          "id": "D",
+          "text": "Talmäander"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Ein Talmäander ist an das eingeschnittene Tal gebunden. Die Mosel ist das Beispiel der Mitschrift.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Verzweigungen und Mäander“"
+      ]
+    },
+    {
+      "id": "fluvial-028",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Wasserhaushalt und Abfluss",
+      "level": "Verständnis",
+      "question": "Welche Gleichung gibt die sieben Größen des kurzfristigen Schemas aus dem Tutorium mit den richtigen Vorzeichen wieder?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A = N − Zₒ + Zᵤ + V − I − Sₒ"
+        },
+        {
+          "id": "B",
+          "text": "A = N + Zₒ − Zᵤ − V − I + Sₒ"
+        },
+        {
+          "id": "C",
+          "text": "A = N + Zₒ + Zᵤ − V + I + Sₒ"
+        },
+        {
+          "id": "D",
+          "text": "A = N + Zₒ + Zᵤ − V − I − Sₒ"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Zum Niederschlag kommen ober- und unterirdischer Zufluss. Das Schema zieht Verdunstung, Infiltration und Oberflächenspeicherung ab. Es gilt für die Darstellung im Tutorium.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Wasserhaushalt und Abfluss“",
+        "../material/Tutorium3.pdf, Folie 4"
+      ]
+    },
+    {
+      "id": "fluvial-029",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Wasserhaushalt und Hydraulik",
+      "level": "Verständnis",
+      "question": "Für welchen Zeitraum verwendet die Vorlesung die verkürzte Wasserbilanz A = N − V?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Für das langjährige Mittel"
+        },
+        {
+          "id": "B",
+          "text": "Für die Minute des höchsten Niederschlags"
+        },
+        {
+          "id": "C",
+          "text": "Für den ersten Tag eines Hochwassers"
+        },
+        {
+          "id": "D",
+          "text": "Für die Zeit bis zur Abflussspitze"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Folie vereinfacht für das langjährige Mittel. Bei einzelnen Ereignissen spielen unter anderem Speicherung und verzögerter Abfluss eine Rolle.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Wasserhaushalt und Hydraulik“"
+      ]
+    },
+    {
+      "id": "fluvial-030",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Wasserhaushalt und Hydraulik",
+      "level": "Verständnis",
+      "question": "Welche Änderungen verdoppeln jeweils für sich die Reynolds-Zahl Re = V · T / μ bei sonst konstanten Größen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Verdopplung der Wassertiefe T"
+        },
+        {
+          "id": "B",
+          "text": "Halbierung der Wassertiefe T"
+        },
+        {
+          "id": "C",
+          "text": "Verdopplung der Fließgeschwindigkeit V"
+        },
+        {
+          "id": "D",
+          "text": "Verdopplung der kinematischen Viskosität μ"
+        },
+        {
+          "id": "E",
+          "text": "Halbierung der kinematischen Viskosität μ"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "E"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Geschwindigkeit und Tiefe stehen im Zähler. Die Viskosität steht im Nenner, deshalb hat ihre Halbierung denselben Effekt.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Wasserhaushalt und Hydraulik“"
+      ]
+    },
+    {
+      "id": "fluvial-031",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Fluviale Hydraulik",
+      "level": "Verständnis",
+      "question": "Wo erwartest du den Stromstrich in einem geraden, annähernd symmetrischen Flussquerschnitt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Am Ufer unmittelbar über der Sohle"
+        },
+        {
+          "id": "B",
+          "text": "In der Mitte direkt an der Sohle"
+        },
+        {
+          "id": "C",
+          "text": "In der Mitte knapp unter der Oberfläche"
+        },
+        {
+          "id": "D",
+          "text": "Am Ufer auf halber Wassertiefe"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Reibung bremst das Wasser an Sohle und Ufern. In Flusskurven kann sich der Bereich höchster Geschwindigkeit seitlich verlagern.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Fluviale Hydraulik“",
+        "../material/Tutorium3.pdf, Folien 7–9"
+      ]
+    },
+    {
+      "id": "fluvial-032",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Hjulström, Geröll und Mäander",
+      "level": "Verständnis",
+      "question": "Warum kann sehr feines, bindiges Sediment trotz geringer Einzelkornmasse schwerer zu erodieren sein als Sand?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Der Ton muss vor der Erosion vollständig in Lösung gehen."
+        },
+        {
+          "id": "B",
+          "text": "Das Gewicht eines einzelnen Tonpartikels übersteigt das eines Sandkorns."
+        },
+        {
+          "id": "C",
+          "text": "Kohäsion hält die feinen Teilchen zusammen."
+        },
+        {
+          "id": "D",
+          "text": "Die Erosionsschwelle sinkt bei jeder Abnahme der Korngröße."
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Zum Ablösen müssen die Bindungskräfte überwunden werden. Bereits gelöste feine Teilchen können lange in Schwebe bleiben.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Hjulström, Geröll und Mäander“",
+        "../material/Tutorium3.pdf, Folien 16–19"
+      ]
+    },
+    {
+      "id": "fluvial-033",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Flussfracht, Erosion und Hjulström-Diagramm",
+      "level": "Verständnis",
+      "question": "Welche Aussagen zu den Grenzkurven des Hjulström-Diagramms stimmen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zwischen den Kurven wird ruhendes Sediment zwangsläufig neu erodiert."
+        },
+        {
+          "id": "B",
+          "text": "Unterhalb der unteren Kurve setzt Ablagerung ein."
+        },
+        {
+          "id": "C",
+          "text": "Die obere Kurve markiert den Beginn der Erosion."
+        },
+        {
+          "id": "D",
+          "text": "Die untere Kurve gibt die Mindestgeschwindigkeit für die Erosion ruhender Körner an."
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Zwischen den Grenzen kann bereits bewegtes Material weitertransportiert werden, obwohl die Geschwindigkeit zur neuen Mobilisierung nicht ausreicht.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Flussfracht, Erosion und Hjulström-Diagramm“",
+        "../material/Tutorium3.pdf, Folie 16"
+      ]
+    },
+    {
+      "id": "fluvial-034",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Hjulström, Geröll und Mäander",
+      "level": "Verständnis",
+      "question": "Welche Einregelung abgelagerter Gerölle zeigt die Abbildung aus dem Tutorium?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dachschindelartige Überdeckung"
+        },
+        {
+          "id": "B",
+          "text": "Längsachsen quer zur Strömung"
+        },
+        {
+          "id": "C",
+          "text": "Durchweg senkrecht auf der Sohle stehende Längsachsen"
+        },
+        {
+          "id": "D",
+          "text": "Längsachsen parallel zur Strömung"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Abbildung zeigt eine Vorzugsrichtung quer zur Strömung und eine Überlappung wie bei Dachschindeln.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Hjulström, Geröll und Mäander“",
+        "../material/Tutorium3.pdf, Folie 14"
+      ]
+    },
+    {
+      "id": "fluvial-035",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Verzweigungen und Mäander",
+      "level": "Verständnis",
+      "question": "Ein Fluss teilt sich um selbst aufgeschüttete Kiesbänke in mehrere Arme. Welcher Prozess ist gemeint?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Erosionsverzweigung"
+        },
+        {
+          "id": "B",
+          "text": "Rückschreitende Erosion"
+        },
+        {
+          "id": "C",
+          "text": "Breitenverzweigung"
+        },
+        {
+          "id": "D",
+          "text": "Mäanderabschnürung"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei der Breitenverzweigung entstehen die Hindernisse durch Ablagerung. Bei der Erosionsverzweigung widersteht anstehendes Gestein der Abtragung.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Verzweigungen und Mäander“"
+      ]
+    },
+    {
+      "id": "fluvial-036",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Hjulström, Geröll und Mäander",
+      "level": "Verständnis",
+      "question": "Welche Änderung des Grundrisses unterscheidet den Gleitmäander vom vererbten Mäander während der Eintiefung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Der vererbte Mäander vergrößert seine Schlingenweite stärker."
+        },
+        {
+          "id": "B",
+          "text": "Beim Gleitmäander bleibt die Schlingenweite erhalten."
+        },
+        {
+          "id": "C",
+          "text": "Beim Gleitmäander nimmt die Schlingenweite zu."
+        },
+        {
+          "id": "D",
+          "text": "Beide verlieren bei der Eintiefung ihren gebogenen Grundriss."
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der vererbte Mäander behält den früheren Grundriss weitgehend bei. Der Gleitmäander weitet die Schlinge während des Einschneidens.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Hjulström, Geröll und Mäander“"
+      ]
+    },
+    {
+      "id": "fluvial-037",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Längsprofil, Erosionsbasis und Akkumulation",
+      "level": "Verständnis",
+      "question": "Wodurch können Knicke im Längsprofil eines Flusses entstehen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eine tektonische Störung versetzt den Untergrund."
+        },
+        {
+          "id": "B",
+          "text": "Die Widerständigkeit des Gesteins wechselt."
+        },
+        {
+          "id": "C",
+          "text": "Rückschreitende Erosion verlagert eine Gefällestufe."
+        },
+        {
+          "id": "D",
+          "text": "Ein See wirkt als lokale Erosionsbasis."
+        },
+        {
+          "id": "E",
+          "text": "Der Stromstrich wechselt bei konstantem Gefälle die Uferseite."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Ein Profilknick kennzeichnet eine Gefälleänderung in Fließrichtung. Die seitliche Verlagerung des Stromstrichs betrifft den Querschnitt.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Längsprofil, Erosionsbasis und Akkumulation“",
+        "../material/Tutorium3.pdf, Folie 32"
+      ]
+    },
+    {
+      "id": "fluvial-038",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Terrassen",
+      "level": "Verständnis",
+      "question": "Welche drei übergeordneten Ursachen der Flussterrassenbildung nennt der Kurs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dachschindelartige Gerölleinregelung"
+        },
+        {
+          "id": "B",
+          "text": "Meeresspiegelschwankungen"
+        },
+        {
+          "id": "C",
+          "text": "Klimaschwankungen"
+        },
+        {
+          "id": "D",
+          "text": "Regelmäßiger Wechsel von Prall- und Gleithang"
+        },
+        {
+          "id": "E",
+          "text": "Krustenbewegungen"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "E"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Hebung und Meeresspiegeländerungen verschieben das relative Erosionsniveau. Das Klima beeinflusst Wasserführung und Fracht.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Terrassen“",
+        "../material/Tutorium3.pdf, Folie 44"
+      ]
+    },
+    {
+      "id": "fluvial-039",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Terrassen",
+      "level": "Verständnis",
+      "question": "Welche Phasenfolge hinterlässt eine Akkumulationsterrasse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aufschüttung → Tiefenerosion → vollständiges Wiederauffüllen"
+        },
+        {
+          "id": "B",
+          "text": "Tiefenerosion → Aufschüttung → erneute Tiefenerosion"
+        },
+        {
+          "id": "C",
+          "text": "Seitenerosion → Aufschüttung → weitere Aufschüttung"
+        },
+        {
+          "id": "D",
+          "text": "Tiefenerosion → Seitenerosion im Fels → erneute Tiefenerosion"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Fluss schneidet sich in den früheren Aufschüttungstalboden ein. Reste davon liegen anschließend erhöht am Talrand.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Terrassen“",
+        "../material/Tutorium3.pdf, Folie 44"
+      ]
+    },
+    {
+      "id": "fluvial-040",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Terrassen",
+      "level": "Verständnis",
+      "question": "Warum ist die Gleichsetzung von Flussterrassen und Denudationsterrassen mit ehemaligen Talböden zu weit gefasst?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eine Flussterrasse entsteht ausschließlich am heutigen Flussbett."
+        },
+        {
+          "id": "B",
+          "text": "Eine Denudationsterrasse kann durch das Ausstreichen einer widerständigen Schicht am Hang entstehen."
+        },
+        {
+          "id": "C",
+          "text": "Denudationsterrassen gehen stets auf Flussaufschüttung zurück."
+        },
+        {
+          "id": "D",
+          "text": "Felssohlenterrassen entstehen ohne frühere Talsohle."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Eine Stufe am Hang kann durch unterschiedliche Gesteinswiderstände entstehen. Sie belegt für sich allein keinen früheren Flusslauf.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Terrassen“",
+        "../material/Tutorium3.pdf, Folie 43"
+      ]
+    },
+    {
+      "id": "fluvial-041",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Längsprofil, Erosionsbasis und Akkumulation",
+      "level": "Verständnis",
+      "question": "Ein Bach tritt aus dem Gebirge in eine Ebene aus und lagert bei starkem Gefälleverlust fächerförmig Schotter ab. Was entsteht?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mündungsdelta"
+        },
+        {
+          "id": "B",
+          "text": "Umlaufberg"
+        },
+        {
+          "id": "C",
+          "text": "Felssohlenterrasse"
+        },
+        {
+          "id": "D",
+          "text": "Schwemmfächer"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Durch den Gefälleverlust sinkt die Transportfähigkeit. Ein Delta wäre an einer Mündung in ein aufnehmendes Gewässer zu erwarten.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Längsprofil, Erosionsbasis und Akkumulation“",
+        "../material/Tutorium3.pdf, Folie 36"
+      ]
+    },
+    {
+      "id": "fluvial-042",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Flussfracht, Erosion und Hjulström-Diagramm",
+      "level": "Verständnis",
+      "question": "Welche Gruppen enthalten ausschließlich im Tutorium genannte Einflussgrößen der fluvialen Erosion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wassertiefe und Wassermenge"
+        },
+        {
+          "id": "B",
+          "text": "Talbreite und Anzahl früherer Flussterrassen"
+        },
+        {
+          "id": "C",
+          "text": "Gefälle und Fließgeschwindigkeit"
+        },
+        {
+          "id": "D",
+          "text": "Geröll und Rauigkeit der Flusssohle"
+        },
+        {
+          "id": "E",
+          "text": "Länge des Flusses und Zahl der Altarme"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Wasserbewegung, mitgeführte Gerölle und die Beschaffenheit des Betts beeinflussen die Erosionswirkung.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Flussfracht, Erosion und Hjulström-Diagramm“",
+        "../material/Tutorium3.pdf, Folie 13",
+        "Tutorium Fragen.md"
+      ]
+    },
+    {
+      "id": "fluvial-043",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Terrassen",
+      "level": "Verständnis",
+      "question": "Welche Abfolge führt zu einer Felssohlenterrasse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aufschüttung → weitere Aufschüttung → Verbreiterung der Kiesbank"
+        },
+        {
+          "id": "B",
+          "text": "Eintiefung → seitliche Erweiterung im Fels → erneute Eintiefung"
+        },
+        {
+          "id": "C",
+          "text": "Seitlicher Abtrag → Auffüllung → Überdeckung des früheren Talbodens"
+        },
+        {
+          "id": "D",
+          "text": "Eintiefung → Aufschüttung von Kies → Zerschneidung des Kieskörpers"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Seitenerosion schafft eine Felssohle. Schneidet sich der Fluss erneut ein, bleiben Teile dieser Sohle höher am Hang erhalten.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Terrassen“",
+        "../material/Tutorium3.pdf, Folie 44"
+      ]
+    },
+    {
+      "id": "fluvial-044",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Abflussregime und Flusssysteme",
+      "level": "Verständnis",
+      "question": "Welche Abflussmaxima passen zu den Regimen der Lernnotiz?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ozeanisch – im Sommer durch Gletscherschmelze"
+        },
+        {
+          "id": "B",
+          "text": "Nival – zur Zeit der Schneeschmelze"
+        },
+        {
+          "id": "C",
+          "text": "Glazial – im Winter durch Schneeakkumulation"
+        },
+        {
+          "id": "D",
+          "text": "Glazial – im Sommer durch Eisschmelze"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Glaziale und nivale Regime unterscheiden sich über die Art der Schmelzwasserzufuhr. Für das ozeanische Beispiel ist ein Wintermaximum notiert.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Abflussregime und Flusssysteme“"
+      ]
+    },
+    {
+      "id": "fluvial-045",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Fluviale Hydraulik",
+      "level": "Verständnis",
+      "question": "Welche Strömungsmerkmale sind richtig zugeordnet?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Laminar – ausgeprägte Wirbel zwischen den Strömungsschichten"
+        },
+        {
+          "id": "B",
+          "text": "Turbulent – Verwirbelungen"
+        },
+        {
+          "id": "C",
+          "text": "Schießend – Fließgeschwindigkeit kleiner als die Wellenausbreitungsgeschwindigkeit"
+        },
+        {
+          "id": "D",
+          "text": "Laminar – annähernd parallele Teilchenbahnen"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Laminar und turbulent beschreiben das Bewegungsmuster. Beim schießenden Abfluss übertrifft die Fließgeschwindigkeit die Wellenausbreitungsgeschwindigkeit.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Fluviale Hydraulik“"
+      ]
+    },
+    {
+      "id": "fluvial-046",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Hjulström, Geröll und Mäander",
+      "level": "Verständnis",
+      "question": "Was bleibt nach der Abschnürung eines eingeschnittenen Mäanders zurück?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Der Umlaufberg als früher umflossener Geländekern"
+        },
+        {
+          "id": "B",
+          "text": "Ein Umlaufberg aus dem neu aufgeschütteten Flussbett"
+        },
+        {
+          "id": "C",
+          "text": "Ein Umlauftal als neu entstandene Abkürzung"
+        },
+        {
+          "id": "D",
+          "text": "Das Umlauftal als ehemalige Flussschlinge"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Umlauftal zeichnet den alten, längeren Weg nach. Der Geländekern innerhalb der ehemaligen Schlinge heißt Umlaufberg.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Hjulström, Geröll und Mäander“"
+      ]
+    },
+    {
+      "id": "fluvial-047",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Abfluss und Talformen",
+      "level": "Verständnis",
+      "question": "Welche Aussagen zu Zwischenabfluss, Terrassen und Talformen treffen zu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Der charakteristische Jahresgang des Abflusses heißt Zwischenabfluss."
+        },
+        {
+          "id": "B",
+          "text": "Jede Denudationsterrasse ist ein ehemaliger Flusstalboden."
+        },
+        {
+          "id": "C",
+          "text": "Beim Canyon können unterschiedlich widerständige Schichten stufenförmige Talwände erzeugen."
+        },
+        {
+          "id": "D",
+          "text": "Zwischenabfluss ist eine seitliche Wasserbewegung im Untergrund."
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Jahresgang heißt Abflussregime. Stufen an einem Hang können auch durch widerständige Gesteinsschichten entstehen. Die Canyon-Aussage bezieht sich auf die spezielle Form im Sedimentplateau.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Aussagen zu Abfluss, Terrassen und Talformen, PDF-Seite 43“",
+        "../material/Tutorium3.pdf, Folie 43",
+        "../material/Tutorium3.pdf, Folie 23"
+      ]
+    },
+    {
+      "id": "fluvial-048",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Längsprofil, Erosionsbasis und Akkumulation",
+      "level": "Verständnis",
+      "question": "Welche Aussagen über die Erosionsbasis treffen zu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die Erosionsbasis bezeichnet den Ort der höchsten Fließgeschwindigkeit."
+        },
+        {
+          "id": "B",
+          "text": "Die Erosionsbasis entspricht der Höhe der Quelle."
+        },
+        {
+          "id": "C",
+          "text": "Ein zwischengeschalteter See kann als lokale Erosionsbasis wirken."
+        },
+        {
+          "id": "D",
+          "text": "Das Mündungsniveau begrenzt die mögliche Eintiefung."
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Fluss stellt sein Längsprofil auf ein tiefer gelegenes Bezugsniveau ein. Bei exorheischen Systemen bildet der Meeresspiegel die Haupterosionsbasis.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Längsprofil, Erosionsbasis und Akkumulation“"
+      ]
+    },
+    {
+      "id": "fluvial-049",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Flussfracht, Erosion und Hjulström-Diagramm",
+      "level": "Verständnis",
+      "question": "Die Strömung sinkt für eine bestimmte Korngröße unter die Erosionsgrenze, bleibt aber über der Ablagerungsgrenze. Was folgt im Hjulström-Modell?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ruhende Körner werden jetzt leichter mobilisiert als oberhalb der Erosionsgrenze."
+        },
+        {
+          "id": "B",
+          "text": "Alle bewegten Körner setzen sich sofort ab."
+        },
+        {
+          "id": "C",
+          "text": "Ruhende Körner derselben Größe werden nicht neu mobilisiert."
+        },
+        {
+          "id": "D",
+          "text": "Bereits bewegte Körner können weitertransportiert werden."
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die zur Aufnahme nötige Geschwindigkeit kann höher sein als die für den Weitertransport. Erst unter der unteren Grenzkurve setzt die Ablagerung ein.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Flussfracht, Erosion und Hjulström-Diagramm“",
+        "../material/Tutorium3.pdf, Folie 17"
+      ]
+    },
+    {
+      "id": "fluvial-050",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Längsprofil, Erosionsbasis und Akkumulation",
+      "level": "Verständnis",
+      "question": "Ein Fluss schüttet im Mündungsbereich Sediment auf, das seinen Abfluss in mehrere Arme lenkt. Welche Form ist gemeint?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delta"
+        },
+        {
+          "id": "B",
+          "text": "Umlauftal"
+        },
+        {
+          "id": "C",
+          "text": "Schwemmfächer am Gebirgsaustritt"
+        },
+        {
+          "id": "D",
+          "text": "Kerbsohlental"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Delta prägen Ablagerungen an der Mündung den Verlauf der Flussarme. Die Form kann annähernd dreieckig sein.",
+      "source": [
+        "../lernnotizen/2026-11-08-fluviales-system.md, Abschnitt „Längsprofil, Erosionsbasis und Akkumulation“",
+        "../material/Tutorium3.pdf, Folie 36"
+      ]
+    }
+  ],
+  "reviewItems": []
+}

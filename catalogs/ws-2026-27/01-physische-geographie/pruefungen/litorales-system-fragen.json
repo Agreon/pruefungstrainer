@@ -1,0 +1,1343 @@
+{
+  "version": 1,
+  "category": "Litorales System",
+  "description": "Übungsfragen mit Einfach- und Mehrfachauswahl. Nach der Antwort erscheinen die Erklärung und die zugehörigen Quellen.",
+  "items": [
+    {
+      "id": "litoral-001",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Litorale Serie an einer Lockermaterialküste",
+      "level": "Definition",
+      "question": "Wie heißt im Küstenprofil das Sand- oder Kiesriff im ständig überfluteten Flachwasser?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dünengürtel"
+        },
+        {
+          "id": "B",
+          "text": "Strandwall"
+        },
+        {
+          "id": "C",
+          "text": "Barre"
+        },
+        {
+          "id": "D",
+          "text": "Nehrung"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Barre liegt unter Wasser. Ein Strandwall liegt höher auf der Hochschorre.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Litorale Serie an einer Lockermaterialküste“"
+      ]
+    },
+    {
+      "id": "litoral-002",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Litorale Serie an einer Lockermaterialküste",
+      "level": "Definition",
+      "question": "Welcher Abschnitt der Schorre liegt unter dem mittleren Niedrigwasser?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hochschorre"
+        },
+        {
+          "id": "B",
+          "text": "Unterwasserschorre"
+        },
+        {
+          "id": "C",
+          "text": "Sturmschorre"
+        },
+        {
+          "id": "D",
+          "text": "Gezeitenschorre"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Unterwasserschorre bleibt im gewöhnlichen Gezeitenverlauf überflutet. Oberhalb schließt die Gezeitenschorre an.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Litorale Serie an einer Lockermaterialküste“"
+      ]
+    },
+    {
+      "id": "litoral-003",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Litorale Serie an einer Lockermaterialküste",
+      "level": "Definition",
+      "question": "Wie heißt der Küstenabschnitt zwischen mittlerem Niedrig- und Hochwasser?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sturmschorre"
+        },
+        {
+          "id": "B",
+          "text": "Gezeitenschorre"
+        },
+        {
+          "id": "C",
+          "text": "Hochschorre"
+        },
+        {
+          "id": "D",
+          "text": "Strandwall"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Gezeitenschorre fällt im Wechsel der Gezeiten trocken und wird wieder überflutet.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Litorale Serie an einer Lockermaterialküste“"
+      ]
+    },
+    {
+      "id": "litoral-004",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Litorale Serie an einer Lockermaterialküste",
+      "level": "Definition",
+      "question": "Wie heißt der Teil der Schorre oberhalb des mittleren Hochwassers, auf dem sich der Strandwall befindet?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gezeitenschorre"
+        },
+        {
+          "id": "B",
+          "text": "Barre"
+        },
+        {
+          "id": "C",
+          "text": "Hochschorre"
+        },
+        {
+          "id": "D",
+          "text": "Unterwasserschorre"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Hochschorre liegt oberhalb der Gezeitenschorre. Der Strandwall ist eine einzelne Form auf dieser Fläche.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Litorale Serie an einer Lockermaterialküste“"
+      ]
+    },
+    {
+      "id": "litoral-005",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Litorale Serie an einer Lockermaterialküste",
+      "level": "Definition",
+      "question": "Welcher Begriff hebt ausdrücklich hervor, dass ein Teil des Küstenprofils erst bei Sturm überflutet wird?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sturmschorre"
+        },
+        {
+          "id": "B",
+          "text": "Gezeitenschorre"
+        },
+        {
+          "id": "C",
+          "text": "Unterwasserschorre"
+        },
+        {
+          "id": "D",
+          "text": "Barre"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Sturmschorre wird erst bei außergewöhnlich hohem Wasserstand während eines Sturms erreicht.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Litorale Serie an einer Lockermaterialküste“"
+      ]
+    },
+    {
+      "id": "litoral-006",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Litorale Serie an einer Lockermaterialküste",
+      "level": "Definition",
+      "question": "Ein küstenparalleler Rücken aus Sand und Kies auf der Hochschorre besitzt landwärts eine Rinne. Welche Form ist gemeint?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nehrungshaken"
+        },
+        {
+          "id": "B",
+          "text": "Strandwall"
+        },
+        {
+          "id": "C",
+          "text": "Priel"
+        },
+        {
+          "id": "D",
+          "text": "Barre"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Strandwall liegt oberhalb des mittleren Hochwassers. Die Barre liegt dagegen im überfluteten Bereich.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Litorale Serie an einer Lockermaterialküste“"
+      ]
+    },
+    {
+      "id": "litoral-007",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Kliffküste",
+      "level": "Definition",
+      "question": "Wie heißt die durch Brandungsarbeit geprägte Felsfläche am Fuß eines Kliffs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Brandungshohlkehle"
+        },
+        {
+          "id": "B",
+          "text": "Abrasionsplattform"
+        },
+        {
+          "id": "C",
+          "text": "Meerhalde"
+        },
+        {
+          "id": "D",
+          "text": "Kliffhalde"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Abrasionsplattform kann kliffnah mit Geröll bedeckt sein. An ihrem seewärtigen Rand schließt die Meerhalde an.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Kliffküste“"
+      ]
+    },
+    {
+      "id": "litoral-008",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Kliffküste",
+      "level": "Definition",
+      "question": "Wellen unterspülen ein Kliff und erzeugen eine Einbuchtung im Fels. Wie heißt diese Form?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Brandungshohlkehle"
+        },
+        {
+          "id": "B",
+          "text": "Meerhalde"
+        },
+        {
+          "id": "C",
+          "text": "Abrasionsplattform"
+        },
+        {
+          "id": "D",
+          "text": "Kliffhalde"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Brandungshohlkehle ist die Unterschneidung im Kliff. Darüberliegender Fels kann abstürzen.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Kliffküste“"
+      ]
+    },
+    {
+      "id": "litoral-009",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Kliffküste",
+      "level": "Definition",
+      "question": "Wie heißt der direkt am Klifffuß liegende, noch nicht abtransportierte Absturzschutt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Brandungshohlkehle"
+        },
+        {
+          "id": "B",
+          "text": "Abrasionsplattform"
+        },
+        {
+          "id": "C",
+          "text": "Kliffhalde"
+        },
+        {
+          "id": "D",
+          "text": "Meerhalde"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Kliffhalde liegt am Fuß des Kliffs. Die Meerhalde befindet sich weiter seewärts.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Kliffküste“"
+      ]
+    },
+    {
+      "id": "litoral-010",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Kliffküste",
+      "level": "Definition",
+      "question": "Wie heißt die Geröll- oder Felsböschung am seewärtigen Außenrand der Abrasionsplattform?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meerhalde"
+        },
+        {
+          "id": "B",
+          "text": "Brandungshohlkehle"
+        },
+        {
+          "id": "C",
+          "text": "Abrasionsplattform"
+        },
+        {
+          "id": "D",
+          "text": "Kliffhalde"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Meerhalde grenzt die Plattform seewärts ab. Die Kliffhalde liegt auf ihrer landwärtigen Seite.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Kliffküste“"
+      ]
+    },
+    {
+      "id": "litoral-011",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gezeiten und Tidenströmung",
+      "level": "Definition",
+      "question": "Welche Größe erhält man, wenn man vom Hochwasserstand den zugehörigen Niedrigwasserstand abzieht?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tide"
+        },
+        {
+          "id": "B",
+          "text": "Flutstrom"
+        },
+        {
+          "id": "C",
+          "text": "Tidenhub"
+        },
+        {
+          "id": "D",
+          "text": "Ebbstrom"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Tidenhub ist ein Höhenunterschied. Die Dauer eines Gezeitenzyklus bezeichnet man als Tide.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Gezeiten und Tidenströmung“"
+      ]
+    },
+    {
+      "id": "litoral-012",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gezeiten",
+      "level": "Definition",
+      "question": "Wie heißt im Kurs der Zeitraum von einem Niedrigwasser bis zum nächsten?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ebbstrom"
+        },
+        {
+          "id": "B",
+          "text": "Flutstrom"
+        },
+        {
+          "id": "C",
+          "text": "Tide"
+        },
+        {
+          "id": "D",
+          "text": "Kentern"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Eine Tide umfasst Anstieg und Abfall des Wasserspiegels. Der Tidenhub beschreibt die Höhendifferenz.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Gezeiten und Tidenströmung“"
+      ]
+    },
+    {
+      "id": "litoral-013",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gezeiten und Tidenströmung",
+      "level": "Definition",
+      "question": "Welcher Strom führt beim Wasseranstieg im vereinfachten Küstenmodell Wasser landwärts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ebbstrom"
+        },
+        {
+          "id": "B",
+          "text": "Kentern"
+        },
+        {
+          "id": "C",
+          "text": "Tidenhub"
+        },
+        {
+          "id": "D",
+          "text": "Flutstrom"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Flutstrom bewegt Wasser landwärts. In einem Ästuar kann er Flusswasser aufstauen.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Gezeiten und Tidenströmung“"
+      ]
+    },
+    {
+      "id": "litoral-014",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gezeiten und Tidenströmung",
+      "level": "Definition",
+      "question": "Welche Gezeitenströmung bewegt sich im Kursmodell bei fallendem Wasserstand seewärts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ebbstrom"
+        },
+        {
+          "id": "B",
+          "text": "Kentern"
+        },
+        {
+          "id": "C",
+          "text": "Tidenhub"
+        },
+        {
+          "id": "D",
+          "text": "Tide"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Ebbstrom führt Wasser seewärts. In einem Ästuar kann ihn der Flussabfluss verstärken.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Gezeiten und Tidenströmung“"
+      ]
+    },
+    {
+      "id": "litoral-015",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gezeiten und Tidenströmung",
+      "level": "Definition",
+      "question": "Wie nennt man den Wechsel der Gezeitenströmung mit einem kurzen Stillstand?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tide"
+        },
+        {
+          "id": "B",
+          "text": "Flutstrom"
+        },
+        {
+          "id": "C",
+          "text": "Kentern"
+        },
+        {
+          "id": "D",
+          "text": "Tidenhub"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Kentern lässt die Strömung vorübergehend nach. Dadurch kann sich Sediment absetzen.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Gezeiten und Tidenströmung“"
+      ]
+    },
+    {
+      "id": "litoral-016",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gezeitenküsten",
+      "level": "Definition",
+      "question": "Wie heißt eine durch Gezeiten beeinflusste, häufig trichterförmig erweiterte Flussmündung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ästuar"
+        },
+        {
+          "id": "B",
+          "text": "Priel"
+        },
+        {
+          "id": "C",
+          "text": "Haff"
+        },
+        {
+          "id": "D",
+          "text": "Delta"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Im Ästuar treffen der Fluss und die wechselnden Gezeitenströme aufeinander.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Ästuar, Watt und Marsch“"
+      ]
+    },
+    {
+      "id": "litoral-017",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gezeitenküsten",
+      "level": "Definition",
+      "question": "Wie nennt man das Gemisch aus Süß- und Salzwasser, das etwa an Flussmündungen entsteht?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Flusswasser vor der Mündung"
+        },
+        {
+          "id": "B",
+          "text": "Reines Niederschlagswasser"
+        },
+        {
+          "id": "C",
+          "text": "Unvermischtes Meerwasser"
+        },
+        {
+          "id": "D",
+          "text": "Brackwasser"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Brackwasser entsteht, wenn salzhaltiges Meerwasser und Süßwasser zusammenkommen. Ihre unterschiedliche Dichte kann eine Schichtung begünstigen.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Ästuar, Watt und Marsch“"
+      ]
+    },
+    {
+      "id": "litoral-018",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gezeitenküsten",
+      "level": "Definition",
+      "question": "Welche Sand- oder Schlickfläche wird im Gezeitenrhythmus überflutet und fällt wieder trocken?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Priel"
+        },
+        {
+          "id": "B",
+          "text": "Watt"
+        },
+        {
+          "id": "C",
+          "text": "Ästuar"
+        },
+        {
+          "id": "D",
+          "text": "Marsch"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Watt wird regelmäßig überflutet. Durch Sedimentablagerung und Aufhöhung kann daraus Marsch entstehen.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Ästuar, Watt und Marsch“"
+      ]
+    },
+    {
+      "id": "litoral-019",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gezeitenküsten",
+      "level": "Definition",
+      "question": "Wie heißt eine Rinne, über die Wasser innerhalb des Watts zu- und abfließt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seegatt"
+        },
+        {
+          "id": "B",
+          "text": "Strandrinne"
+        },
+        {
+          "id": "C",
+          "text": "Ästuar"
+        },
+        {
+          "id": "D",
+          "text": "Priel"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Priel durchzieht die Wattfläche. Ein Seegatt ist ein größerer Durchlass zwischen Küsteninseln.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Ästuar, Watt und Marsch“"
+      ]
+    },
+    {
+      "id": "litoral-020",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gezeitenküsten",
+      "level": "Definition",
+      "question": "Welche Landschaft entsteht durch allmähliche Aufhöhung und Verlandung von Wattflächen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ästuar"
+        },
+        {
+          "id": "B",
+          "text": "Watt"
+        },
+        {
+          "id": "C",
+          "text": "Marsch"
+        },
+        {
+          "id": "D",
+          "text": "Nehrung"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei nachlassender Strömung kann sich Material absetzen. Aus dem erhöhten Watt kann Marsch hervorgehen.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Ästuar, Watt und Marsch“"
+      ]
+    },
+    {
+      "id": "litoral-021",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Ausgleichsküste",
+      "level": "Definition",
+      "question": "Wellen laufen schräg auf den Strand auf. Der Rücklauf folgt stärker dem Gefälle. Wie heißt der resultierende seitliche Sedimenttransport?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Strandversetzung"
+        },
+        {
+          "id": "B",
+          "text": "Windabrasion"
+        },
+        {
+          "id": "C",
+          "text": "Spüldenudation"
+        },
+        {
+          "id": "D",
+          "text": "Deflation"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Zickzackbewegung der Körner führt zu einem Nettotransport entlang der Küste. Diesen nennt man Strandversetzung.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Strandversetzung und Ausgleichsküste“"
+      ]
+    },
+    {
+      "id": "litoral-022",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Ausgleichsküste",
+      "level": "Definition",
+      "question": "Welcher langgestreckte Ablagerungskörper kann eine Bucht gegenüber dem offenen Meer abriegeln?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Strandversetzung"
+        },
+        {
+          "id": "B",
+          "text": "Nehrung"
+        },
+        {
+          "id": "C",
+          "text": "Lagune/Haff"
+        },
+        {
+          "id": "D",
+          "text": "Seegatt"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Eine Nehrung wächst durch Sedimentanlagerung. Hinter ihr kann sich eine Lagune bilden.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Strandversetzung und Ausgleichsküste“"
+      ]
+    },
+    {
+      "id": "litoral-023",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Ausgleichsküste",
+      "level": "Definition",
+      "question": "Wie heißt der flache Wasserbereich, den eine Nehrung im beschriebenen Küstenmodell vom offenen Meer abtrennt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lagune/Haff"
+        },
+        {
+          "id": "B",
+          "text": "Seegatt"
+        },
+        {
+          "id": "C",
+          "text": "Nehrung"
+        },
+        {
+          "id": "D",
+          "text": "Strandversetzung"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Lagune oder das Haff ist der Wasserkörper. Die Nehrung ist die trennende Sedimentform.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Strandversetzung und Ausgleichsküste“"
+      ]
+    },
+    {
+      "id": "litoral-024",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Ausgleichsküste",
+      "level": "Definition",
+      "question": "Wie heißt ein durch Gezeitenströmungen offengehaltener Durchlass zwischen Küsteninseln?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seegatt"
+        },
+        {
+          "id": "B",
+          "text": "Nehrung"
+        },
+        {
+          "id": "C",
+          "text": "Lagune/Haff"
+        },
+        {
+          "id": "D",
+          "text": "Strandversetzung"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Ein Seegatt verbindet das offene Meer mit dem Bereich hinter den Inseln. Im Watt verzweigt sich der Wasserweg in Priele.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Strandversetzung und Ausgleichsküste“"
+      ]
+    },
+    {
+      "id": "litoral-025",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Gezeiten und Tidenströmung",
+      "level": "Verständnis",
+      "question": "Bei welchen Mondphasen liegen Sonne, Erde und Mond annähernd auf einer Achse, sodass eine Springtide auftreten kann?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Erstes Viertel"
+        },
+        {
+          "id": "B",
+          "text": "Letztes Viertel"
+        },
+        {
+          "id": "C",
+          "text": "Neumond"
+        },
+        {
+          "id": "D",
+          "text": "Vollmond"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei Neu- und Vollmond verstärken sich die gezeitenerzeugenden Wirkungen. Die rechtwinklige Konstellation gehört zur Nipptide.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Gezeiten und Tidenströmung“",
+        "../material/Kap9 litorales system.pdf, S. 42"
+      ]
+    },
+    {
+      "id": "litoral-026",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gezeiten und Tidenströmung",
+      "level": "Verständnis",
+      "question": "Unter welchem Winkel erscheinen Sonne und Mond von der Erde aus bei Nipptide ungefähr zueinander?",
+      "options": [
+        {
+          "id": "A",
+          "text": "90°"
+        },
+        {
+          "id": "B",
+          "text": "180°"
+        },
+        {
+          "id": "C",
+          "text": "45°"
+        },
+        {
+          "id": "D",
+          "text": "0°"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei rechtwinkliger Stellung schwächen sich die gezeitenerzeugenden Wirkungen von Sonne und Mond teilweise ab.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Gezeiten und Tidenströmung“",
+        "../material/Kap9 litorales system.pdf, S. 42"
+      ]
+    },
+    {
+      "id": "litoral-027",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Küstenprofil und Valentin-Schema",
+      "level": "Verständnis",
+      "question": "Wie sind die positiven Achsenrichtungen im Küstenschema nach Valentin beschriftet?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+y steht für Untertauchen."
+        },
+        {
+          "id": "B",
+          "text": "+x steht für Vorbau durch Sedimentation."
+        },
+        {
+          "id": "C",
+          "text": "+x steht für Zerstörung durch Abtragung."
+        },
+        {
+          "id": "D",
+          "text": "+y steht für Auftauchen."
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die horizontale Achse erfasst Vorbau und Abtragung, die vertikale Achse Auftauchen und Untertauchen.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Küstenprofil und Valentin-Schema“"
+      ]
+    },
+    {
+      "id": "litoral-028",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Küstenprofil und Valentin-Schema",
+      "level": "Verständnis",
+      "question": "Im Valentin-Schema sind x = +3 und y = −3 gegeben. Was folgt für die Küstenlinie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die Küste bleibt in der Bilanz stationär."
+        },
+        {
+          "id": "B",
+          "text": "Die beiden Prozesse verstärken einander."
+        },
+        {
+          "id": "C",
+          "text": "Die Küste weicht wegen des negativen y-Werts zurück."
+        },
+        {
+          "id": "D",
+          "text": "Die Küste rückt wegen des positiven x-Werts vor."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Summe x + y ist null. Vorbau und Untertauchen gleichen einander aus, obwohl beide Prozesse weiterwirken.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Küstenprofil und Valentin-Schema“"
+      ]
+    },
+    {
+      "id": "litoral-029",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Wellen und Brandung",
+      "level": "Verständnis",
+      "question": "Zwei aufeinanderfolgende Wellenberge liegen 24 m auseinander. An einem Messpunkt vergehen zwischen ihnen 6 s. Wie groß ist die Wellengeschwindigkeit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 m/s"
+        },
+        {
+          "id": "B",
+          "text": "4 m/s"
+        },
+        {
+          "id": "C",
+          "text": "0,25 m/s"
+        },
+        {
+          "id": "D",
+          "text": "144 m/s"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Wellengeschwindigkeit ist Wellenlänge geteilt durch Periode. 24 m geteilt durch 6 s ergeben 4 m/s.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Wellen und Brandung“"
+      ]
+    },
+    {
+      "id": "litoral-030",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Wellen, Rücklauf und Halligen",
+      "level": "Verständnis",
+      "question": "Bei welchen Wassertiefen gilt für eine Welle mit 20 m Wellenlänge die Tiefwasser-Näherung der Folie?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 m"
+        },
+        {
+          "id": "B",
+          "text": "8 m"
+        },
+        {
+          "id": "C",
+          "text": "5 m"
+        },
+        {
+          "id": "D",
+          "text": "12 m"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Tiefe muss größer sein als die halbe Wellenlänge, hier also größer als 10 m. In flacherem Wasser gewinnt der Untergrund an Einfluss.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Wellen, Rücklauf und Halligen“"
+      ]
+    },
+    {
+      "id": "litoral-031",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Wellen, Rücklauf und Halligen",
+      "level": "Verständnis",
+      "question": "Welche Aussagen zum Sedimenttransport am Strand treffen zu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bei Sturmwellen kann Abtragung überwiegen."
+        },
+        {
+          "id": "B",
+          "text": "Der Rücklauf verläuft in jedem Fall exakt senkrecht zur Küste."
+        },
+        {
+          "id": "C",
+          "text": "Ein schwächerer Rücklauf verstärkt zwangsläufig den seewärtigen Nettotransport."
+        },
+        {
+          "id": "D",
+          "text": "Bei Dünungswellen kann Versickerung den Rücklauf schwächen."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei geschwächtem Rücklauf kann mehr Material am Strand bleiben. Die seitliche Bewegung kann auch während des Rücklaufs weitergehen.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Wellen, Rücklauf und Halligen“"
+      ]
+    },
+    {
+      "id": "litoral-032",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Strandversetzung und Ausgleichsküste",
+      "level": "Verständnis",
+      "question": "Warum bleiben Seegatten trotz seitlichen Sedimenttransports häufig offen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bei jeder Flut verschließt eine neue Nehrung die Öffnung dauerhaft."
+        },
+        {
+          "id": "B",
+          "text": "Der Tidenstrom kommt während der gesamten Tide zum Stillstand."
+        },
+        {
+          "id": "C",
+          "text": "Die Strömung ist in engen Durchlässen besonders schwach."
+        },
+        {
+          "id": "D",
+          "text": "Kräftige Gezeitenströmungen wirken der Zuschüttung entgegen."
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Durch die Engstelle strömt Wasser in beide Richtungen. Der Sedimenttransport erschwert einen vollständigen Verschluss.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Strandversetzung und Ausgleichsküste“"
+      ]
+    },
+    {
+      "id": "litoral-033",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gezeiten und Sturmflut",
+      "level": "Verständnis",
+      "question": "Welche Aussage zur Verbindung von Springtide und Sturmflut ist durch die Folien gedeckt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sturmfluten sind bei Niedrigwasser grundsätzlich ausgeschlossen."
+        },
+        {
+          "id": "B",
+          "text": "Eine Springtide kann die Lage verstärken, ist aber keine zwingende Voraussetzung für eine Sturmflut."
+        },
+        {
+          "id": "C",
+          "text": "Sturmfluten sind auf Vollmond beschränkt."
+        },
+        {
+          "id": "D",
+          "text": "Jede Springtide ist auch bei Windstille eine Sturmflut."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Für die Sturmflut ist der Sturmeinfluss wesentlich. Die Vorlesung nennt auch Niedrigwasser-Orkanfluten.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Gezeiten und Sturmflut“"
+      ]
+    },
+    {
+      "id": "litoral-034",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gezeiten und Sturmflut",
+      "level": "Verständnis",
+      "question": "Wie viel Zeit liegt im dargestellten halbtägigen Gezeitenmodell ungefähr zwischen zwei aufeinanderfolgenden Hochwassern?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 h 25 min"
+        },
+        {
+          "id": "B",
+          "text": "24 h 50 min"
+        },
+        {
+          "id": "C",
+          "text": "24 h 00 min"
+        },
+        {
+          "id": "D",
+          "text": "6 h 12 min"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bis zur wiederkehrenden Konstellation vergehen etwa 24 h 50 min. Bei zwei Flutbergen beträgt der Abstand etwa die Hälfte.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Gezeiten und Sturmflut“"
+      ]
+    },
+    {
+      "id": "litoral-035",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Küstenentwicklung nach Valentin",
+      "level": "Verständnis",
+      "question": "Welche Küsten ordnet die Kurstabelle den organisch aufgebauten Küsten zu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mangrovenküsten"
+        },
+        {
+          "id": "B",
+          "text": "Nehrungsküsten"
+        },
+        {
+          "id": "C",
+          "text": "Deltaküsten"
+        },
+        {
+          "id": "D",
+          "text": "Korallenküsten"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Organismen tragen zum Aufbau von Mangroven- und Korallenküsten bei. Deltas und Nehrungen gehören hier zu den anorganisch aufgebauten Küsten.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Küstenentwicklung nach Valentin“"
+      ]
+    },
+    {
+      "id": "litoral-036",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Küstenprofil",
+      "level": "Verständnis",
+      "question": "Welcher Begriff bezeichnet den Bereich der direkten gegenseitigen Beeinflussung von Wasser und Land, dessen Lage mit den Gezeiten wandert?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Strandwall"
+        },
+        {
+          "id": "B",
+          "text": "Dünengürtel"
+        },
+        {
+          "id": "C",
+          "text": "Meerhalde"
+        },
+        {
+          "id": "D",
+          "text": "Ufer"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Ufer verlagert sich mit dem Wasserstand. Die Küste umfasst den größeren Saumbereich zwischen terrestrischen und ozeanischen Einflüssen.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Küste und Ufer“"
+      ]
+    },
+    {
+      "id": "litoral-037",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Wellen und Brandung",
+      "level": "Verständnis",
+      "question": "Was verändert sich, wenn eine Windwelle vom tiefen Wasser zunehmend in den Einfluss des Grundes gerät?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die Wellenlänge nimmt ab."
+        },
+        {
+          "id": "B",
+          "text": "Die Welle bleibt bis zur Uferlinie von der Tiefe unabhängig."
+        },
+        {
+          "id": "C",
+          "text": "Die Welle steilt sich auf und kann brechen."
+        },
+        {
+          "id": "D",
+          "text": "Die Wellenlänge nimmt bei gleicher Periode zu."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Auflaufen wird die Bewegung vom Grund beeinflusst. Die Welle wird kürzer und steiler und kann als Brecher Material bewegen.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Wellen und Brandung“"
+      ]
+    },
+    {
+      "id": "litoral-038",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Strandversetzung und Ausgleichsküste",
+      "level": "Verständnis",
+      "question": "Welche Beschreibung passt zu den Halligen der Mitschrift?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Felsinseln aus vom Meer eingenommenen Gletschertälern"
+        },
+        {
+          "id": "B",
+          "text": "Sandriffe, die ständig unter dem Niedrigwasser liegen"
+        },
+        {
+          "id": "C",
+          "text": "Reste von Marschinseln, die bei Sturmfluten überflutet werden können"
+        },
+        {
+          "id": "D",
+          "text": "Durch Brandung ausgearbeitete Plattformen am Fuß eines Kliffs"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Halligen gehen auf Marschinseln zurück und können bei Sturmfluten unter Wasser geraten.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Strandversetzung und Ausgleichsküste“"
+      ]
+    },
+    {
+      "id": "litoral-039",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Ästuar, Watt und Marsch",
+      "level": "Verständnis",
+      "question": "Wie beeinflussen sich Gezeiten und Flussabfluss im beschriebenen Ästuar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Der Flussabfluss kann den Ebbstrom verstärken."
+        },
+        {
+          "id": "B",
+          "text": "Der Flutstrom kann Flusswasser aufstauen."
+        },
+        {
+          "id": "C",
+          "text": "Der Flutstrom und der seewärtige Flussabfluss haben dieselbe Richtung."
+        },
+        {
+          "id": "D",
+          "text": "Der Ebbstrom staut den Fluss durch seine landwärtige Richtung."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Flutstrom trifft einströmendes Meerwasser auf den Fluss. Während des Ebbstroms bewegen sich beide seewärts.",
+      "source": [
+        "../lernnotizen/2026-12-02-litorales-system.md, Abschnitt „Ästuar, Watt und Marsch“"
+      ]
+    }
+  ],
+  "reviewItems": []
+}

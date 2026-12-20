@@ -1,0 +1,940 @@
+{
+  "version": 1,
+  "category": "Äolisches System",
+  "description": "Übungsfragen mit Einfach- und Mehrfachauswahl. Nach der Antwort erscheinen die Erklärung und die zugehörigen Quellen.",
+  "items": [
+    {
+      "id": "aeolisch-001",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Voraussetzungen und Transport",
+      "level": "Definition",
+      "question": "Wie heißt der Transport von Sandkörnern auf flachen Sprungbahnen in Windrichtung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deflation"
+        },
+        {
+          "id": "B",
+          "text": "Reptation"
+        },
+        {
+          "id": "C",
+          "text": "Schwebtransport"
+        },
+        {
+          "id": "D",
+          "text": "Saltation"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei Saltation springen Körner wiederholt vom Boden auf. Ihr Aufprall kann weitere Körner anstoßen.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Voraussetzungen und Transport“"
+      ]
+    },
+    {
+      "id": "aeolisch-002",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Voraussetzungen und Transport",
+      "level": "Definition",
+      "question": "Ein aufprallendes Sandkorn schiebt ein anderes Korn ein kurzes Stück am Boden weiter. Wie heißt diese Bewegung des zweiten Korns?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reptation"
+        },
+        {
+          "id": "B",
+          "text": "Deflation"
+        },
+        {
+          "id": "C",
+          "text": "Saltation"
+        },
+        {
+          "id": "D",
+          "text": "Schwebtransport"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Reptation heißt auch Sandkriechen. Den Anstoß kann ein in Saltation bewegtes Korn geben.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Voraussetzungen und Transport“"
+      ]
+    },
+    {
+      "id": "aeolisch-003",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Voraussetzungen und Transport",
+      "level": "Definition",
+      "question": "Wie heißt die Transportform, bei der feiner Staub lange in der Luft bleibt und große Entfernungen zurücklegt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reptation"
+        },
+        {
+          "id": "B",
+          "text": "Schwebtransport"
+        },
+        {
+          "id": "C",
+          "text": "Deflation"
+        },
+        {
+          "id": "D",
+          "text": "Saltation"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Schwebtransport bleibt feines Material in der Luft. Sand bewegt sich überwiegend bodennah.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Voraussetzungen und Transport“"
+      ]
+    },
+    {
+      "id": "aeolisch-004",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Voraussetzungen und Transport",
+      "level": "Definition",
+      "question": "Wie nennt man die flächenhafte Auswehung von Lockermaterial durch Wind?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reptation"
+        },
+        {
+          "id": "B",
+          "text": "Schwebtransport"
+        },
+        {
+          "id": "C",
+          "text": "Saltation"
+        },
+        {
+          "id": "D",
+          "text": "Deflation"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Deflation entfernt die beweglichen Bestandteile. Windabrasion beschreibt die Schleifwirkung der transportierten Körner.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Voraussetzungen und Transport“"
+      ]
+    },
+    {
+      "id": "aeolisch-005",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Abtragungsformen",
+      "level": "Definition",
+      "question": "Welcher Prozess schleift Fels durch den Aufprall windtransportierter Körner ab?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Akkumulation"
+        },
+        {
+          "id": "B",
+          "text": "Deflation"
+        },
+        {
+          "id": "C",
+          "text": "Reptation"
+        },
+        {
+          "id": "D",
+          "text": "Windabrasion"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Windabrasion wird auch Windschliff genannt. Die Wirkung konzentriert sich in Bodennähe, wo viel Sand transportiert wird.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Deflation und Windabrasion“"
+      ]
+    },
+    {
+      "id": "aeolisch-006",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Abtragungsformen",
+      "level": "Definition",
+      "question": "Wie nennt man einen am Boden liegenden Stein, dessen windzugewandte Seite durch Sand geschliffen wurde?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wüstenpflaster"
+        },
+        {
+          "id": "B",
+          "text": "Windkanter"
+        },
+        {
+          "id": "C",
+          "text": "Erratikum"
+        },
+        {
+          "id": "D",
+          "text": "Rundhöcker"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Windkanter trägt auf der Luvseite Spuren der Windabrasion.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Deflation und Windabrasion“"
+      ]
+    },
+    {
+      "id": "aeolisch-007",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Abtragungsformen",
+      "level": "Definition",
+      "question": "Nach der Auswehung feiner Körner bleibt eine geschlossene Lage grober Steine zurück. Welche Form ist entstanden?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Windkanter"
+        },
+        {
+          "id": "B",
+          "text": "Windabrasion"
+        },
+        {
+          "id": "C",
+          "text": "Deflationswanne"
+        },
+        {
+          "id": "D",
+          "text": "Wüstenpflaster"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Wüstenpflaster entsteht, weil der Wind das feine Material fortträgt und die gröberen Bestandteile liegen bleiben.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Deflation und Windabrasion“"
+      ]
+    },
+    {
+      "id": "aeolisch-008",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Abtragungsformen",
+      "level": "Definition",
+      "question": "Wie heißt eine Hohlform, die der Wind durch Auswehung in lockerem Sediment erzeugt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hohlkehle"
+        },
+        {
+          "id": "B",
+          "text": "Lösungsdoline"
+        },
+        {
+          "id": "C",
+          "text": "Deflationswanne"
+        },
+        {
+          "id": "D",
+          "text": "Toteisloch"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Eine Deflationswanne entsteht durch Materialverlust. Eine Hohlkehle im Fels ist dagegen eine Form des Windschliffs.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Deflation und Windabrasion“"
+      ]
+    },
+    {
+      "id": "aeolisch-009",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Dünen und Dünenwanderung",
+      "level": "Definition",
+      "question": "Welche Wanderdüne besitzt eine Sichelform mit vorauseilenden, sandärmeren Spitzen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Barchan"
+        },
+        {
+          "id": "B",
+          "text": "Längsdüne"
+        },
+        {
+          "id": "C",
+          "text": "Sterndüne"
+        },
+        {
+          "id": "D",
+          "text": "Parabeldüne"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Barchan wandern die sandärmeren Enden schneller als das mächtigere Zentrum.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Dünen und Dünenwanderung“"
+      ]
+    },
+    {
+      "id": "aeolisch-010",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Dünen und Dünenwanderung",
+      "level": "Definition",
+      "question": "Feuchte oder höhere Rauigkeit bremsen die Enden einer Düne. Das Zentrum wandert voraus. Welche Form entsteht?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Längsdüne"
+        },
+        {
+          "id": "B",
+          "text": "Parabeldüne"
+        },
+        {
+          "id": "C",
+          "text": "Sterndüne"
+        },
+        {
+          "id": "D",
+          "text": "Barchan"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei der Parabeldüne bleiben die Enden zurück. Dadurch ist ihre Krümmung der eines Barchans entgegengesetzt.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Dünen und Dünenwanderung“"
+      ]
+    },
+    {
+      "id": "aeolisch-011",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Dünen und Dünenwanderung",
+      "level": "Definition",
+      "question": "Welcher Dünentyp bildet langgestreckte Sandwälle parallel zur vorherrschenden Windrichtung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sterndüne"
+        },
+        {
+          "id": "B",
+          "text": "Parabeldüne"
+        },
+        {
+          "id": "C",
+          "text": "Längsdüne"
+        },
+        {
+          "id": "D",
+          "text": "Querdüne"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Längsdüne ist windparallel ausgerichtet. Eine Querdüne verläuft quer zum vorherrschenden Wind.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Dünen und Dünenwanderung“"
+      ]
+    },
+    {
+      "id": "aeolisch-012",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Dünen und Dünenwanderung",
+      "level": "Definition",
+      "question": "Bei reichlichem Sandangebot treffen Winde aus wechselnden Richtungen aufeinander. Welche komplexe Dünenform passt dazu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sterndüne"
+        },
+        {
+          "id": "B",
+          "text": "Parabeldüne"
+        },
+        {
+          "id": "C",
+          "text": "Barchan"
+        },
+        {
+          "id": "D",
+          "text": "Längsdüne"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei einer Sterndüne führt der wechselnde Wind zu einer komplexen Form mit mehreren Armen.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Dünen und Dünenwanderung“"
+      ]
+    },
+    {
+      "id": "aeolisch-013",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Dünenrichtung und Dünenbildung",
+      "level": "Definition",
+      "question": "Wie heißt eine Düne, deren Kamm quer zur vorherrschenden Windrichtung verläuft?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Parabeldüne"
+        },
+        {
+          "id": "B",
+          "text": "Längsdüne"
+        },
+        {
+          "id": "C",
+          "text": "Sterndüne"
+        },
+        {
+          "id": "D",
+          "text": "Querdüne"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Querdüne wird auch transversale Düne genannt. Bei Längsdünen verläuft der Wall parallel zur Windrichtung.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Dünenrichtung und Dünenbildung“"
+      ]
+    },
+    {
+      "id": "aeolisch-014",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Dünenrichtung und Dünenbildung",
+      "level": "Definition",
+      "question": "Welche Bezeichnung beschreibt eine Düne nach ihrer Bindung, wenn ihre Entstehung kein Hindernis voraussetzt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gebundene Düne"
+        },
+        {
+          "id": "B",
+          "text": "Querdüne"
+        },
+        {
+          "id": "C",
+          "text": "Altdüne"
+        },
+        {
+          "id": "D",
+          "text": "Freie Düne"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die freie Düne ist unabhängig von einem Hindernis. Ob sie aktiv wandert, ist ein eigenes Einteilungskriterium.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Dünenrichtung und Dünenbildung“"
+      ]
+    },
+    {
+      "id": "aeolisch-015",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Dünenrichtung und Dünenbildung",
+      "level": "Definition",
+      "question": "Wie heißt eine Düne nach dem Kriterium der Bindung, wenn sie sich unmittelbar an einem Hindernis bildet?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Altdüne"
+        },
+        {
+          "id": "B",
+          "text": "Querdüne"
+        },
+        {
+          "id": "C",
+          "text": "Freie Düne"
+        },
+        {
+          "id": "D",
+          "text": "Gebundene Düne"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Eine gebundene Düne entsteht an einem Hindernis. Die Unterscheidung zwischen Binnen- und Küstendüne bezieht sich auf die Lage.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Dünenrichtung und Dünenbildung“"
+      ]
+    },
+    {
+      "id": "aeolisch-016",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Dünenklassifikation",
+      "level": "Definition",
+      "question": "Wie nennt die Mitschrift eine durch Vegetation stabilisierte Düne nach dem Kriterium der Aktivität?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Altdüne"
+        },
+        {
+          "id": "B",
+          "text": "Querdüne"
+        },
+        {
+          "id": "C",
+          "text": "Gebundene Düne"
+        },
+        {
+          "id": "D",
+          "text": "Freie Düne"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Altdüne ist durch Bewuchs festgelegt. Die Unterscheidung in freie und gebundene Dünen bezieht sich auf Hindernisse bei der Bildung.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Dünenrichtung und Dünenbildung“"
+      ]
+    },
+    {
+      "id": "aeolisch-017",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Voraussetzungen und Transport",
+      "level": "Verständnis",
+      "question": "Welche Bedingungen erleichtern die Auswehung von Sand?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kräftiger Wind"
+        },
+        {
+          "id": "B",
+          "text": "Eine dichte, geschlossene Pflanzendecke"
+        },
+        {
+          "id": "C",
+          "text": "Geringe Vegetationsbedeckung"
+        },
+        {
+          "id": "D",
+          "text": "Hohe Feuchte mit starker kapillarer Bindung"
+        },
+        {
+          "id": "E",
+          "text": "Trockenes, verfügbares Lockermaterial"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "E"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Wind muss die Körner aufnehmen können. Feuchtigkeit erhöht ihren Zusammenhalt, Vegetation schützt die Oberfläche.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Voraussetzungen und Transport“"
+      ]
+    },
+    {
+      "id": "aeolisch-018",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Löss",
+      "level": "Verständnis",
+      "question": "Was ist für Primärlöss in der Lernnotiz charakteristisch?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vom Wind aufgeschütteter, überwiegend grober Dünensand"
+        },
+        {
+          "id": "B",
+          "text": "Vom Wind abgelagerter, häufig kalkhaltiger Schluff"
+        },
+        {
+          "id": "C",
+          "text": "Von einem Fluss abgelagerter, gerundeter Kies"
+        },
+        {
+          "id": "D",
+          "text": "Direkt vom Eis abgesetzter, unsortierter Geschiebemergel"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Korngröße und der Transportweg gehören zur Definition. Auch kalkhaltiger Löss ist eine Ablagerung aus feinem Staub.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Löss“"
+      ]
+    },
+    {
+      "id": "aeolisch-019",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Äolische Sedimente",
+      "level": "Verständnis",
+      "question": "Welche Veränderungen tragen zur Bildung von Lösslehm bei?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neubildung von Tonmineralen"
+        },
+        {
+          "id": "B",
+          "text": "Anreicherung von Primärkalk durch reine Auswehung"
+        },
+        {
+          "id": "C",
+          "text": "Alleinige Sortierung durch Wind beim Transport"
+        },
+        {
+          "id": "D",
+          "text": "Entkalkung durch Sickerwasser"
+        },
+        {
+          "id": "E",
+          "text": "Oxidation"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D",
+        "E"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Verwitterung des Primärlösses umfasst Entkalkung und mineralische Veränderungen. Oxidation kann die Braunfärbung erklären.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Deflation und Lösslehm“"
+      ]
+    },
+    {
+      "id": "aeolisch-020",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Dünenrichtung und Dünenbildung",
+      "level": "Verständnis",
+      "question": "Worauf bezieht sich die Angabe von ungefähr 30° im Querschnitt einer Wanderdüne?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Auf den Winkel zwischen Dünenkamm und Wind bei Längsdünen"
+        },
+        {
+          "id": "B",
+          "text": "Auf die Neigung des leeseitigen Schüttungshangs"
+        },
+        {
+          "id": "C",
+          "text": "Auf die Neigung des flacheren Luvhangs"
+        },
+        {
+          "id": "D",
+          "text": "Auf den Winkel zwischen Dünenkamm und Wind bei Querdünen"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der leeseitige Schüttungshang orientiert sich am inneren Reibungswinkel des lockeren Sandes. Im Luv steigt der Sand flacher an.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Dünenrichtung und Dünenbildung“"
+      ]
+    },
+    {
+      "id": "aeolisch-021",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Dünenrichtung und Dünenbildung",
+      "level": "Verständnis",
+      "question": "Zwei Barchane sind 5 m und 10 m hoch. Wie schnell wandert der kleinere nach der inversen Beziehung bei gleichem Wind?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Doppelt so schnell"
+        },
+        {
+          "id": "B",
+          "text": "Halb so schnell"
+        },
+        {
+          "id": "C",
+          "text": "Gleich schnell"
+        },
+        {
+          "id": "D",
+          "text": "Viermal so schnell"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Geschwindigkeit ist im Modell umgekehrt proportional zur Höhe. Die halbe Höhe ergibt die doppelte Geschwindigkeit.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Dünenrichtung und Dünenbildung“"
+      ]
+    },
+    {
+      "id": "aeolisch-022",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Dünenrichtung und Dünenbildung",
+      "level": "Verständnis",
+      "question": "Welche Kombination liegt im schematischen Dreiecksdiagramm im Bereich der Längsdünen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Starker Wind und geringe Sandzufuhr"
+        },
+        {
+          "id": "B",
+          "text": "Sehr schwacher Wind und dichte Vegetation"
+        },
+        {
+          "id": "C",
+          "text": "Reichliches Sandangebot und geringe Vegetationsbedeckung"
+        },
+        {
+          "id": "D",
+          "text": "Mittlere Bedingungen und eine bremsende Vegetationsdecke"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Diagramm ordnet Längsdünen dem Bereich kräftiger Winde und geringer Sandzufuhr zu. Die Grenzen sind schematisch.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Dünenrichtung und Dünenbildung“"
+      ]
+    },
+    {
+      "id": "aeolisch-023",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Dünen und Dünenwanderung",
+      "level": "Verständnis",
+      "question": "Warum sind die Enden von Barchan und Parabeldüne entgegengesetzt gekrümmt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Beim Barchan wandert das mächtige Zentrum schneller als die dünneren Spitzen."
+        },
+        {
+          "id": "B",
+          "text": "Bei der Parabeldüne können feuchte Randbereiche zurückbleiben."
+        },
+        {
+          "id": "C",
+          "text": "Beim Barchan eilen die sandärmeren Enden dem Zentrum voraus."
+        },
+        {
+          "id": "D",
+          "text": "Bei der Parabeldüne laufen die Enden dem Zentrum voraus."
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Krümmung hängt davon ab, welcher Teil schneller vorankommt. Beim Barchan sind es die Spitzen, bei der Parabeldüne das Zentrum.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Dünen und Dünenwanderung“"
+      ]
+    },
+    {
+      "id": "aeolisch-024",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Akkumulation und Windrippel",
+      "level": "Verständnis",
+      "question": "Welche Merkmale können Windrippel auf einer Sandfläche zeigen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anreicherung gröberer Körner auf den Kämmen"
+        },
+        {
+          "id": "B",
+          "text": "Einen Kern aus verfestigtem Fels an jedem Kamm"
+        },
+        {
+          "id": "C",
+          "text": "Eine mit steigender Windgeschwindigkeit unbegrenzt zunehmende Höhe"
+        },
+        {
+          "id": "D",
+          "text": "Kleine, annähernd parallele Wellenzüge"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Kornbewegung, Strömung und Oberflächenform beeinflussen sich gegenseitig. Sehr starker Wind kann die Rippel wieder einebnen.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Akkumulation und Windrippel“"
+      ]
+    },
+    {
+      "id": "aeolisch-025",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Voraussetzungen und Transport",
+      "level": "Verständnis",
+      "question": "Wie hängt die Lössauswehung im Gletschervorfeld mit dem äolischen System zusammen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gletschereis sortiert den Schutt beim Transport nach Korngröße zu Lösslagen."
+        },
+        {
+          "id": "B",
+          "text": "Der Wind entfernt den Schluff und der zurückbleibende Grobsand bildet die Lössdecke."
+        },
+        {
+          "id": "C",
+          "text": "Schmelzwasser setzt gerundeten Kies ab, der unmittelbar zu Primärlöss wird."
+        },
+        {
+          "id": "D",
+          "text": "Wind kann freiliegendes Feinmaterial aufnehmen und als Staub weitertransportieren."
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Gletschervorfeld liefert Feinmaterial. Wind kann es auswehen und andernorts als Löss ablagern.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Voraussetzungen und Transport“"
+      ]
+    },
+    {
+      "id": "aeolisch-026",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Löss",
+      "level": "Verständnis",
+      "question": "Wie kann sich eine Lösswand trotz der leichten Abtragbarkeit des Materials zeitweise steil halten?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Große Gerölle tragen das Gewicht der Schluffkörner."
+        },
+        {
+          "id": "B",
+          "text": "Der hohe Sandanteil verhindert jede Umlagerung."
+        },
+        {
+          "id": "C",
+          "text": "Löss ist ein massiver, durchgehend kristalliner Kalkstein."
+        },
+        {
+          "id": "D",
+          "text": "Kohäsion zwischen den Körnern erhöht ihre Standfestigkeit."
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Zusammenhalt der feinen Körner kann steile Wände ermöglichen. Gelöstes Feinmaterial ist dennoch leicht transportierbar.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Löss“"
+      ]
+    },
+    {
+      "id": "aeolisch-027",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Deflation und Windabrasion",
+      "level": "Verständnis",
+      "question": "Warum ist Windschliff häufig in Bodennähe besonders stark?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ein großer Teil der schleifenden Sandkörner bewegt sich in geringer Höhe."
+        },
+        {
+          "id": "B",
+          "text": "Nahe am Boden erreicht der Wind zwangsläufig seine größte Geschwindigkeit."
+        },
+        {
+          "id": "C",
+          "text": "Die Gesteinshärte nimmt mit jeder Höhenzunahme stetig zu."
+        },
+        {
+          "id": "D",
+          "text": "Der feinste Staub kann nur direkt am Boden schweben."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Höhenverteilung des Sandtransports konzentriert die Schleifwirkung. So können bodennahe Hohlkehlen entstehen.",
+      "source": [
+        "../lernnotizen/2026-12-09-aeolisches-system.md, Abschnitt „Deflation und Windabrasion“"
+      ]
+    }
+  ],
+  "reviewItems": []
+}

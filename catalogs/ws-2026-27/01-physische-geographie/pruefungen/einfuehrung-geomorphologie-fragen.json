@@ -1,0 +1,626 @@
+{
+  "version": 1,
+  "category": "Einführung und Systemtheorie",
+  "description": "Übungsfragen mit Einfach- und Mehrfachauswahl. Nach der Antwort erscheinen die Erklärung und die zugehörigen Quellen.",
+  "items": [
+    {
+      "id": "grundlagen-001",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Systemtypen",
+      "level": "Definition",
+      "question": "Wie heißt ein System, bei dem man Eigenschaften ohne ihren zeitlichen Verlauf betrachtet?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Statisches System"
+        },
+        {
+          "id": "B",
+          "text": "Prozesssystem"
+        },
+        {
+          "id": "C",
+          "text": "Dynamisches Gleichgewicht"
+        },
+        {
+          "id": "D",
+          "text": "Prozess-Response-System"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei einem statischen System genügt eine Momentaufnahme. Ein Beispiel ist der Zusammenhang zwischen Korngröße und Durchlässigkeit.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Systemtypen“"
+      ]
+    },
+    {
+      "id": "grundlagen-002",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Systemtypen",
+      "level": "Definition",
+      "question": "Welcher Systemtyp beschreibt eine zeitliche Folge miteinander verknüpfter Vorgänge, ohne eine Rückwirkung vorauszusetzen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prozess-Response-System"
+        },
+        {
+          "id": "B",
+          "text": "Statisches System"
+        },
+        {
+          "id": "C",
+          "text": "Dynamisches Gleichgewicht"
+        },
+        {
+          "id": "D",
+          "text": "Prozesssystem"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Ein Prozesssystem heißt auch Kaskadensystem. Ein Beispiel ist der Weg von Material durch einen Fluss.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Systemtypen“"
+      ]
+    },
+    {
+      "id": "grundlagen-003",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Systemtypen",
+      "level": "Definition",
+      "question": "Ein Prozess verändert eine Form, die wiederum den Prozess beeinflusst. Welches Modell erfasst diese Rückkopplung ausdrücklich?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Statisches System"
+        },
+        {
+          "id": "B",
+          "text": "Prozesssystem"
+        },
+        {
+          "id": "C",
+          "text": "Prozess-Response-System"
+        },
+        {
+          "id": "D",
+          "text": "Dynamisches Gleichgewicht"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Prozess-Response-System verbindet die Wirkung eines Prozesses mit der Rückwirkung des veränderten Zustands.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Systemtypen“"
+      ]
+    },
+    {
+      "id": "grundlagen-004",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Systemtypen",
+      "level": "Definition",
+      "question": "Wie heißt ein Zustand, in dem laufende Prozesse einander in ihrer Wirkung ausgleichen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prozess-Response-System"
+        },
+        {
+          "id": "B",
+          "text": "Dynamisches Gleichgewicht"
+        },
+        {
+          "id": "C",
+          "text": "Statisches System"
+        },
+        {
+          "id": "D",
+          "text": "Prozesssystem"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Im dynamischen Gleichgewicht laufen die Prozesse weiter. Ändert sich eine Randbedingung, kann sich auch das Gleichgewicht verschieben.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Systemtypen“"
+      ]
+    },
+    {
+      "id": "grundlagen-005",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Arbeitsgebiete",
+      "level": "Definition",
+      "question": "Wie heißt die Wissenschaft von Landformen, ihrer Entstehung und ihrer Veränderung im Ganzen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Systemtheorie"
+        },
+        {
+          "id": "B",
+          "text": "Geomorphologie"
+        },
+        {
+          "id": "C",
+          "text": "Regionale Geomorphologie"
+        },
+        {
+          "id": "D",
+          "text": "Plattentektonik"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Geomorphologie untersucht auch Formen am Meeresboden. Die regionale Geomorphologie ist ein Teilgebiet.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Begriffe“"
+      ]
+    },
+    {
+      "id": "grundlagen-006",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Arbeitsgebiete",
+      "level": "Definition",
+      "question": "Welches Teilgebiet überträgt allgemeine Beziehungen zwischen Form und Prozess auf eine konkrete Landschaft?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plattentektonik"
+        },
+        {
+          "id": "B",
+          "text": "Regionale Geomorphologie"
+        },
+        {
+          "id": "C",
+          "text": "Systemtheorie"
+        },
+        {
+          "id": "D",
+          "text": "Allgemeine Geomorphologie"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die regionale Geomorphologie erklärt die Besonderheiten einer Landschaft mit allgemeinen Zusammenhängen.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Begriffe“"
+      ]
+    },
+    {
+      "id": "grundlagen-007",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Formende Prozesse",
+      "level": "Definition",
+      "question": "Welchen Begriff verwendet der Kurs im engeren Sinn für linienhafte Abtragung entlang einer Abtragungsbahn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Erosion"
+        },
+        {
+          "id": "B",
+          "text": "Denudation"
+        },
+        {
+          "id": "C",
+          "text": "Verwitterung"
+        },
+        {
+          "id": "D",
+          "text": "Sedimentation"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Erosion ist in dieser Gegenüberstellung linienhaft. Flächenhafte Abtragung heißt Denudation.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Begriffe“"
+      ]
+    },
+    {
+      "id": "grundlagen-008",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Formende Prozesse",
+      "level": "Definition",
+      "question": "Regen trägt Material über eine ganze Hangfläche ab. Wie heißt diese Form der Abtragung im Kurs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sedimentation"
+        },
+        {
+          "id": "B",
+          "text": "Verwitterung"
+        },
+        {
+          "id": "C",
+          "text": "Erosion"
+        },
+        {
+          "id": "D",
+          "text": "Denudation"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die flächenhafte Wirkung kennzeichnet Denudation. In einer einzelnen Rinne wäre von linienhafter Erosion die Rede.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Begriffe“"
+      ]
+    },
+    {
+      "id": "grundlagen-009",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Formende Prozesse",
+      "level": "Definition",
+      "question": "Wie heißt der Vorgang, bei dem zuvor transportiertes Material zur Ablagerung kommt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Denudation"
+        },
+        {
+          "id": "B",
+          "text": "Verwitterung"
+        },
+        {
+          "id": "C",
+          "text": "Erosion"
+        },
+        {
+          "id": "D",
+          "text": "Sedimentation"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Sedimentation heißt auch Akkumulation. Sie kann einsetzen, wenn die Transportfähigkeit eines Flusses sinkt.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Begriffe“"
+      ]
+    },
+    {
+      "id": "grundlagen-010",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Formende Prozesse",
+      "level": "Definition",
+      "question": "Ein Fels zerfällt am Ort seines Vorkommens in kleine Stücke. Welcher Prozess ist damit bereits belegt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Erosion"
+        },
+        {
+          "id": "B",
+          "text": "Denudation"
+        },
+        {
+          "id": "C",
+          "text": "Sedimentation"
+        },
+        {
+          "id": "D",
+          "text": "Verwitterung"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Verwitterung bereitet das Material auf. Für einen Abtransport gibt es in diesem Beispiel noch keinen Hinweis.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Begriffe“"
+      ]
+    },
+    {
+      "id": "grundlagen-011",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Endogene und exogene Prozesse",
+      "level": "Verständnis",
+      "question": "Welche Prozesse beziehen ihren Antrieb aus dem Erdinneren?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vulkanismus"
+        },
+        {
+          "id": "B",
+          "text": "Fluviale Erosion"
+        },
+        {
+          "id": "C",
+          "text": "Plattentektonik"
+        },
+        {
+          "id": "D",
+          "text": "Frostsprengung"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Energie für Tektonik und Vulkanismus stammt aus dem Erdinneren. Frost und fließendes Wasser wirken an der Erdoberfläche.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Endogene und exogene Prozesse“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 11"
+      ]
+    },
+    {
+      "id": "grundlagen-012",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Endogene und exogene Prozesse",
+      "level": "Verständnis",
+      "question": "Warum ist eine Einsturzcaldera ein Gegenbeispiel zur Regel, dass endogene Prozesse Relief aufbauen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Verwitterung füllt den Vulkankrater mit Lockermaterial."
+        },
+        {
+          "id": "B",
+          "text": "Ein vulkanischer Vorgang erzeugt eine Hohlform."
+        },
+        {
+          "id": "C",
+          "text": "Ein Lavaerguss erhöht den Rand des Vulkans."
+        },
+        {
+          "id": "D",
+          "text": "Der Einsturz wird durch flächenhafte Denudation ausgelöst."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Durch den Einsturz entsteht eine Senke. Für die Einordnung als endogen ist der Antrieb ausschlaggebend.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Endogene und exogene Prozesse“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 11"
+      ]
+    },
+    {
+      "id": "grundlagen-013",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Systemtypen",
+      "level": "Verständnis",
+      "question": "Welche Untersuchungen sind Beispiele für eine statische Betrachtung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gesteinshärten an verschiedenen Standorten vergleichen"
+        },
+        {
+          "id": "B",
+          "text": "Die Rückwirkung der Eintiefung auf das Flussgefälle untersuchen"
+        },
+        {
+          "id": "C",
+          "text": "Korngröße und Durchlässigkeit einmalig gegenüberstellen"
+        },
+        {
+          "id": "D",
+          "text": "Den Weg eines Sandkorns vom Hang zum Fluss verfolgen"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Eigenschaften lassen sich ohne zeitliche Abfolge vergleichen. Transportwege und Rückwirkungen setzen einen Ablauf voraus.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Systemtypen“"
+      ]
+    },
+    {
+      "id": "grundlagen-014",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Systemtypen",
+      "level": "Verständnis",
+      "question": "Welche Beobachtung macht den Wechsel von einer reinen Prozessbeschreibung zu einem Prozess-Response-System deutlich?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zwei Flüsse haben bei gleichem Gefälle unterschiedliche Abflüsse."
+        },
+        {
+          "id": "B",
+          "text": "Ein steilerer Flussabschnitt hat eine höhere Fließgeschwindigkeit."
+        },
+        {
+          "id": "C",
+          "text": "Die Eintiefung verändert das Gefälle und damit die weitere Eintiefung."
+        },
+        {
+          "id": "D",
+          "text": "Ein Fluss transportiert Material von der Quelle zur Mündung."
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Erst wenn der veränderte Zustand wieder in den Prozess eingreift, ist die Rückkopplung beschrieben.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Systemtypen“"
+      ]
+    },
+    {
+      "id": "grundlagen-015",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Formen, Material, Prozesse und Zeit",
+      "level": "Verständnis",
+      "question": "In welcher Einheit lässt sich die abgetragene Masse pro Fläche und Zeit angeben?",
+      "options": [
+        {
+          "id": "A",
+          "text": "t/(ha·Jahr)"
+        },
+        {
+          "id": "B",
+          "text": "t/ha"
+        },
+        {
+          "id": "C",
+          "text": "ha/Jahr"
+        },
+        {
+          "id": "D",
+          "text": "t/Jahr"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Eine Abtragungsrate dieser Art benötigt sowohl die Bezugsfläche als auch die Zeitspanne im Nenner.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Formen, Material, Prozesse und Zeit“"
+      ]
+    },
+    {
+      "id": "grundlagen-016",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Systemtypen",
+      "level": "Verständnis",
+      "question": "Starkregen trägt Boden ab. Danach versickert weniger Wasser. Welche Folgen schließen nach dem Tutoriumsbeispiel eine sich verstärkende Rückkopplung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Der zusätzliche Abfluss verstärkt den Bodenabtrag."
+        },
+        {
+          "id": "B",
+          "text": "Die Versickerungsrate steigt über ihren Ausgangswert."
+        },
+        {
+          "id": "C",
+          "text": "Mehr Wasser fließt oberflächlich ab."
+        },
+        {
+          "id": "D",
+          "text": "Der weitere Abtrag gleicht den ersten Bodenverlust aus."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Weniger Versickerung erhöht den Oberflächenabfluss. Der dadurch verstärkte Abtrag wirkt in dieselbe Richtung wie die anfängliche Störung.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Systemtypen“",
+        "../material/Tutorium1 - Ansatz, Endogen.pdf, Folie 9"
+      ]
+    },
+    {
+      "id": "grundlagen-017",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Systembegriffe und Anthropozän",
+      "level": "Verständnis",
+      "question": "Wodurch unterscheidet der Kurs ein offenes von einem geschlossenen System?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Durch das Vorliegen eines Gleichgewichts"
+        },
+        {
+          "id": "B",
+          "text": "Durch den Energieaustausch mit der Umgebung"
+        },
+        {
+          "id": "C",
+          "text": "Durch die Art der Gesteine im System"
+        },
+        {
+          "id": "D",
+          "text": "Durch die Zahl der enthaltenen Prozesse"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "In der Systematik der Vorlesung tauscht ein offenes System Energie mit seiner Umgebung aus. Ein geschlossenes verfügt über einen begrenzten Energievorrat.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Systembegriffe und Anthropozän“"
+      ]
+    },
+    {
+      "id": "grundlagen-018",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Systembegriffe und Anthropozän",
+      "level": "Verständnis",
+      "question": "Welcher Befund im Sedimentkern des Crawford Lake dient in der Vorlesung als Marker für den vorgeschlagenen Beginn des Anthropozäns um 1950?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ein Wechsel von Meeres- zu Süßwassersedimenten"
+        },
+        {
+          "id": "B",
+          "text": "Eine abrupte Zunahme von Gletscherschluff"
+        },
+        {
+          "id": "C",
+          "text": "Eine Lage vulkanischer Asche"
+        },
+        {
+          "id": "D",
+          "text": "Plutonium-Isotope aus Kernwaffentests"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Folie verbindet die Plutonium-Isotope mit den Kernwaffentests nach dem Zweiten Weltkrieg. Sie stellt einen Vorschlag zur zeitlichen Abgrenzung vor.",
+      "source": [
+        "../lernnotizen/2026-10-16-einfuehrung-geomorphologie.md, Abschnitt „Systembegriffe und Anthropozän“"
+      ]
+    }
+  ],
+  "reviewItems": []
+}

@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "category": "Denudation",
+  "description": "Übungsfragen mit Einfach- und Mehrfachauswahl. Nach der Antwort erscheinen die Erklärung und die zugehörigen Quellen.",
+  "items": [
+    {
+      "id": "denudation-001",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Begriffe",
+      "level": "Definition",
+      "question": "Wie heißt der molekulare Zusammenhalt zwischen Teilchen desselben Stoffes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adhäsion"
+        },
+        {
+          "id": "B",
+          "text": "Kohäsion"
+        },
+        {
+          "id": "C",
+          "text": "Regolith"
+        },
+        {
+          "id": "D",
+          "text": "Porenwasserdruck"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Kohäsion wirkt zwischen gleichartigen Teilchen. Bei verschiedenen Stoffen spricht man von Adhäsion.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Begriffe“",
+        "../material/Tutorium - Exogen, Denudation.pdf, Folie 49"
+      ]
+    },
+    {
+      "id": "denudation-002",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe",
+      "level": "Definition",
+      "question": "Wie heißt das Aneinanderhaften verschiedener Stoffe an ihrer Kontaktfläche?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adhäsion"
+        },
+        {
+          "id": "B",
+          "text": "Kohäsion"
+        },
+        {
+          "id": "C",
+          "text": "Regolith"
+        },
+        {
+          "id": "D",
+          "text": "Porenwasserdruck"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Adhäsion wirkt etwa zwischen Wasser und Bodenpartikeln. Kohäsion beschreibt den Zusammenhalt innerhalb eines Stoffes.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Begriffe“"
+      ]
+    },
+    {
+      "id": "denudation-003",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe",
+      "level": "Definition",
+      "question": "Wie nennt man die Lockermaterialdecke aus zersetztem Gestein über dem anstehenden Fels?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kohäsion"
+        },
+        {
+          "id": "B",
+          "text": "Porenwasserdruck"
+        },
+        {
+          "id": "C",
+          "text": "Adhäsion"
+        },
+        {
+          "id": "D",
+          "text": "Regolith"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Regolith bleibt erhalten, wenn der Abtransport das bereitgestellte Material nicht vollständig entfernt.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Begriffe“"
+      ]
+    },
+    {
+      "id": "denudation-004",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe",
+      "level": "Definition",
+      "question": "Welcher Begriff bezeichnet den Druck des Wassers in den Hohlräumen eines Lockermaterials?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Porenwasserdruck"
+        },
+        {
+          "id": "B",
+          "text": "Regolith"
+        },
+        {
+          "id": "C",
+          "text": "Kohäsion"
+        },
+        {
+          "id": "D",
+          "text": "Adhäsion"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Porenwasserdruck beeinflusst die Stabilität des Hanges. Hoher positiver Druck kann sie verringern.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Begriffe“"
+      ]
+    },
+    {
+      "id": "denudation-005",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Spüldenudation",
+      "level": "Definition",
+      "question": "Regen fällt schneller, als der noch ungesättigte Boden Wasser aufnehmen kann. Welche Abflussart entsteht?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Horton-Abfluss"
+        },
+        {
+          "id": "B",
+          "text": "Splash-Effekt"
+        },
+        {
+          "id": "C",
+          "text": "Schichtflut"
+        },
+        {
+          "id": "D",
+          "text": "Sättigungsabfluss"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Horton-Abfluss setzt ein, wenn die Niederschlagsintensität die Infiltrationsrate übersteigt.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Spüldenudation“"
+      ]
+    },
+    {
+      "id": "denudation-006",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Spüldenudation",
+      "level": "Definition",
+      "question": "Ein schwacher Regen trifft auf vollständig wassergesättigten Boden. Welche Abflussart entsteht dadurch?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Splash-Effekt"
+        },
+        {
+          "id": "B",
+          "text": "Schichtflut"
+        },
+        {
+          "id": "C",
+          "text": "Sättigungsabfluss"
+        },
+        {
+          "id": "D",
+          "text": "Horton-Abfluss"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei Sättigungsabfluss ist der verfügbare Speicher bereits gefüllt. Auch weiterer schwacher Niederschlag kann oberflächlich abfließen.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Spüldenudation“"
+      ]
+    },
+    {
+      "id": "denudation-007",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Spüldenudation",
+      "level": "Definition",
+      "question": "Welcher Prozess kann bereits beim Aufprall einzelner Regentropfen Bodenpartikel lösen und fortschleudern?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Schichtflut"
+        },
+        {
+          "id": "B",
+          "text": "Horton-Abfluss"
+        },
+        {
+          "id": "C",
+          "text": "Sättigungsabfluss"
+        },
+        {
+          "id": "D",
+          "text": "Splash-Effekt"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Splash-Effekt beruht auf der Aufprallenergie der Tropfen. Er kann die Bodenoberfläche zusätzlich verschließen.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Spüldenudation“"
+      ]
+    },
+    {
+      "id": "denudation-008",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Spüldenudation",
+      "level": "Definition",
+      "question": "Welcher Begriff beschreibt die Form des Abflusses, wenn sich Wasser nach Starkregen auf einer schwach geneigten Fläche breit ausbreitet?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Horton-Abfluss"
+        },
+        {
+          "id": "B",
+          "text": "Splash-Effekt"
+        },
+        {
+          "id": "C",
+          "text": "Schichtflut"
+        },
+        {
+          "id": "D",
+          "text": "Sättigungsabfluss"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Eine Schichtflut ist flächenhafter Abfluss. Horton- und Sättigungsabfluss unterscheiden dagegen die Ursachen des Wasserüberschusses.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Spüldenudation“"
+      ]
+    },
+    {
+      "id": "denudation-009",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Permafrost und Bodenbewegung",
+      "level": "Definition",
+      "question": "Welche Schicht taut im Sommer über dauerhaft gefrorenem Untergrund auf?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kriechdenudation"
+        },
+        {
+          "id": "B",
+          "text": "Gelifluktion"
+        },
+        {
+          "id": "C",
+          "text": "Kryoturbation"
+        },
+        {
+          "id": "D",
+          "text": "Active Layer"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Active Layer ist die saisonale Auftauschicht. Der darunterliegende gefrorene Untergrund kann Wasser stauen.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Permafrost und Bodenbewegung“"
+      ]
+    },
+    {
+      "id": "denudation-010",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Permafrost und Bodenbewegung",
+      "level": "Definition",
+      "question": "Wie heißt die periglaziale Form des Bodenfließens in der wassergesättigten Auftauschicht?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kryoturbation"
+        },
+        {
+          "id": "B",
+          "text": "Blockgletscher"
+        },
+        {
+          "id": "C",
+          "text": "Kriechdenudation"
+        },
+        {
+          "id": "D",
+          "text": "Gelifluktion"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Gelifluktion ist eine Form der Solifluktion. Das aufgetaute Material fließt unter dem Einfluss der Schwerkraft hangabwärts.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Permafrost und Bodenbewegung“"
+      ]
+    },
+    {
+      "id": "denudation-011",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Permafrost und Bodenbewegung",
+      "level": "Definition",
+      "question": "Wiederholtes Gefrieren und Auftauen verformt und durchmischt das Material. Wie heißt der Prozess?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Blockgletscher"
+        },
+        {
+          "id": "B",
+          "text": "Kryoturbation"
+        },
+        {
+          "id": "C",
+          "text": "Kriechdenudation"
+        },
+        {
+          "id": "D",
+          "text": "Active Layer"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Kryoturbation bezeichnet die frostbedingte Durchmischung. Ein gerichtetes Fließen am Hang ist dafür keine Voraussetzung.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Permafrost und Bodenbewegung“"
+      ]
+    },
+    {
+      "id": "denudation-012",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Permafrost und Bodenbewegung",
+      "level": "Definition",
+      "question": "Wie nennt man das sehr langsame, auch ohne Auftauschicht mögliche Hangabwärtswandern von Lockermaterial?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kriechdenudation"
+        },
+        {
+          "id": "B",
+          "text": "Kryoturbation"
+        },
+        {
+          "id": "C",
+          "text": "Sturzdenudation"
+        },
+        {
+          "id": "D",
+          "text": "Gelifluktion"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Kriechdenudation verlagert Material oft nur um wenige Millimeter im Jahr. Gelifluktion setzt besondere periglaziale Bedingungen voraus.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Permafrost und Bodenbewegung“"
+      ]
+    },
+    {
+      "id": "denudation-013",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Permafrost und Bodenbewegung",
+      "level": "Definition",
+      "question": "Eine zungenförmige Schuttmasse mit Eis in den Poren, gekrümmten Wülsten und steiler Front bewegt sich talwärts. Was ist das?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Blockgletscher"
+        },
+        {
+          "id": "B",
+          "text": "Kryoturbation"
+        },
+        {
+          "id": "C",
+          "text": "Active Layer"
+        },
+        {
+          "id": "D",
+          "text": "Gelifluktion"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Blockgletscher bewegt sich als zusammenhängender Schutt-Eis-Körper.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Permafrost und Bodenbewegung“"
+      ]
+    },
+    {
+      "id": "denudation-014",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Periglaziale Prozesse und Formen",
+      "level": "Definition",
+      "question": "Wie heißt die in der Mitschrift mit eingeschlossenem Wasser im kontinuierlichen Permafrost verknüpfte Bodenaufwölbung über einem Eiskern?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pingo"
+        },
+        {
+          "id": "B",
+          "text": "Blockgletscher"
+        },
+        {
+          "id": "C",
+          "text": "Palsa"
+        },
+        {
+          "id": "D",
+          "text": "Thufur"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Pingo wölbt Eisbildung im Untergrund den Boden auf. Der Begriff Palsa bezeichnet speziell einen Torfhügel mit Eiskern.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Periglaziale Prozesse und Formen“"
+      ]
+    },
+    {
+      "id": "denudation-015",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Periglaziale Prozesse und Formen",
+      "level": "Definition",
+      "question": "Welcher periglaziale Hügel besteht aus Torf und enthält einen Eiskern?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Palsa"
+        },
+        {
+          "id": "B",
+          "text": "Thufur"
+        },
+        {
+          "id": "C",
+          "text": "Pingo"
+        },
+        {
+          "id": "D",
+          "text": "Blockgletscher"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das kennzeichnende Material der Palsa ist Torf.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Periglaziale Prozesse und Formen“"
+      ]
+    },
+    {
+      "id": "denudation-016",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Periglaziale Prozesse und Formen",
+      "level": "Definition",
+      "question": "Wie heißt der kleine rasenbewachsene Bodeneisbuckel, der mit Buckelwiesen in Verbindung steht?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Palsa"
+        },
+        {
+          "id": "B",
+          "text": "Pingo"
+        },
+        {
+          "id": "C",
+          "text": "Thufur"
+        },
+        {
+          "id": "D",
+          "text": "Blockgletscher"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Thufure sind kleine grasbewachsene Buckel. Ein Blockgletscher hat dagegen einen zungenförmigen Schuttkörper.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Periglaziale Prozesse und Formen“"
+      ]
+    },
+    {
+      "id": "denudation-017",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Hangstabilität",
+      "level": "Verständnis",
+      "question": "Welche Spannungskomponente fördert unmittelbar die Bewegung entlang einer Hangfläche?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die hangparallele Schubspannung"
+        },
+        {
+          "id": "B",
+          "text": "Der Reibungswiderstand an der Gleitfläche"
+        },
+        {
+          "id": "C",
+          "text": "Die hangnormale Druckspannung"
+        },
+        {
+          "id": "D",
+          "text": "Die Kohäsion des Materials"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Schubspannung wirkt hangabwärts. Die normale Druckkomponente trägt zum Reibungswiderstand bei.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Hangstabilität“"
+      ]
+    },
+    {
+      "id": "denudation-018",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Hangstabilität",
+      "level": "Verständnis",
+      "question": "Warum kann feuchter Sand eine Sandburg stabilisieren, während ein durchnässter Hang abrutscht?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Negativer Porenwasserdruck hebt die Kornbindung auf."
+        },
+        {
+          "id": "B",
+          "text": "Hoher positiver Porenwasserdruck kann die Stabilität verringern."
+        },
+        {
+          "id": "C",
+          "text": "Mit zunehmender Sättigung steigt die Stabilität stetig an."
+        },
+        {
+          "id": "D",
+          "text": "Kapillarkräfte können bei negativem Porenwasserdruck stabilisieren."
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Für die Wirkung von Wasser sind die Druckverhältnisse in den Poren entscheidend. Feuchter und gesättigter Sand verhalten sich unterschiedlich.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Hangstabilität“"
+      ]
+    },
+    {
+      "id": "denudation-019",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Beschränkung der Denudation und Hangform",
+      "level": "Verständnis",
+      "question": "Am Hang wird Lockermaterial schneller entfernt, als neues entsteht. Der Fels liegt frei. Was begrenzt die Denudation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die Transportkapazität des Abflusses"
+        },
+        {
+          "id": "B",
+          "text": "Die Ablagerung am Hangfuß"
+        },
+        {
+          "id": "C",
+          "text": "Die Dicke der anwachsenden Regolithdecke"
+        },
+        {
+          "id": "D",
+          "text": "Die Nachlieferung durch Verwitterung"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Abtransport könnte mehr Material entfernen, als die Verwitterung liefert. Die Denudation ist verwitterungsbeschränkt.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Beschränkung der Denudation und Hangform“",
+        "../material/Tutorium - Exogen, Denudation.pdf, Seite 50"
+      ]
+    },
+    {
+      "id": "denudation-020",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Beschränkung der Denudation und Hangform",
+      "level": "Verständnis",
+      "question": "Ein Hang trägt eine dauerhafte Regolithdecke, weil nur ein Teil des verfügbaren Materials abgeführt wird. Was trifft zu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die Denudation ist transportbeschränkt."
+        },
+        {
+          "id": "B",
+          "text": "Die Transportkapazität übersteigt das Materialangebot."
+        },
+        {
+          "id": "C",
+          "text": "Die Denudation ist verwitterungsbeschränkt."
+        },
+        {
+          "id": "D",
+          "text": "Es findet keine Verwitterung mehr statt."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Abtransport begrenzt die Abtragung. Deshalb kann eine Lockermaterialdecke erhalten bleiben.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Beschränkung der Denudation und Hangform“",
+        "../material/Tutorium - Exogen, Denudation.pdf, Folie 50"
+      ]
+    },
+    {
+      "id": "denudation-021",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Sturzprozesse und Bewegung von Lockermaterial",
+      "level": "Verständnis",
+      "question": "Ein wassergesättigter Schuttbrei schießt nach einem Unwetter talwärts. Welche Massenbewegung passt dazu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mure"
+        },
+        {
+          "id": "B",
+          "text": "Kriechdenudation"
+        },
+        {
+          "id": "C",
+          "text": "Blockabsturz"
+        },
+        {
+          "id": "D",
+          "text": "Gelifluktion"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die schnelle Bewegung eines wassergesättigten Schuttgemischs kennzeichnet eine Mure. Beim Blockabsturz löst sich festes Gestein.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Sturzprozesse und Bewegung von Lockermaterial“"
+      ]
+    },
+    {
+      "id": "denudation-022",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Hangstabilität",
+      "level": "Verständnis",
+      "question": "Welche vier Vorgänge können eine gravitative Massenbewegung auslösen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gleichbleibende Hangneigung"
+        },
+        {
+          "id": "B",
+          "text": "Bestehende Korngrößenverteilung"
+        },
+        {
+          "id": "C",
+          "text": "Starkregen"
+        },
+        {
+          "id": "D",
+          "text": "Frostsprengung"
+        },
+        {
+          "id": "E",
+          "text": "Erdbeben"
+        },
+        {
+          "id": "F",
+          "text": "Wurzeldruck in Felsspalten"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die vier Vorgänge können einen Hang erschüttern, durchfeuchten oder den Gesteinsverband lockern. Neigung und Korngrößenverteilung beschreiben hier den Ausgangszustand.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Auslöser und Einflussgrößen, PDF-Seiten 48–49“",
+        "../material/Tutorium - Exogen, Denudation.pdf, Seite 48"
+      ]
+    },
+    {
+      "id": "denudation-023",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Hangstabilität",
+      "level": "Verständnis",
+      "question": "Welche Größen beeinflussen die Hangstabilität zusätzlich zu Kohäsion und Adhäsion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Breite des fertigen Sturzkegels"
+        },
+        {
+          "id": "B",
+          "text": "Lagerungsdichte des Materials"
+        },
+        {
+          "id": "C",
+          "text": "Länge der bereits entstandenen Schuttbahn"
+        },
+        {
+          "id": "D",
+          "text": "Hangneigung"
+        },
+        {
+          "id": "E",
+          "text": "Reibungswinkel"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D",
+        "E"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Neigung beeinflusst die hangabwärts wirkende Komponente der Gewichtskraft. Lagerung und Reibung beeinflussen den Widerstand.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Auslöser und Einflussgrößen, PDF-Seiten 48–49“",
+        "../material/Tutorium - Exogen, Denudation.pdf, Seite 49"
+      ]
+    },
+    {
+      "id": "denudation-024",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Hangentwicklung",
+      "level": "Verständnis",
+      "question": "Welche Aussagen zu Hangdynamik und Hangformen sind begründet?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gleich geneigte Hänge entwickeln sich unabhängig vom Material gleich."
+        },
+        {
+          "id": "B",
+          "text": "Frostwechsel wirken erst nach dem Abtransport der Blöcke."
+        },
+        {
+          "id": "C",
+          "text": "Frostwechsel können den Gesteinsverband schwächen."
+        },
+        {
+          "id": "D",
+          "text": "Die Materialeigenschaften beeinflussen die Hangentwicklung."
+        },
+        {
+          "id": "E",
+          "text": "Kohäsion und Adhäsion tragen zur Bindung bei."
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D",
+        "E"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Hangform und Material bestimmen gemeinsam die Stabilität. Eine allgemeine Rangfolge von Kohäsion und Adhäsion lässt sich aus den Unterlagen nicht ableiten.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Hangdynamik und Hangformen, PDF-Seite 51“",
+        "../material/Tutorium - Exogen, Denudation.pdf, Seite 51"
+      ]
+    },
+    {
+      "id": "denudation-025",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Permafrost und Bodenbewegung",
+      "level": "Verständnis",
+      "question": "Welche Bedingungen begünstigen Gelifluktion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ein gefrorener Untergrund, der das Wasser staut"
+        },
+        {
+          "id": "B",
+          "text": "Wassergesättigtes, feinkornhaltiges Material"
+        },
+        {
+          "id": "C",
+          "text": "Vollständig gefrorenes Material bis an die Oberfläche"
+        },
+        {
+          "id": "D",
+          "text": "Eine trockene Decke aus reinem Grobschutt"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Feinmaterial speichert Wasser. Die aufgetaute Schicht kann über dem gefrorenen Untergrund bereits bei geringer Neigung fließen.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Permafrost und Bodenbewegung“"
+      ]
+    },
+    {
+      "id": "denudation-026",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Permafrost und Bodenbewegung",
+      "level": "Verständnis",
+      "question": "Was geschieht im Sommer im typischen Profil eines Permafrostgebiets?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Das gesamte Permafrostprofil taut von unten nach oben auf."
+        },
+        {
+          "id": "B",
+          "text": "Der gefrorene Untergrund beschleunigt die Tiefenversickerung."
+        },
+        {
+          "id": "C",
+          "text": "Die oberflächennahe Schicht taut und Wasser kann sich über dem gefrorenen Untergrund stauen."
+        },
+        {
+          "id": "D",
+          "text": "Die Auftauschicht bleibt gefroren, während der Untergrund auftaut."
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der jahreszeitliche Wechsel betrifft die Active Layer. Das Wasser kann nur eingeschränkt nach unten versickern.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Permafrost und Bodenbewegung“"
+      ]
+    },
+    {
+      "id": "denudation-027",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Beschränkung der Denudation und Hangform",
+      "level": "Verständnis",
+      "question": "Welche Tendenzen passen zu den Hangprofilen der Vorlesung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ein sigmoides Profil schließt mehrere beteiligte Prozesse aus."
+        },
+        {
+          "id": "B",
+          "text": "Langsame Massenbewegung begünstigt konvexe Profile."
+        },
+        {
+          "id": "C",
+          "text": "Spüldenudation bei hangabwärts zunehmendem Abfluss begünstigt konkave Profile."
+        },
+        {
+          "id": "D",
+          "text": "Langsame Massenbewegung erzeugt ausschließlich konkave Profile."
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Konvexe und konkave Hangabschnitte können sich zu einem zusammengesetzten, sigmoidalen Profil verbinden.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Beschränkung der Denudation und Hangform“"
+      ]
+    },
+    {
+      "id": "denudation-028",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Hangentwicklung und Rückkopplung",
+      "level": "Verständnis",
+      "question": "Ein Rutsch flacht den Hang ab und senkt dadurch die Wahrscheinlichkeit weiterer Rutschungen. Welches Prinzip zeigt das Beispiel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Statisches System ohne zeitliche Änderung"
+        },
+        {
+          "id": "B",
+          "text": "Stabilisierende Rückkopplung"
+        },
+        {
+          "id": "C",
+          "text": "Sich verstärkende Rückkopplung"
+        },
+        {
+          "id": "D",
+          "text": "Prozessfolge ohne Rückwirkung"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die entstandene Form wirkt auf den auslösenden Prozess zurück und schwächt ihn ab.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Hangentwicklung und Rückkopplung“"
+      ]
+    },
+    {
+      "id": "denudation-029",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Sturzprozesse und Bewegung von Lockermaterial",
+      "level": "Verständnis",
+      "question": "Welche Abfolge trifft man entlang der Bewegungsbahn eines abgestürzten Blocks vom Herkunftsort zum Ablagerungsort an?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Schuttbahn → Abrissnische → Sturzkegel"
+        },
+        {
+          "id": "B",
+          "text": "Sturzkegel → Schuttbahn → Abrissnische"
+        },
+        {
+          "id": "C",
+          "text": "Abrissnische → Schuttbahn → Sturzkegel"
+        },
+        {
+          "id": "D",
+          "text": "Abrissnische → Sturzkegel → Schuttbahn"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Abrissnische markiert die Ablösung. Das Material gelangt über die Schuttbahn zum Sturzkegel.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Sturzprozesse und Bewegung von Lockermaterial“"
+      ]
+    },
+    {
+      "id": "denudation-030",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Hangstabilität",
+      "level": "Verständnis",
+      "question": "Welche Gruppe enthält die vier im Tutorium erfragten Einflussgrößen der Denudation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kohäsion und Adhäsion, Schwerkraft, Hangneigung, Materialeigenschaften"
+        },
+        {
+          "id": "B",
+          "text": "Kohäsion und Adhäsion, Schwerkraft, Abrissnische, Sturzkegel"
+        },
+        {
+          "id": "C",
+          "text": "Hangneigung, Materialeigenschaften, Schuttbahn, Sturzkegel"
+        },
+        {
+          "id": "D",
+          "text": "Schwerkraft, Schuttbahn, Abrissnische, Hangneigung"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bindungskräfte und Materialeigenschaften bestimmen den Widerstand. Schwerkraft und Neigung beeinflussen den Antrieb. Die Schuttbahn beschreibt den zurückgelegten Weg.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Auslöser und Einflussgrößen, PDF-Seiten 48–49“",
+        "../material/Tutorium - Exogen, Denudation.pdf, Folie 49"
+      ]
+    },
+    {
+      "id": "denudation-031",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Permafrost und Bodenbewegung",
+      "level": "Verständnis",
+      "question": "Welche Reibungswinkel nennt die Kurstabelle beispielhaft für eckigen Sand?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45° bei loser und 33° bei dichter Packung"
+        },
+        {
+          "id": "B",
+          "text": "45° bei beiden Packungen"
+        },
+        {
+          "id": "C",
+          "text": "33° bei beiden Packungen"
+        },
+        {
+          "id": "D",
+          "text": "33° bei loser und 45° bei dichter Packung"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Auch bei gleichem Material hängt der Reibungswinkel von der Packung ab. Der dichtere Sand erreicht im Beispiel den höheren Wert.",
+      "source": [
+        "../lernnotizen/2026-11-06-denudation.md, Abschnitt „Permafrost und Bodenbewegung“"
+      ]
+    }
+  ],
+  "reviewItems": []
+}

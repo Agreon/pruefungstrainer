@@ -1,0 +1,1198 @@
+{
+  "version": 1,
+  "category": "Schichtstufenland und Karst",
+  "description": "Übungsfragen mit Einfach- und Mehrfachauswahl. Nach der Antwort erscheinen die Erklärung und die zugehörigen Quellen.",
+  "items": [
+    {
+      "id": "karst-001",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Begriffe im Schichtstufenprofil",
+      "level": "Definition",
+      "question": "Wie heißt der untere Hangabschnitt einer Schichtstufe im weniger widerständigen Gestein?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trauf"
+        },
+        {
+          "id": "B",
+          "text": "Stufensockel"
+        },
+        {
+          "id": "C",
+          "text": "Stufenwand"
+        },
+        {
+          "id": "D",
+          "text": "Stufenfläche"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Stufensockel liegt unter der steileren Stufenwand und ist im weicheren Sockelbildner ausgebildet.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Begriffe im Schichtstufenprofil“",
+        "../material/Tutorium3.pdf, Folie 37",
+        "../notizen/2026-12-03 Tutorium 3.md"
+      ]
+    },
+    {
+      "id": "karst-002",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Begriffe im Schichtstufenprofil",
+      "level": "Definition",
+      "question": "Welcher Teil einer Schichtstufe bildet den steilen Oberhang im widerständigen Gestein?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stufenfläche"
+        },
+        {
+          "id": "B",
+          "text": "Stufenwand"
+        },
+        {
+          "id": "C",
+          "text": "Trauf"
+        },
+        {
+          "id": "D",
+          "text": "Walm"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Stufenwand wird vom widerständigen Stufenbildner getragen. Der Stufensockel liegt darunter.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Begriffe im Schichtstufenprofil“",
+        "../material/Tutorium3.pdf, Folie 37",
+        "../notizen/2026-12-03 Tutorium 3.md"
+      ]
+    },
+    {
+      "id": "karst-003",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Begriffe im Schichtstufenprofil",
+      "level": "Definition",
+      "question": "Wie heißt die ausgeprägte obere Hangkante einer Schichtstufe?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stufensockel"
+        },
+        {
+          "id": "B",
+          "text": "Walm"
+        },
+        {
+          "id": "C",
+          "text": "Trauf"
+        },
+        {
+          "id": "D",
+          "text": "Stufenfläche"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Trauf markiert die scharfe obere Kante. Ein gerundeter oberer Hangabschnitt heißt Walm.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Begriffe im Schichtstufenprofil“",
+        "../material/Tutorium3.pdf, Folie 41"
+      ]
+    },
+    {
+      "id": "karst-004",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Begriffe im Schichtstufenprofil",
+      "level": "Definition",
+      "question": "Welcher Profilabschnitt schließt als flach geneigte Fläche an den oberen Stufenhang an?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stufenfläche"
+        },
+        {
+          "id": "B",
+          "text": "Trauf"
+        },
+        {
+          "id": "C",
+          "text": "Walm"
+        },
+        {
+          "id": "D",
+          "text": "Stufenwand"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Stufenfläche erstreckt sich hinter der oberen Hangkante. Auf ihr kann ein Rest einer höheren Stufe stehen.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Begriffe im Schichtstufenprofil“",
+        "../material/Tutorium3.pdf, Folie 41"
+      ]
+    },
+    {
+      "id": "karst-005",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Begriffe im Schichtstufenprofil",
+      "level": "Definition",
+      "question": "Wie heißt der gerundete obere Hangabschnitt einer Schichtstufe?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aufsitzer"
+        },
+        {
+          "id": "B",
+          "text": "Trauf"
+        },
+        {
+          "id": "C",
+          "text": "Walm"
+        },
+        {
+          "id": "D",
+          "text": "Stufensockel"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Rundung heißt Walm. Den Übergang zur Stufenfläche bezeichnet die Profilgrafik als First.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Begriffe im Schichtstufenprofil“",
+        "../material/Tutorium3.pdf, Folie 41"
+      ]
+    },
+    {
+      "id": "karst-006",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe im Schichtstufenprofil",
+      "level": "Definition",
+      "question": "Ein kleiner Rest einer höheren Schichtstufe steht auf einer tieferen Stufenfläche. Wie heißt er im Profil?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aufsitzer"
+        },
+        {
+          "id": "B",
+          "text": "Stufenwand"
+        },
+        {
+          "id": "C",
+          "text": "Stufensockel"
+        },
+        {
+          "id": "D",
+          "text": "Trauf"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beim Aufsitzer ist die Lage auf der Stufenfläche das entscheidende Merkmal.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Begriffe im Schichtstufenprofil“"
+      ]
+    },
+    {
+      "id": "karst-007",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Schichtlage und Formen",
+      "level": "Definition",
+      "question": "Welche Strukturform ordnet die Vorlesung einem kaum oder gar nicht verkippten Schichtpaket zu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Schichtstufe"
+        },
+        {
+          "id": "B",
+          "text": "Schichtrippe"
+        },
+        {
+          "id": "C",
+          "text": "Schichttafel"
+        },
+        {
+          "id": "D",
+          "text": "Schichtkamm"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Schichttafel entspricht annähernd horizontaler Lagerung. Bei schwacher Neigung wird die Schichtstufe unterschieden.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Schichtlage und Formen“"
+      ]
+    },
+    {
+      "id": "karst-008",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Schichtlage und Formen",
+      "level": "Definition",
+      "question": "Welche Strukturform entsteht bei schwach geneigten, unterschiedlich widerständigen Gesteinslagen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Schichtstufe"
+        },
+        {
+          "id": "B",
+          "text": "Schichtkamm"
+        },
+        {
+          "id": "C",
+          "text": "Schichtrippe"
+        },
+        {
+          "id": "D",
+          "text": "Zeugenberg"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Wechsel der Widerständigkeit ermöglicht eine markante Stufe mit flacherer Stufenfläche.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Schichtlage und Formen“"
+      ]
+    },
+    {
+      "id": "karst-009",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Schichtlage und Formen",
+      "level": "Definition",
+      "question": "Welche Form liegt in der Reihe zunehmender Schichtneigung zwischen Schichtstufe und Schichtrippe?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Schichtkamm"
+        },
+        {
+          "id": "B",
+          "text": "Schichttafel"
+        },
+        {
+          "id": "C",
+          "text": "Zeugenberg"
+        },
+        {
+          "id": "D",
+          "text": "Schichtrippe"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der Schichtkamm ist stärker geneigt als die Schichtstufe. Bei sehr steiler Lagerung spricht der Kurs von einer Schichtrippe.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Schichtlage und Formen“"
+      ]
+    },
+    {
+      "id": "karst-010",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Schichtlage und Formen",
+      "level": "Definition",
+      "question": "Welcher Formtyp passt zu sehr steil bis senkrecht stehenden Schichten?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Schichtstufe"
+        },
+        {
+          "id": "B",
+          "text": "Schichtrippe"
+        },
+        {
+          "id": "C",
+          "text": "Schichttafel"
+        },
+        {
+          "id": "D",
+          "text": "Schichtkamm"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Schichtrippe steht am steilsten Ende der Reihe aus Tafel, Stufe, Kamm und Rippe.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Schichtlage und Formen“"
+      ]
+    },
+    {
+      "id": "karst-011",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Schichtlage und Formen",
+      "level": "Definition",
+      "question": "Ein isolierter Berg wie das Walberla zeigt die frühere Ausdehnung eines Schichtpakets. Wie heißt diese Form?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zeugenberg"
+        },
+        {
+          "id": "B",
+          "text": "Schichttafel"
+        },
+        {
+          "id": "C",
+          "text": "Schichtstufe"
+        },
+        {
+          "id": "D",
+          "text": "Schichtkamm"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Ein Zeugenberg bleibt bei der Zurückverlagerung der Stufe als isolierter Rest erhalten.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Schichtlage und Formen“"
+      ]
+    },
+    {
+      "id": "karst-012",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Karstformen und Residualmaterial",
+      "level": "Definition",
+      "question": "Wie heißen kleine Rillen, Löcher oder erweiterte Klüfte, die durch Lösung an der Gesteinsoberfläche entstehen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Geologische Orgeln"
+        },
+        {
+          "id": "B",
+          "text": "Karren"
+        },
+        {
+          "id": "C",
+          "text": "Residualton/-lehm"
+        },
+        {
+          "id": "D",
+          "text": "Karstschlotten"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Karren sind Lösungsformen im Zentimeter- bis Meterbereich. Beispiele sind Rillen- und Lochkarren.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Karstformen und Residualmaterial“"
+      ]
+    },
+    {
+      "id": "karst-013",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Karstformen und Residualmaterial",
+      "level": "Definition",
+      "question": "Wie heißen unter einer Bodendecke verfüllte Kluftkarren, die sich schlotartig weiterentwickelt haben?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Karstschlotten"
+        },
+        {
+          "id": "B",
+          "text": "Uvala"
+        },
+        {
+          "id": "C",
+          "text": "Geologische Orgeln"
+        },
+        {
+          "id": "D",
+          "text": "Residualton/-lehm"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Einzelne solcher Gebilde heißen Karstschlotten. In Reihen bilden sie geologische Orgeln.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Karstformen und Residualmaterial“"
+      ]
+    },
+    {
+      "id": "karst-014",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Karstformen und Residualmaterial",
+      "level": "Definition",
+      "question": "Welcher Begriff bezeichnet ganze Reihen benachbarter Karstschlotten?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Geologische Orgeln"
+        },
+        {
+          "id": "B",
+          "text": "Residualton/-lehm"
+        },
+        {
+          "id": "C",
+          "text": "Uvala"
+        },
+        {
+          "id": "D",
+          "text": "Karren"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die geologische Orgel besteht aus mehreren Schlotten. Bei der Uvala verbinden sich hingegen Dolinen.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Karstformen und Residualmaterial“"
+      ]
+    },
+    {
+      "id": "karst-015",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Karstformen und Residualmaterial",
+      "level": "Definition",
+      "question": "Wie nennt man den unlöslichen Rückstand, der bei der Lösung eines Kalkgesteins zurückbleibt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Karren"
+        },
+        {
+          "id": "B",
+          "text": "Residualton/-lehm"
+        },
+        {
+          "id": "C",
+          "text": "Karstschlotten"
+        },
+        {
+          "id": "D",
+          "text": "Uvala"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Residualton oder Residuallehm enthält etwa Ton, Schluff und Eisenoxide. Gelöste Bestandteile führt das Wasser ab.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Karstformen und Residualmaterial“"
+      ]
+    },
+    {
+      "id": "karst-016",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Karstformen und Residualmaterial",
+      "level": "Definition",
+      "question": "Wie heißt eine aus mehreren benachbarten Dolinen zusammengewachsene Hohlform, die einzelne Vertiefungen erkennen lässt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uvala"
+        },
+        {
+          "id": "B",
+          "text": "Lösungsdoline"
+        },
+        {
+          "id": "C",
+          "text": "Karstschlotte"
+        },
+        {
+          "id": "D",
+          "text": "Polje"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Eine Uvala entsteht durch die Verschneidung von Dolinen. Für die Diagnose ist ihre Entstehung aussagekräftiger als die Größe allein.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Karstformen und Residualmaterial“"
+      ]
+    },
+    {
+      "id": "karst-017",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe und Karstformen",
+      "level": "Definition",
+      "question": "Wasser sammelt sich an einer Kluftkreuzung und löst den Kalk trichterförmig auf. Welche geschlossene Hohlform entsteht ohne Deckeneinbruch?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uvala"
+        },
+        {
+          "id": "B",
+          "text": "Einsturzdoline"
+        },
+        {
+          "id": "C",
+          "text": "Lösungsdoline"
+        },
+        {
+          "id": "D",
+          "text": "Polje"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Lösungsdoline wächst durch konzentrierte Gesteinslösung. Ein Einbruch der Höhlendecke würde eine Einsturzdoline erzeugen.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Begriffe und Karstformen“"
+      ]
+    },
+    {
+      "id": "karst-018",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe und Karstformen",
+      "level": "Definition",
+      "question": "Das Dach einer Karsthöhle bricht ein und hinterlässt eine geschlossene Senke. Welche Form ist entstanden?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uvala"
+        },
+        {
+          "id": "B",
+          "text": "Lösungsdoline"
+        },
+        {
+          "id": "C",
+          "text": "Karstschlotte"
+        },
+        {
+          "id": "D",
+          "text": "Einsturzdoline"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Einsturzdoline entsteht durch den Einbruch über einem unterirdischen Hohlraum.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Begriffe und Karstformen“"
+      ]
+    },
+    {
+      "id": "karst-019",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe und Karstformen",
+      "level": "Definition",
+      "question": "Ein Bach verschwindet punktuell in einem Kluftsystem. Wie heißt die Eintrittsstelle, die auch Ponor genannt wird?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Karsthöhle"
+        },
+        {
+          "id": "B",
+          "text": "Schluckloch"
+        },
+        {
+          "id": "C",
+          "text": "Trockental"
+        },
+        {
+          "id": "D",
+          "text": "Karstquelle"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Das Schluckloch führt Oberflächenwasser in den Untergrund. Eine Karstquelle ist eine Austrittsstelle.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Begriffe und Karstformen“"
+      ]
+    },
+    {
+      "id": "karst-020",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe und Karstformen",
+      "level": "Definition",
+      "question": "Wie heißt die Stelle, an der unterirdisches Karstwasser wieder an die Oberfläche gelangt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Karsthöhle"
+        },
+        {
+          "id": "B",
+          "text": "Trockental"
+        },
+        {
+          "id": "C",
+          "text": "Karstquelle"
+        },
+        {
+          "id": "D",
+          "text": "Lösungsdoline"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Schüttung einer Karstquelle kann nach einem Gewitter oder der Schneeschmelze stark zunehmen.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Begriffe und Karstformen“"
+      ]
+    },
+    {
+      "id": "karst-021",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe und Karstformen",
+      "level": "Definition",
+      "question": "Wie heißt die erhaltene Talform einer früheren oberirdischen Abflussbahn, die heute keinen Fluss mehr führt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trockental"
+        },
+        {
+          "id": "B",
+          "text": "Einsturzdoline"
+        },
+        {
+          "id": "C",
+          "text": "Lösungsdoline"
+        },
+        {
+          "id": "D",
+          "text": "Karsthöhle"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Ein Trockental bleibt im Relief erkennbar, auch wenn Wasser nun unterirdisch abfließt.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Begriffe und Karstformen“"
+      ]
+    },
+    {
+      "id": "karst-022",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Begriffe und Karstformen",
+      "level": "Definition",
+      "question": "Welcher Begriff bezeichnet den unterirdischen Hohlraum, den Wasser durch Lösung im verkarstungsfähigen Gestein geschaffen hat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Einsturzdoline"
+        },
+        {
+          "id": "B",
+          "text": "Karsthöhle"
+        },
+        {
+          "id": "C",
+          "text": "Lösungsdoline"
+        },
+        {
+          "id": "D",
+          "text": "Schluckloch"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Karsthöhle ist der unterirdische Hohlraum. Bricht ihre Decke ein, kann an der Oberfläche eine Doline entstehen.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Begriffe und Karstformen“"
+      ]
+    },
+    {
+      "id": "karst-023",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Voraussetzungen einer Schichtstufenlandschaft",
+      "level": "Verständnis",
+      "question": "Welche Voraussetzungen begünstigen im Kursmodell die Entstehung einer Schichtstufenlandschaft?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Senkrechte Lagerung aller Schichten"
+        },
+        {
+          "id": "B",
+          "text": "Schwache tektonische Verkippung"
+        },
+        {
+          "id": "C",
+          "text": "Wechsel widerständiger und leichter abtragbarer Lagen"
+        },
+        {
+          "id": "D",
+          "text": "Freilegung für Verwitterung und Abtragung"
+        },
+        {
+          "id": "E",
+          "text": "Gleichmäßige Widerständigkeit im ganzen Schichtpaket"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die unterschiedlich rasche Abtragung formt die Stufe. Steil stehende Schichten führen im Schema zu einer Rippe.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Voraussetzungen einer Schichtstufenlandschaft“",
+        "../material/Tutorium3.pdf, Folie 37",
+        "../notizen/2026-12-03 Tutorium 3.md"
+      ]
+    },
+    {
+      "id": "karst-024",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Voraussetzungen einer Schichtstufenlandschaft",
+      "level": "Verständnis",
+      "question": "Ein klüftiger Sandstein liegt über weichem, wasserstauendem Ton. Welche Beschriftungen passen zum Schichtstufenprofil?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sandstein als Stufenbildner"
+        },
+        {
+          "id": "B",
+          "text": "Ton als durchlässige Stufenwand"
+        },
+        {
+          "id": "C",
+          "text": "Sandstein als wasserstauender Stufensockel"
+        },
+        {
+          "id": "D",
+          "text": "Ton als Sockelbildner"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Der widerständige Sandstein bildet die Wand. Wasser kann durch seine Klüfte sickern und sich am tonigen Sockel stauen.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Voraussetzungen einer Schichtstufenlandschaft“",
+        "../material/Tutorium3.pdf, Folien 37 und 41",
+        "../notizen/2026-12-03 Tutorium 3.md"
+      ]
+    },
+    {
+      "id": "karst-025",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Entwicklungsgeschichte",
+      "level": "Verständnis",
+      "question": "Welche Abfolge erklärt im Kurs die Entstehung des Oberrheingrabens während der Alpenbildung vor etwa 35 Millionen Jahren?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kompression → Überschiebung → Bildung eines Faltengebirges"
+        },
+        {
+          "id": "B",
+          "text": "Senkung des Germanischen Beckens → Sedimentation → Diagenese"
+        },
+        {
+          "id": "C",
+          "text": "Subduktion → Tiefseegraben → Inselbogen"
+        },
+        {
+          "id": "D",
+          "text": "Dehnung und Aufwölbung → Bruchbildung → Staffelbruch"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Grabenbildung folgte auf die Dehnung der Kruste. Die Ablagerung und Verfestigung der älteren Sedimentschichten gehört zu einer früheren Phase.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Entwicklungsgeschichte“",
+        "../material/Tutorium3.pdf, Folie 42"
+      ]
+    },
+    {
+      "id": "karst-026",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Voraussetzungen und Prozesse der Verkarstung",
+      "level": "Verständnis",
+      "question": "Welche Bedingungen fördern die Verkarstung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zutritt von Wasser über ein Kluftnetz"
+        },
+        {
+          "id": "B",
+          "text": "Vollständig abgedichtete Klüfte"
+        },
+        {
+          "id": "C",
+          "text": "Abfuhr gelöster Stoffe mit dem Sickerwasser"
+        },
+        {
+          "id": "D",
+          "text": "Gut lösliches Gestein mit wenig unlöslichen Beimengungen"
+        },
+        {
+          "id": "E",
+          "text": "Ein hoher Anteil unlöslicher Rückstände, der Wasserwege verschließt"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Wasser muss das lösliche Gestein erreichen und die freigesetzten Ionen abführen können.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Voraussetzungen und Prozesse der Verkarstung“",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folie 6"
+      ]
+    },
+    {
+      "id": "karst-027",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Klüfte als Voraussetzung für Karst",
+      "level": "Verständnis",
+      "question": "Was bedeutet es, dass Klüfte im Karst lage- und formbestimmend wirken?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die Löslichkeit des Gesteins ergibt sich allein aus der Kluftbreite."
+        },
+        {
+          "id": "B",
+          "text": "Ein Kluftnetz verhindert die unterirdische Entwässerung."
+        },
+        {
+          "id": "C",
+          "text": "Klüfte bilden sich erst nach der vollständigen Verkarstung."
+        },
+        {
+          "id": "D",
+          "text": "Wasser folgt Schwächezonen, sodass Lösung bevorzugt entlang von Klüften und an Kluftkreuzungen einsetzt."
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Kluftkarren folgen vorhandenen Rissen. Wo mehrere Klüfte zusammentreffen, können sich Dolinen entwickeln.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Klüfte als Voraussetzung für Karst“",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folien 5 und 7"
+      ]
+    },
+    {
+      "id": "karst-028",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Verkarstung",
+      "level": "Verständnis",
+      "question": "Wie kann nach dem Permafrostbeispiel der Vorlesung ein Trockental im Karst entstehen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gefrorene Klüfte ermöglichen oberirdischen Abfluss. Nach dem Auftauen versickert das Wasser wieder."
+        },
+        {
+          "id": "B",
+          "text": "Offene Klüfte erzwingen oberirdischen Abfluss. Beim Gefrieren versickert das Wasser."
+        },
+        {
+          "id": "C",
+          "text": "Zunehmende Abdichtung des Untergrunds verlagert den Abfluss vollständig in die Tiefe."
+        },
+        {
+          "id": "D",
+          "text": "Ein Höhleneinsturz hebt den Grundwasserspiegel dauerhaft über den Talboden."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "In der Kaltphase bildet der oberirdische Fluss das Tal. Sobald die Klüfte wieder durchlässig sind, bleibt die alte Abflussbahn trocken.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Erklärung der Trockentäler“"
+      ]
+    },
+    {
+      "id": "karst-029",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Karstformen und Residualmaterial",
+      "level": "Verständnis",
+      "question": "Welche Folgen können unlösliche Rückstände der Verkarstung haben?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sie werden vollständig als gelöste Calciumionen abgeführt."
+        },
+        {
+          "id": "B",
+          "text": "Sie können Ausgangsmaterial für Böden liefern."
+        },
+        {
+          "id": "C",
+          "text": "Sie erhöhen durch jede Ablagerung die Durchlässigkeit der Klüfte."
+        },
+        {
+          "id": "D",
+          "text": "Sie können Klüfte abdichten."
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Zurückbleibender Ton und Schluff können Wasserwege verengen und sich an der Oberfläche anreichern.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Karstformen und Residualmaterial“"
+      ]
+    },
+    {
+      "id": "karst-030",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Begriffe im Schichtstufenprofil",
+      "level": "Verständnis",
+      "question": "Welche Zuordnungen passen zu einem zerschnittenen Stufenflächenabschnitt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frontstufe – vordere Stufenflanke"
+        },
+        {
+          "id": "B",
+          "text": "Achterstufe – rückwärtige Begrenzung"
+        },
+        {
+          "id": "C",
+          "text": "First – tiefster Punkt des Sockels"
+        },
+        {
+          "id": "D",
+          "text": "Walm – isolierter Rest vor der Schichtstufe"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Front- und Achterstufe begrenzen den Abschnitt. Der First markiert den Übergang vom gerundeten Walm zur Stufenfläche.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Begriffe im Schichtstufenprofil“",
+        "../material/Tutorium3.pdf, Folie 41"
+      ]
+    },
+    {
+      "id": "karst-031",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Klüfte als Voraussetzung für Karst",
+      "level": "Verständnis",
+      "question": "Welche Vorgänge können Klüfte im Gestein erzeugen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Entlastung nach dem Abschmelzen eines Gletschers"
+        },
+        {
+          "id": "B",
+          "text": "Tektonische Spannungen"
+        },
+        {
+          "id": "C",
+          "text": "Kontraktion bei Abkühlung von Lava"
+        },
+        {
+          "id": "D",
+          "text": "Bloßer Abtransport bereits gelöster Ionen ohne Beanspruchung des Gesteins"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Kontraktion, Druckentlastung und Tektonik erzeugen Trennflächen. Erst bei geeigneter Löslichkeit und Wasserzufuhr begünstigen sie Karst.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Klüfte als Voraussetzung für Karst“",
+        "../material/Tutorium4-Karst, Glazial.pdf, Folie 5"
+      ]
+    },
+    {
+      "id": "karst-032",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Karstformen und Residualmaterial",
+      "level": "Verständnis",
+      "question": "Wie erklärt die Vorlesung die Entstehung von Kegel- und Turmkarst?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dolinen erweitern sich seitlich und isolierte Reste der Umrandungen bleiben stehen."
+        },
+        {
+          "id": "B",
+          "text": "Einstürzende Höhlendecken werden als geschlossene Blöcke angehoben."
+        },
+        {
+          "id": "C",
+          "text": "Quellen schütten Kegel aus transportiertem Geröll auf."
+        },
+        {
+          "id": "D",
+          "text": "Schlotten füllen sich mit Ton, der zu hohen Kalktürmen verfestigt wird."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei begrenzter Eintiefung und seitlicher Lösung bleiben Teile des früheren Reliefs als Erhebungen erhalten.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Karstformen und Residualmaterial“"
+      ]
+    },
+    {
+      "id": "karst-033",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Entwicklungsgeschichte",
+      "level": "Verständnis",
+      "question": "Welche Folge gibt einen Ausschnitt der Ablagerungsgeschichte im Germanischen Becken von älter nach jünger wieder?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Buntsandstein → Muschelkalk → Keuper → Jura"
+        },
+        {
+          "id": "B",
+          "text": "Muschelkalk → Buntsandstein → Jura → Keuper"
+        },
+        {
+          "id": "C",
+          "text": "Jura → Keuper → Muschelkalk → Buntsandstein"
+        },
+        {
+          "id": "D",
+          "text": "Keuper → Muschelkalk → Buntsandstein → Jura"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Nach dem Zechstein nennt die Vorlesung Buntsandstein, Muschelkalk und Keuper. Es folgen Jura und Kreide.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Entwicklungsgeschichte“"
+      ]
+    },
+    {
+      "id": "karst-034",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Karstformen und Residualmaterial",
+      "level": "Verständnis",
+      "question": "Welche Zuordnungen entsprechen den Definitionen der Karsthohlformen im Kurs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uvala – zusammengesetzte Hohlform aus benachbarten Dolinen"
+        },
+        {
+          "id": "B",
+          "text": "Karstschlotte – kilometergroßes geschlossenes Becken"
+        },
+        {
+          "id": "C",
+          "text": "Polje – große geschlossene Karsthohlform im Kilometermaßstab"
+        },
+        {
+          "id": "D",
+          "text": "Lösungsdoline – Einbruch einer Höhlendecke"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Uvala ist durch die Verschneidung von Dolinen gekennzeichnet. Bei der Polje nennen die Folien den Kilometermaßstab. Die Größe allein erlaubt keine sichere Bestimmung aller Einzelfälle.",
+      "source": [
+        "../lernnotizen/2026-12-03-schichtstufenland-und-karst.md, Abschnitt „Karstformen und Residualmaterial“"
+      ]
+    }
+  ],
+  "reviewItems": []
+}

@@ -1,0 +1,1150 @@
+{
+  "version": 1,
+  "category": "Exogene Prozesse und Verwitterung",
+  "description": "Übungsfragen mit Einfach- und Mehrfachauswahl. Nach der Antwort erscheinen die Erklärung und die zugehörigen Quellen.",
+  "items": [
+    {
+      "id": "verwitterung-001",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Chemische Verwitterung und Carbonatgleichung",
+      "level": "Definition",
+      "question": "Wassermoleküle lagern sich an Ionen an und erleichtern ihre Herauslösung aus dem Kristall. Wie heißt der Vorgang?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hydrolyse"
+        },
+        {
+          "id": "B",
+          "text": "Oxidation"
+        },
+        {
+          "id": "C",
+          "text": "Protolyse"
+        },
+        {
+          "id": "D",
+          "text": "Hydratation"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Hydratation bildet eine Hülle aus Wassermolekülen um die Ionen. Ein Beispiel ist das Lösen von Kochsalz.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Chemische Verwitterung und Carbonatgleichung“"
+      ]
+    },
+    {
+      "id": "verwitterung-002",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Chemische Verwitterung und Carbonatgleichung",
+      "level": "Definition",
+      "question": "Welchen Begriff verwendet der Kurs für Mineralreaktionen mit den Dissoziationsprodukten H⁺ und OH⁻ des Wassers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Protolyse"
+        },
+        {
+          "id": "B",
+          "text": "Komplexierung"
+        },
+        {
+          "id": "C",
+          "text": "Hydrolyse"
+        },
+        {
+          "id": "D",
+          "text": "Oxidation"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei der Hydrolyse reagieren die Bestandteile des Wassers mit dem Mineral. Bei der Hydratation lagern sich Wassermoleküle an Ionen an.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Chemische Verwitterung und Carbonatgleichung“"
+      ]
+    },
+    {
+      "id": "verwitterung-003",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Chemische Verwitterung und Carbonatgleichung",
+      "level": "Definition",
+      "question": "Wie heißt die Protonenübertragung, die etwa bei der säurebedingten Auflösung von Carbonaten eine Rolle spielt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Protolyse"
+        },
+        {
+          "id": "B",
+          "text": "Komplexierung"
+        },
+        {
+          "id": "C",
+          "text": "Oxidation"
+        },
+        {
+          "id": "D",
+          "text": "Hydratation"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei einer Protolyse werden Protonen übertragen. Die Carbonatverwitterung ist das Kursbeispiel.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Chemische Verwitterung und Carbonatgleichung“"
+      ]
+    },
+    {
+      "id": "verwitterung-004",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Chemische Verwitterung und Carbonatgleichung",
+      "level": "Definition",
+      "question": "Fe²⁺ geht in Fe³⁺ über. Welcher Vorgang liegt vor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Komplexierung"
+        },
+        {
+          "id": "B",
+          "text": "Oxidation"
+        },
+        {
+          "id": "C",
+          "text": "Hydrolyse"
+        },
+        {
+          "id": "D",
+          "text": "Hydratation"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Oxidationsstufe des Eisens steigt von +2 auf +3. Diese Oxidation kann das Mineral destabilisieren.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Chemische Verwitterung und Carbonatgleichung“"
+      ]
+    },
+    {
+      "id": "verwitterung-005",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Chemische Verwitterung und Carbonatgleichung",
+      "level": "Definition",
+      "question": "Organische Säuren binden Metallionen in metallorganischen Verbindungen. Welche Verwitterungsreaktion ist gemeint?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hydratation"
+        },
+        {
+          "id": "B",
+          "text": "Komplexierung"
+        },
+        {
+          "id": "C",
+          "text": "Protolyse"
+        },
+        {
+          "id": "D",
+          "text": "Hydrolyse"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Komplexierung bindet Metalle und verändert das chemische Gleichgewicht.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Chemische Verwitterung und Carbonatgleichung“"
+      ]
+    },
+    {
+      "id": "verwitterung-006",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Physikalische Verwitterung",
+      "level": "Definition",
+      "question": "Sonnenstrahlung erwärmt die Bestandteile eines Gesteins unterschiedlich stark. Welcher Prozess erzeugt so Haarrisse?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Insolationsverwitterung"
+        },
+        {
+          "id": "B",
+          "text": "Frostsprengung"
+        },
+        {
+          "id": "C",
+          "text": "Druckentlastung"
+        },
+        {
+          "id": "D",
+          "text": "Salzsprengung"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei Insolationsverwitterung führen unterschiedliche Ausdehnungen zu Spannungen im Gestein.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Physikalische Verwitterung“"
+      ]
+    },
+    {
+      "id": "verwitterung-007",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Physikalische Verwitterung",
+      "level": "Definition",
+      "question": "Wasser dringt in Felsspalten ein und dehnt sich beim Gefrieren aus. Welche Verwitterung folgt daraus?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salzsprengung"
+        },
+        {
+          "id": "B",
+          "text": "Insolationsverwitterung"
+        },
+        {
+          "id": "C",
+          "text": "Druckentlastung"
+        },
+        {
+          "id": "D",
+          "text": "Frostsprengung"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Frostsprengung heißt auch Kryoklastik. Die mechanische Beanspruchung erweitert die Risse.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Physikalische Verwitterung“"
+      ]
+    },
+    {
+      "id": "verwitterung-008",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Physikalische Verwitterung",
+      "level": "Definition",
+      "question": "Im Küstenfels verdunstet eingedrungenes Meerwasser. Welcher Prozess kann die Porenwände aufbrechen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salzsprengung"
+        },
+        {
+          "id": "B",
+          "text": "Insolationsverwitterung"
+        },
+        {
+          "id": "C",
+          "text": "Druckentlastung"
+        },
+        {
+          "id": "D",
+          "text": "Frostsprengung"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Zurückbleibende Salzkristalle wachsen und üben Druck aus. Salzsprengung zählt zur physikalischen Verwitterung.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Physikalische Verwitterung“"
+      ]
+    },
+    {
+      "id": "verwitterung-009",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Physikalische Verwitterung",
+      "level": "Definition",
+      "question": "Überlagerndes Gestein wird abgetragen. Wie heißt der mechanische Effekt auf den freigelegten Fels?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Druckentlastung"
+        },
+        {
+          "id": "B",
+          "text": "Frostsprengung"
+        },
+        {
+          "id": "C",
+          "text": "Salzsprengung"
+        },
+        {
+          "id": "D",
+          "text": "Insolationsverwitterung"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Mit der Auflast sinkt der Druck. Diese Druckentlastung kann das Aufbrechen des Gesteins begünstigen.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Physikalische Verwitterung“"
+      ]
+    },
+    {
+      "id": "verwitterung-010",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteinskreislauf und Verfestigung",
+      "level": "Definition",
+      "question": "Wie heißt der Gesamtprozess, der Lockersediment durch Verdichtung und Verkittung zu Sedimentgestein verfestigt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anatexis"
+        },
+        {
+          "id": "B",
+          "text": "Diagenese"
+        },
+        {
+          "id": "C",
+          "text": "Metamorphose"
+        },
+        {
+          "id": "D",
+          "text": "Verkittung"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Diagenese umfasst mehrere Veränderungen. Verkittung ist ein Teilprozess davon.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Gesteinskreislauf und Verfestigung“"
+      ]
+    },
+    {
+      "id": "verwitterung-011",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteinskreislauf und Verfestigung",
+      "level": "Definition",
+      "question": "Welche Umwandlung macht aus Kalkgestein unter erhöhtem Druck und erhöhter Temperatur Marmor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Metamorphose"
+        },
+        {
+          "id": "B",
+          "text": "Sekundärminerale"
+        },
+        {
+          "id": "C",
+          "text": "Anatexis"
+        },
+        {
+          "id": "D",
+          "text": "Kristallisation"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei der Metamorphose verändert sich vorhandenes Gestein im festen Zustand. Beim Aufschmelzen entstünde Magma.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Gesteinskreislauf und Verfestigung“"
+      ]
+    },
+    {
+      "id": "verwitterung-012",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteinskreislauf und Verfestigung",
+      "level": "Definition",
+      "question": "Wie heißt die Aufschmelzung vorhandenen Gesteins im Gesteinskreislauf?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kristallisation"
+        },
+        {
+          "id": "B",
+          "text": "Diagenese"
+        },
+        {
+          "id": "C",
+          "text": "Anatexis"
+        },
+        {
+          "id": "D",
+          "text": "Sekundärminerale"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Anatexis führt zurück zur Schmelze. Bei der Kristallisation bilden sich aus ihr feste Minerale.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Gesteinskreislauf und Verfestigung“"
+      ]
+    },
+    {
+      "id": "verwitterung-013",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteinskreislauf und Verfestigung",
+      "level": "Definition",
+      "question": "Wie heißt die Bildung fester Minerale beim Abkühlen einer Gesteinsschmelze?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kristallisation"
+        },
+        {
+          "id": "B",
+          "text": "Sekundärminerale"
+        },
+        {
+          "id": "C",
+          "text": "Metamorphose"
+        },
+        {
+          "id": "D",
+          "text": "Diagenese"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei der Kristallisation bildet sich aus der Schmelze ein festes Mineralgefüge.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Gesteinskreislauf und Verfestigung“"
+      ]
+    },
+    {
+      "id": "verwitterung-014",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteinskreislauf und Verfestigung",
+      "level": "Definition",
+      "question": "Wie nennt man Minerale, die nach Auflösung von Primärmineralen oder durch spätere Ausfällung neu entstehen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sekundärminerale"
+        },
+        {
+          "id": "B",
+          "text": "Diagenese"
+        },
+        {
+          "id": "C",
+          "text": "Metamorphose"
+        },
+        {
+          "id": "D",
+          "text": "Anatexis"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Zu den Sekundärmineralen gehören zum Beispiel neu gebildete Tonminerale.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Gesteinskreislauf und Verfestigung“"
+      ]
+    },
+    {
+      "id": "verwitterung-015",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteine und Verfestigung",
+      "level": "Definition",
+      "question": "Welche genaue Gneisbezeichnung gibt an, dass das Ausgangsgestein magmatisch war?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Metamorphit"
+        },
+        {
+          "id": "B",
+          "text": "Paragneis"
+        },
+        {
+          "id": "C",
+          "text": "Orthogneis"
+        },
+        {
+          "id": "D",
+          "text": "Verkittung"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Orthogneis geht auf einen Magmatit zurück. Der Oberbegriff Metamorphit lässt das Ausgangsmaterial offen.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Begriffe“"
+      ]
+    },
+    {
+      "id": "verwitterung-016",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteine und Verfestigung",
+      "level": "Definition",
+      "question": "Welche genaue Gneisbezeichnung weist auf ein sedimentäres Ausgangsgestein hin?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Verkittung"
+        },
+        {
+          "id": "B",
+          "text": "Metamorphit"
+        },
+        {
+          "id": "C",
+          "text": "Orthogneis"
+        },
+        {
+          "id": "D",
+          "text": "Paragneis"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Paragneis geht aus sedimentärem, Orthogneis aus magmatischem Material hervor.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Begriffe“"
+      ]
+    },
+    {
+      "id": "verwitterung-017",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteine und Verfestigung",
+      "level": "Definition",
+      "question": "Welcher Oberbegriff umfasst sowohl Marmor als auch Gneis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sedimentgestein"
+        },
+        {
+          "id": "B",
+          "text": "Magmatit"
+        },
+        {
+          "id": "C",
+          "text": "Metamorphit"
+        },
+        {
+          "id": "D",
+          "text": "Lockersediment"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Beide gehören zu den Metamorphiten. Druck und Temperatur haben das jeweilige Ausgangsgestein umgewandelt.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Begriffe“"
+      ]
+    },
+    {
+      "id": "verwitterung-018",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteine und Verfestigung",
+      "level": "Definition",
+      "question": "Wie heißt der Teilprozess der Diagenese, bei dem Bindemittel die Kornzwischenräume füllen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Verkittung"
+        },
+        {
+          "id": "B",
+          "text": "Anatexis"
+        },
+        {
+          "id": "C",
+          "text": "Verdichtung"
+        },
+        {
+          "id": "D",
+          "text": "Kristallisation"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Bei der Verkittung verbinden etwa Kalk oder Eisenoxide die Körner miteinander.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Begriffe“"
+      ]
+    },
+    {
+      "id": "verwitterung-019",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Meeresspiegeländerungen",
+      "level": "Verständnis",
+      "question": "Welche zwei Volumenänderungen können nach dem Tutorium eustatische Meeresspiegeländerungen verursachen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ein Küstenabschnitt hebt sich lokal nach Eisentlastung."
+        },
+        {
+          "id": "B",
+          "text": "Ein Ufer sinkt durch örtliche Verdichtung ab."
+        },
+        {
+          "id": "C",
+          "text": "Das Wasservolumen der Ozeane ändert sich durch Abschmelzen von Landeis."
+        },
+        {
+          "id": "D",
+          "text": "Sedimenteintrag ändert das verfügbare Beckenvolumen."
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Eustasie betrifft den Meeresspiegel insgesamt. Lokale Hebung oder Senkung verändert den relativen Wasserstand am jeweiligen Ufer.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Eustasie und Morphoklima“",
+        "../material/Tutorium - Exogen, Denudation.pdf, Folien 3–4"
+      ]
+    },
+    {
+      "id": "verwitterung-020",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Verwitterungsintensität",
+      "level": "Verständnis",
+      "question": "Was begünstigt die chemische Verwitterung eines bestimmten Gesteins?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ein warmes und feuchtes Klima"
+        },
+        {
+          "id": "B",
+          "text": "Eine geringere Wasserverfügbarkeit"
+        },
+        {
+          "id": "C",
+          "text": "Eine geschlossene, abschirmende Schuttdecke"
+        },
+        {
+          "id": "D",
+          "text": "Eine größere zugängliche Oberfläche pro Masse"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Wärme und Wasser fördern chemische Reaktionen. Zerkleinerung schafft weitere Angriffsflächen.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Verwitterungsintensität“"
+      ]
+    },
+    {
+      "id": "verwitterung-021",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Physikalische Verwitterung",
+      "level": "Verständnis",
+      "question": "Welche Beobachtung belegt eine chemische Veränderung des Ausgangsmaterials?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fels zerbricht bei einem Sturz in kleinere Stücke."
+        },
+        {
+          "id": "B",
+          "text": "Spannungen lösen einzelne Körner aus dem Verband."
+        },
+        {
+          "id": "C",
+          "text": "Aus Primärmineralen entstehen neue Tonminerale."
+        },
+        {
+          "id": "D",
+          "text": "Eis erweitert eine vorhandene Kluft."
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Neubildung von Mineralen verändert den Mineralbestand. Die anderen Fälle beschreiben mechanische Zerkleinerung.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Physikalische Verwitterung“"
+      ]
+    },
+    {
+      "id": "verwitterung-022",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Chemische Verwitterung und Carbonatgleichung",
+      "level": "Verständnis",
+      "question": "Welche Ionen entstehen bei der Reaktion von CaCO₃ mit kohlensäurehaltigem Wasser gemäß der Gesamtgleichung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chloridionen Cl⁻"
+        },
+        {
+          "id": "B",
+          "text": "Calciumionen Ca²⁺"
+        },
+        {
+          "id": "C",
+          "text": "Hydrogencarbonationen HCO₃⁻"
+        },
+        {
+          "id": "D",
+          "text": "Natriumionen Na⁺"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Reaktion liefert pro Calciumion zwei Hydrogencarbonationen. Natrium und Chlorid wären die Ionen von Kochsalz.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Chemische Verwitterung und Carbonatgleichung“"
+      ]
+    },
+    {
+      "id": "verwitterung-023",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Chemische Verwitterung und Carbonatgleichung",
+      "level": "Verständnis",
+      "question": "Welche Gesamtgleichung für die Carbonatverwitterung ist nach Teilchen und Ladungen ausgeglichen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CaCO₃ + 2 CO₂ + H₂O ⇌ Ca²⁺ + 2 HCO₃⁻"
+        },
+        {
+          "id": "B",
+          "text": "CaCO₃ + CO₂ + H₂O ⇌ Ca²⁺ + HCO₃⁻"
+        },
+        {
+          "id": "C",
+          "text": "CaCO₃ + H₂O ⇌ Ca²⁺ + 2 HCO₃⁻"
+        },
+        {
+          "id": "D",
+          "text": "CaCO₃ + CO₂ + H₂O ⇌ Ca²⁺ + 2 HCO₃⁻"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Links liefern Carbonat und CO₂ gemeinsam zwei C-Atome. Rechts gleichen zwei einfach negativ geladene Hydrogencarbonationen die Ladung von Ca²⁺ aus.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Chemische Verwitterung und Carbonatgleichung“"
+      ]
+    },
+    {
+      "id": "verwitterung-024",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Chemische Verwitterung und Carbonatgleichung",
+      "level": "Verständnis",
+      "question": "Welche Aussage zur Verwitterung ist falsch?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die Auflösung von Kochsalz beruht in erster Linie auf Protolyse."
+        },
+        {
+          "id": "B",
+          "text": "Unterschiedliche Wärmeausdehnung kann Risse im Gestein erzeugen."
+        },
+        {
+          "id": "C",
+          "text": "Verwitterung passt Gestein an veränderte Umweltbedingungen an."
+        },
+        {
+          "id": "D",
+          "text": "Wassermoleküle können sich um Ionen eines Salzes anlagern."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Auflösung von NaCl erklärt der Kurs mit Hydratation. Die Protonenübertragung bei der Carbonatlösung ist ein Beispiel für Protolyse.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Chemische Verwitterung und Carbonatgleichung“",
+        "../material/Tutorium - Exogen, Denudation.pdf, Seite 26"
+      ]
+    },
+    {
+      "id": "verwitterung-025",
+      "origin": "tutorium_adaptation",
+      "format": "single",
+      "topic": "Gesteinseigenschaften",
+      "level": "Verständnis",
+      "question": "Welche Aussage über das Ausgangsmaterial trifft zu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die Entstehung endogener Prozesse wird durch das Verwitterungsprodukt ausgelöst."
+        },
+        {
+          "id": "B",
+          "text": "Die Korngröße bleibt bei mechanischer Verwitterung erhalten."
+        },
+        {
+          "id": "C",
+          "text": "Die Mineralzusammensetzung beeinflusst die Verwitterbarkeit."
+        },
+        {
+          "id": "D",
+          "text": "Physikalische Verwitterung setzt einen Wechsel des Mineralbestands voraus."
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Verschiedene Minerale reagieren unterschiedlich auf die Umwelt. Mechanische Zerkleinerung kann die Korngröße bei gleichbleibender Zusammensetzung verringern.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Ausgangsmaterial“",
+        "../material/Tutorium - Exogen, Denudation.pdf, Seite 47"
+      ]
+    },
+    {
+      "id": "verwitterung-026",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteinskreislauf und Verfestigung",
+      "level": "Verständnis",
+      "question": "Welche Abfolge führt von der Zerkleinerung eines Felses zum klastischen Sedimentgestein?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Verwitterung → Diagenese → Transport → Ablagerung"
+        },
+        {
+          "id": "B",
+          "text": "Transport → Diagenese → Ablagerung → Kristallisation"
+        },
+        {
+          "id": "C",
+          "text": "Verwitterung → Transport → Ablagerung → Diagenese"
+        },
+        {
+          "id": "D",
+          "text": "Verwitterung → Ablagerung → Anatexis → Kristallisation"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Erst nach der Ablagerung wird das Lockersediment durch Diagenese verfestigt. Aufschmelzung und Kristallisation führen zu magmatischem Gestein.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Gesteinskreislauf und Verfestigung“"
+      ]
+    },
+    {
+      "id": "verwitterung-027",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Gesteinskreislauf und Verfestigung",
+      "level": "Verständnis",
+      "question": "Wie passen in der Kurstabelle 75 % Sedimentgesteinsbedeckung und nur 1 % Sedimentanteil zusammen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die erste Angabe beschreibt die Oberfläche, die zweite das Krustenvolumen."
+        },
+        {
+          "id": "B",
+          "text": "Beide Anteile beziehen sich auf das Volumen derselben Kruste."
+        },
+        {
+          "id": "C",
+          "text": "Die erste Zahl gilt für Magmatite, die zweite für Metamorphite."
+        },
+        {
+          "id": "D",
+          "text": "Die erste Zahl beschreibt das Krustenvolumen, die zweite die Oberfläche."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Eine dünne Sedimentschicht kann große Flächen bedecken und zugleich nur wenig zum gesamten Volumen der Kruste beitragen.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Gesteinskreislauf und Verfestigung“"
+      ]
+    },
+    {
+      "id": "verwitterung-028",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Chemische und biologische Verwitterung",
+      "level": "Verständnis",
+      "question": "Welche Zuordnungen pflanzlicher Einflüsse sind richtig?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Säureabgabe kann Minerale chemisch angreifen."
+        },
+        {
+          "id": "B",
+          "text": "Säureabgabe zählt zur rein mechanischen Sprengung."
+        },
+        {
+          "id": "C",
+          "text": "Wurzeldruck ist ein Beispiel für Oxidation."
+        },
+        {
+          "id": "D",
+          "text": "Wurzeldruck in einer Spalte wirkt mechanisch."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Pflanzen können über Druck den Gesteinsverband lockern und über Säuren chemische Reaktionen fördern.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Chemische und biologische Verwitterung“"
+      ]
+    },
+    {
+      "id": "verwitterung-029",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Physikalische Verwitterung",
+      "level": "Verständnis",
+      "question": "Welche Kombinationen aus Standort und Verwitterungsprozess sind plausibel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salzhaltiges Spritzwasser und Verdunstung – Salzsprengung"
+        },
+        {
+          "id": "B",
+          "text": "Trockene Aufheizung ohne Wasser – Frostsprengung"
+        },
+        {
+          "id": "C",
+          "text": "Abnehmende Auflast ohne Erwärmung – Insolationsverwitterung"
+        },
+        {
+          "id": "D",
+          "text": "Wasser in Rissen und Frostwechsel – Frostsprengung"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Achte auf den Auslöser. Kristallwachstum erfordert gelöste Salze, Frostsprengung gefrierendes Wasser und Insolationsverwitterung unterschiedliche Erwärmung.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Physikalische Verwitterung“",
+        "../material/Tutorium - Exogen, Denudation.pdf, Folie 15"
+      ]
+    },
+    {
+      "id": "verwitterung-030",
+      "origin": "generated",
+      "format": "multiple",
+      "topic": "Chemische Verwitterung und Carbonatgleichung",
+      "level": "Verständnis",
+      "question": "Welche Änderungen können die Ausfällung von Calciumcarbonat aus einer Lösung beeinflussen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Änderung des CO₂-Partialdrucks"
+        },
+        {
+          "id": "B",
+          "text": "Änderung des pH-Werts"
+        },
+        {
+          "id": "C",
+          "text": "Temperaturänderung"
+        },
+        {
+          "id": "D",
+          "text": "Änderung der Fließrichtung bei unveränderten chemischen und physikalischen Bedingungen"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die Carbonatreaktion ist umkehrbar. Verschiebt sich das Gleichgewicht, können etwa Tropfsteine oder Sinter entstehen.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Chemische Verwitterung und Carbonatgleichung“"
+      ]
+    },
+    {
+      "id": "verwitterung-031",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Gesteine und Gesteinskreislauf",
+      "level": "Verständnis",
+      "question": "Welche drei Gesteinsgruppen unterscheidet der Kurs nach der Entstehung?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lockersedimente als eigene vierte Festgesteinsgruppe"
+        },
+        {
+          "id": "B",
+          "text": "Magmatische Gesteine"
+        },
+        {
+          "id": "C",
+          "text": "Sedimentgesteine"
+        },
+        {
+          "id": "D",
+          "text": "Metamorphe Gesteine"
+        },
+        {
+          "id": "E",
+          "text": "Sekundärminerale"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Die drei Bildungswege sind Erstarrung, Ablagerung mit Verfestigung und Umwandlung. Lockersediment wird erst durch Diagenese zu Sedimentgestein.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Gesteine und Gesteinskreislauf“",
+        "../material/Tutorium - Exogen, Denudation.pdf, Folie 7"
+      ]
+    },
+    {
+      "id": "verwitterung-032",
+      "origin": "generated",
+      "format": "single",
+      "topic": "Klima und Relief",
+      "level": "Verständnis",
+      "question": "Welche Aussage beschreibt das Morphoklima?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Es bezeichnet eine Änderung des verfügbaren Ozeanbeckenvolumens."
+        },
+        {
+          "id": "B",
+          "text": "Es beschreibt ausschließlich die langjährige mittlere Lufttemperatur."
+        },
+        {
+          "id": "C",
+          "text": "Es bezeichnet die Wasserführung eines einzelnen Flusses im Jahresgang."
+        },
+        {
+          "id": "D",
+          "text": "Niederschlag, Temperatur und Wind prägen die Reliefentwicklung durch Art, Dauer und Intensität."
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Zum Morphoklima zählen die klimatischen Bedingungen der Formung. Auch einzelne Starkregenereignisse können besonders wirksam sein.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Eustasie und Morphoklima“"
+      ]
+    },
+    {
+      "id": "verwitterung-033",
+      "origin": "tutorium_adaptation",
+      "format": "multiple",
+      "topic": "Gesteine und Gesteinskreislauf",
+      "level": "Verständnis",
+      "question": "Was kann bei der Diagenese eines sandigen Sediments geschehen?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Die Körner müssen zuvor vollständig in Lösung gehen."
+        },
+        {
+          "id": "B",
+          "text": "Das gesamte Korngemisch schmilzt zu Magma auf."
+        },
+        {
+          "id": "C",
+          "text": "Auflast verdichtet das Sediment und presst Wasser aus."
+        },
+        {
+          "id": "D",
+          "text": "Bindemittel füllen die Zwischenräume der Körner."
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "answerKeyStatus": "lernnotizgestuetzt",
+      "explanation": "Verdichtung und Verkittung verfestigen Lockermaterial. Kalk oder Eisenoxide können als Bindemittel wirken.",
+      "source": [
+        "../lernnotizen/2026-10-30-exogene-prozesse-und-verwitterung.md, Abschnitt „Gesteine und Gesteinskreislauf“",
+        "../material/Tutorium - Exogen, Denudation.pdf, Folie 11"
+      ]
+    }
+  ],
+  "reviewItems": []
+}
