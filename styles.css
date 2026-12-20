@@ -55,8 +55,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-bottom: 1px solid var(--line);
 }
 .brand { background: none; border: 0; padding: 0; font-weight: 650; font-size: 1.05rem; }
-.bar-links { display: flex; gap: .75rem; margin-left: auto; font-size: .9rem; }
+.bar-links { display: flex; align-items: center; gap: .6rem; margin-left: auto; font-size: .9rem; }
 .bar-links a { color: var(--accent); text-underline-offset: .2em; }
+.bar-links .github-link { display: grid; place-items: center; min-width: 1.75rem; min-height: 1.75rem; color: var(--ink); }
 .bar-info { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
 
 main { max-width: 760px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
