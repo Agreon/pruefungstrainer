@@ -519,7 +519,7 @@
       "format": "single",
       "topic": "Dünenklassifikation",
       "level": "Definition",
-      "question": "Wie nennt die Mitschrift eine durch Vegetation stabilisierte Düne nach dem Kriterium der Aktivität?",
+      "question": "Wie heißt eine durch Vegetation stabilisierte Düne in der Einteilung nach Aktivität?",
       "options": [
         {
           "id": "A",
@@ -593,7 +593,7 @@
       "format": "single",
       "topic": "Löss",
       "level": "Verständnis",
-      "question": "Was ist für Primärlöss in der Lernnotiz charakteristisch?",
+      "question": "Welche Merkmale kennzeichnen Primärlöss?",
       "options": [
         {
           "id": "A",
@@ -735,7 +735,7 @@
       "format": "single",
       "topic": "Dünenrichtung und Dünenbildung",
       "level": "Verständnis",
-      "question": "Welche Kombination liegt im schematischen Dreiecksdiagramm im Bereich der Längsdünen?",
+      "question": "Welche Kombination aus Windstärke und Sandzufuhr begünstigt die Bildung von Längsdünen?",
       "options": [
         {
           "id": "A",

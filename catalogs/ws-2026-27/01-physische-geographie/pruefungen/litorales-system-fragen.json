@@ -383,7 +383,7 @@
       "format": "single",
       "topic": "Gezeiten",
       "level": "Definition",
-      "question": "Wie heißt im Kurs der Zeitraum von einem Niedrigwasser bis zum nächsten?",
+      "question": "Wie heißt der Zeitraum von einem Niedrigwasser bis zum nächsten?",
       "options": [
         {
           "id": "A",
@@ -451,7 +451,7 @@
       "format": "single",
       "topic": "Gezeiten und Tidenströmung",
       "level": "Definition",
-      "question": "Welche Gezeitenströmung bewegt sich im Kursmodell bei fallendem Wasserstand seewärts?",
+      "question": "Welche Gezeitenströmung bewegt sich bei fallendem Wasserstand seewärts?",
       "options": [
         {
           "id": "A",
@@ -999,7 +999,7 @@
       "format": "multiple",
       "topic": "Wellen, Rücklauf und Halligen",
       "level": "Verständnis",
-      "question": "Bei welchen Wassertiefen gilt für eine Welle mit 20 m Wellenlänge die Tiefwasser-Näherung der Folie?",
+      "question": "Bei welchen Wassertiefen lässt sich eine Welle mit 20 m Wellenlänge als Tiefwasserwelle behandeln?",
       "options": [
         {
           "id": "A",
@@ -1103,7 +1103,7 @@
       "format": "single",
       "topic": "Gezeiten und Sturmflut",
       "level": "Verständnis",
-      "question": "Welche Aussage zur Verbindung von Springtide und Sturmflut ist durch die Folien gedeckt?",
+      "question": "Welche Aussage zum Zusammenhang zwischen Springtide und Sturmflut trifft zu?",
       "options": [
         {
           "id": "A",
@@ -1171,7 +1171,7 @@
       "format": "multiple",
       "topic": "Küstenentwicklung nach Valentin",
       "level": "Verständnis",
-      "question": "Welche Küsten ordnet die Kurstabelle den organisch aufgebauten Küsten zu?",
+      "question": "Welche Küstentypen zählen zu den organisch aufgebauten Küsten?",
       "options": [
         {
           "id": "A",
@@ -1275,7 +1275,7 @@
       "format": "single",
       "topic": "Strandversetzung und Ausgleichsküste",
       "level": "Verständnis",
-      "question": "Welche Beschreibung passt zu den Halligen der Mitschrift?",
+      "question": "Welche Beschreibung kennzeichnet Halligen?",
       "options": [
         {
           "id": "A",

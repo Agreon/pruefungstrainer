@@ -43,7 +43,7 @@
       "format": "single",
       "topic": "Chemische Verwitterung und Carbonatgleichung",
       "level": "Definition",
-      "question": "Welchen Begriff verwendet der Kurs für Mineralreaktionen mit den Dissoziationsprodukten H⁺ und OH⁻ des Wassers?",
+      "question": "Wie heißen Verwitterungsreaktionen, bei denen Minerale mit H⁺- und OH⁻-Ionen aus dem Wasser reagieren?",
       "options": [
         {
           "id": "A",
@@ -621,7 +621,7 @@
       "format": "multiple",
       "topic": "Meeresspiegeländerungen",
       "level": "Verständnis",
-      "question": "Welche zwei Volumenänderungen können nach dem Tutorium eustatische Meeresspiegeländerungen verursachen?",
+      "question": "Welche zwei Volumenänderungen können eustatische Meeresspiegeländerungen verursachen?",
       "options": [
         {
           "id": "A",
@@ -899,7 +899,7 @@
       "format": "single",
       "topic": "Gesteinskreislauf und Verfestigung",
       "level": "Verständnis",
-      "question": "Wie passen in der Kurstabelle 75 % Sedimentgesteinsbedeckung und nur 1 % Sedimentanteil zusammen?",
+      "question": "Wie lassen sich die Angaben von rund 75 % Sedimentgesteinsbedeckung und etwa 1 % Sedimentanteil miteinander vereinbaren?",
       "options": [
         {
           "id": "A",
@@ -1040,7 +1040,7 @@
       "format": "multiple",
       "topic": "Gesteine und Gesteinskreislauf",
       "level": "Verständnis",
-      "question": "Welche drei Gesteinsgruppen unterscheidet der Kurs nach der Entstehung?",
+      "question": "Welche drei Hauptgruppen von Gesteinen unterscheidet man nach ihrer Entstehung?",
       "options": [
         {
           "id": "A",

@@ -145,7 +145,7 @@
       "format": "single",
       "topic": "Flusssysteme",
       "level": "Definition",
-      "question": "Welcher Begriff bezeichnet im Kurs einen periodisch, etwa in jeder Regenzeit, wasserführenden Fluss?",
+      "question": "Welcher Begriff bezeichnet einen periodisch, etwa in jeder Regenzeit, wasserführenden Fluss?",
       "options": [
         {
           "id": "A",
@@ -282,7 +282,7 @@
       "format": "single",
       "topic": "Wasserhaushalt und Hydraulik",
       "level": "Definition",
-      "question": "Wasser bewegt sich unter der Bodenoberfläche abwärts. Wie heißt es in der Wasserhaushaltsgrafik?",
+      "question": "Wie nennt man Wasser, das sich im Boden abwärts bewegt?",
       "options": [
         {
           "id": "A",
@@ -930,7 +930,7 @@
       "format": "single",
       "topic": "Wasserhaushalt und Abfluss",
       "level": "Verständnis",
-      "question": "Welche Gleichung gibt die sieben Größen des kurzfristigen Schemas aus dem Tutorium mit den richtigen Vorzeichen wieder?",
+      "question": "Welche Gleichung bilanziert den Abfluss A aus Niederschlag N, oberirdischem Zufluss Zₒ, unterirdischem Zufluss Zᵤ, Verdunstung V, Infiltration I und Speicherung an der Oberfläche Sₒ?",
       "options": [
         {
           "id": "A",
@@ -965,7 +965,7 @@
       "format": "single",
       "topic": "Wasserhaushalt und Hydraulik",
       "level": "Verständnis",
-      "question": "Für welchen Zeitraum verwendet die Vorlesung die verkürzte Wasserbilanz A = N − V?",
+      "question": "Für welchen Zeitraum ist die verkürzte Wasserbilanz A = N − V als Näherung geeignet?",
       "options": [
         {
           "id": "A",
@@ -1145,7 +1145,7 @@
       "format": "multiple",
       "topic": "Hjulström, Geröll und Mäander",
       "level": "Verständnis",
-      "question": "Welche Einregelung abgelagerter Gerölle zeigt die Abbildung aus dem Tutorium?",
+      "question": "Welche Merkmale sind für die Einregelung länglicher Gerölle in einer Flussablagerung typisch?",
       "options": [
         {
           "id": "A",
@@ -1291,7 +1291,7 @@
       "format": "multiple",
       "topic": "Terrassen",
       "level": "Verständnis",
-      "question": "Welche drei übergeordneten Ursachen der Flussterrassenbildung nennt der Kurs?",
+      "question": "Welche drei übergeordneten Ursachen können zur Bildung von Flussterrassen führen?",
       "options": [
         {
           "id": "A",
@@ -1437,7 +1437,7 @@
       "format": "multiple",
       "topic": "Flussfracht, Erosion und Hjulström-Diagramm",
       "level": "Verständnis",
-      "question": "Welche Gruppen enthalten ausschließlich im Tutorium genannte Einflussgrößen der fluvialen Erosion?",
+      "question": "Welche Gruppen enthalten ausschließlich Größen, die die fluviale Erosion beeinflussen?",
       "options": [
         {
           "id": "A",
@@ -1514,7 +1514,7 @@
       "format": "multiple",
       "topic": "Abflussregime und Flusssysteme",
       "level": "Verständnis",
-      "question": "Welche Abflussmaxima passen zu den Regimen der Lernnotiz?",
+      "question": "Welche Zuordnungen von Abflussregime und Zeitpunkt oder Ursache des Abflussmaximums treffen zu?",
       "options": [
         {
           "id": "A",

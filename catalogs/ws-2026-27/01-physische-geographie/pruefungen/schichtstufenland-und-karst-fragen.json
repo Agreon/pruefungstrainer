@@ -220,7 +220,7 @@
       "format": "single",
       "topic": "Schichtlage und Formen",
       "level": "Definition",
-      "question": "Welche Strukturform ordnet die Vorlesung einem kaum oder gar nicht verkippten Schichtpaket zu?",
+      "question": "Welche Strukturform entsteht bei einem kaum oder gar nicht verkippten Schichtpaket?",
       "options": [
         {
           "id": "A",
@@ -764,7 +764,7 @@
       "format": "multiple",
       "topic": "Voraussetzungen einer Schichtstufenlandschaft",
       "level": "Verständnis",
-      "question": "Welche Voraussetzungen begünstigen im Kursmodell die Entstehung einer Schichtstufenlandschaft?",
+      "question": "Welche Voraussetzungen begünstigen die Entstehung einer Schichtstufenlandschaft?",
       "options": [
         {
           "id": "A",
@@ -843,7 +843,7 @@
       "format": "single",
       "topic": "Entwicklungsgeschichte",
       "level": "Verständnis",
-      "question": "Welche Abfolge erklärt im Kurs die Entstehung des Oberrheingrabens während der Alpenbildung vor etwa 35 Millionen Jahren?",
+      "question": "Welche Vorgänge führten während der Alpenbildung vor etwa 35 Millionen Jahren zur Entstehung des Oberrheingrabens?",
       "options": [
         {
           "id": "A",
@@ -954,7 +954,7 @@
       "format": "single",
       "topic": "Verkarstung",
       "level": "Verständnis",
-      "question": "Wie kann nach dem Permafrostbeispiel der Vorlesung ein Trockental im Karst entstehen?",
+      "question": "Wie kann der Wechsel von gefrorenem zu aufgetautem Untergrund im Karst ein Trockental hinterlassen?",
       "options": [
         {
           "id": "A",
@@ -1096,7 +1096,7 @@
       "format": "single",
       "topic": "Karstformen und Residualmaterial",
       "level": "Verständnis",
-      "question": "Wie erklärt die Vorlesung die Entstehung von Kegel- und Turmkarst?",
+      "question": "Durch welche Entwicklung können isolierte Kegel und Türme aus Kalkgestein entstehen?",
       "options": [
         {
           "id": "A",
@@ -1164,7 +1164,7 @@
       "format": "multiple",
       "topic": "Karstformen und Residualmaterial",
       "level": "Verständnis",
-      "question": "Welche Zuordnungen entsprechen den Definitionen der Karsthohlformen im Kurs?",
+      "question": "Welche Zuordnungen von Karsthohlformen und ihren Merkmalen sind richtig?",
       "options": [
         {
           "id": "A",

@@ -452,7 +452,7 @@
       "format": "single",
       "topic": "Periglaziale Prozesse und Formen",
       "level": "Definition",
-      "question": "Wie heißt die in der Mitschrift mit eingeschlossenem Wasser im kontinuierlichen Permafrost verknüpfte Bodenaufwölbung über einem Eiskern?",
+      "question": "Wie heißt die Bodenaufwölbung, die entsteht, wenn eingeschlossenes Wasser im Permafrost gefriert und einen Eiskern bildet?",
       "options": [
         {
           "id": "A",
@@ -924,7 +924,7 @@
       "format": "multiple",
       "topic": "Beschränkung der Denudation und Hangform",
       "level": "Verständnis",
-      "question": "Welche Tendenzen passen zu den Hangprofilen der Vorlesung?",
+      "question": "Welche Prozesse begünstigen konvexe oder konkave Hangprofile?",
       "options": [
         {
           "id": "A",
@@ -1027,7 +1027,7 @@
       "format": "single",
       "topic": "Hangstabilität",
       "level": "Verständnis",
-      "question": "Welche Gruppe enthält die vier im Tutorium erfragten Einflussgrößen der Denudation?",
+      "question": "Welche Gruppe enthält vier Einflussgrößen der Denudation?",
       "options": [
         {
           "id": "A",
@@ -1062,7 +1062,7 @@
       "format": "single",
       "topic": "Permafrost und Bodenbewegung",
       "level": "Verständnis",
-      "question": "Welche Reibungswinkel nennt die Kurstabelle beispielhaft für eckigen Sand?",
+      "question": "Welches Wertepaar veranschaulicht, wie sich eine dichtere Packung auf den Reibungswinkel von eckigem Sand auswirken kann?",
       "options": [
         {
           "id": "A",

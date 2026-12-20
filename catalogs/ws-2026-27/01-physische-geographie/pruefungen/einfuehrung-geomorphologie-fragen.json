@@ -213,7 +213,7 @@
       "format": "single",
       "topic": "Formende Prozesse",
       "level": "Definition",
-      "question": "Welchen Begriff verwendet der Kurs im engeren Sinn für linienhafte Abtragung entlang einer Abtragungsbahn?",
+      "question": "Wie heißt die linienhafte Abtragung entlang einer Abtragungsbahn?",
       "options": [
         {
           "id": "A",
@@ -247,7 +247,7 @@
       "format": "single",
       "topic": "Formende Prozesse",
       "level": "Definition",
-      "question": "Regen trägt Material über eine ganze Hangfläche ab. Wie heißt diese Form der Abtragung im Kurs?",
+      "question": "Regen trägt Material über eine ganze Hangfläche ab. Wie heißt diese flächenhafte Abtragung?",
       "options": [
         {
           "id": "A",
@@ -523,7 +523,7 @@
       "format": "multiple",
       "topic": "Systemtypen",
       "level": "Verständnis",
-      "question": "Starkregen trägt Boden ab. Danach versickert weniger Wasser. Welche Folgen schließen nach dem Tutoriumsbeispiel eine sich verstärkende Rückkopplung?",
+      "question": "Starkregen trägt Boden ab. Danach versickert weniger Wasser. Welche weiteren Folgen verstärken den ursprünglichen Bodenabtrag?",
       "options": [
         {
           "id": "A",
@@ -559,7 +559,7 @@
       "format": "single",
       "topic": "Systembegriffe und Anthropozän",
       "level": "Verständnis",
-      "question": "Wodurch unterscheidet der Kurs ein offenes von einem geschlossenen System?",
+      "question": "Woran erkennt man ein energetisch offenes System?",
       "options": [
         {
           "id": "A",
@@ -593,7 +593,7 @@
       "format": "single",
       "topic": "Systembegriffe und Anthropozän",
       "level": "Verständnis",
-      "question": "Welcher Befund im Sedimentkern des Crawford Lake dient in der Vorlesung als Marker für den vorgeschlagenen Beginn des Anthropozäns um 1950?",
+      "question": "Welcher Befund im Sedimentkern des Crawford Lake diente als Marker für den vorgeschlagenen Beginn des Anthropozäns um 1950?",
       "options": [
         {
           "id": "A",

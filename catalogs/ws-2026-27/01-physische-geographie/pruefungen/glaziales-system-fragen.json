@@ -184,7 +184,7 @@
       "origin": "generated",
       "format": "single",
       "topic": "Gletscherbewegung",
-      "question": "Welche Gruppe enthält ausschließlich die vier in der Vorlesung genannten Einflüsse auf die Eisbewegung?",
+      "question": "Welche Kombination beschreibt wichtige Einflüsse auf die Bewegung eines Gletschers?",
       "options": [
         {
           "id": "A",
@@ -782,7 +782,7 @@
       "origin": "tutorium_adaptation",
       "format": "single",
       "topic": "Glaziale Serie",
-      "question": "Welche Folge entspricht der elfteiligen Lernfolge aus dem Tutorium vom Gebirge ins Vorland?",
+      "question": "Welche Abfolge führt von der Karmulde über ihren talauswärtigen Rand bis zu den Schmelzwasserformen im Vorland?",
       "options": [
         {
           "id": "A",
@@ -852,7 +852,7 @@
       "origin": "tutorium_adaptation",
       "format": "single",
       "topic": "Gletscherbewegung",
-      "question": "Welche Kombination enthält die in den Unterlagen genannten Kräfte und Einflussgrößen der Gletscherbewegung?",
+      "question": "Welche Kombination enthält Kräfte und Einflussgrößen der Gletscherbewegung?",
       "options": [
         {
           "id": "A",
@@ -1060,7 +1060,7 @@
       "format": "single",
       "topic": "Moränen und Drumlins",
       "level": "Definition",
-      "question": "Wie heißt nach der Kursdefinition der Randschutt unmittelbar am heutigen Gletscher?",
+      "question": "Wie heißt der Randschutt unmittelbar am heutigen Gletscher?",
       "options": [
         {
           "id": "A",
@@ -1094,7 +1094,7 @@
       "format": "single",
       "topic": "Moränen und Drumlins",
       "level": "Definition",
-      "question": "Seitlich über einem eisfreien Tal liegt ein Schuttwall, den der frühere Gletscherrand hinterlassen hat. Wie heißt er im Kurs?",
+      "question": "Seitlich über einem eisfreien Tal liegt ein Schuttwall, den der frühere Gletscherrand hinterlassen hat. Wie heißt diese seitliche Ablagerung?",
       "options": [
         {
           "id": "A",
@@ -1673,7 +1673,7 @@
       "format": "multiple",
       "topic": "Schmelzwasserformen",
       "level": "Verständnis",
-      "question": "Welche Aussagen über Kames treffen nach den Vorlesungsfolien zu?",
+      "question": "Welche Aussagen über die Entstehung und Sortierung von Kames treffen zu?",
       "options": [
         {
           "id": "A",
@@ -1897,7 +1897,7 @@
       "format": "single",
       "topic": "Schnee und Eis",
       "level": "Verständnis",
-      "question": "Was versteht die Vorlesung unter der klimatischen Schneegrenze?",
+      "question": "Was ist die klimatische Schneegrenze?",
       "options": [
         {
           "id": "A",

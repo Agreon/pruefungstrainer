@@ -587,7 +587,7 @@
       "format": "single",
       "topic": "Eruptionen und Förderprodukte",
       "level": "Definition",
-      "question": "Welche Größenklasse der vereinfachten Kurstabelle trifft auf 8 cm große, beim Auswurf noch plastische Pyroklasten zu?",
+      "question": "Wie heißen 8 cm große Pyroklasten, die beim Auswurf noch plastisch sind?",
       "options": [
         {
           "id": "A",
@@ -621,7 +621,7 @@
       "format": "single",
       "topic": "Verteilung und Nachwirkungen",
       "level": "Definition",
-      "question": "Welchen allgemeinen Begriff verwendet die Vorlesung für einen postvulkanischen Dampfaustritt?",
+      "question": "Was ist der allgemeine Fachbegriff für eine vulkanische Austrittsstelle von Wasserdampf und Gasen?",
       "options": [
         {
           "id": "A",
@@ -1010,7 +1010,7 @@
       "format": "multiple",
       "topic": "Vulkanische Begriffe und Zahlen",
       "level": "Verständnis",
-      "question": "Welche Angaben führt die VEI-Tabelle als Maße für den Auswurf eines Vulkanausbruchs auf?",
+      "question": "Welche Größen beschreiben beim Vulkanexplosivitätsindex (VEI) den Auswurf eines Vulkanausbruchs?",
       "options": [
         {
           "id": "A",
@@ -1220,7 +1220,7 @@
       "format": "multiple",
       "topic": "Erdbeben",
       "level": "Verständnis",
-      "question": "Welche beiden Bebenarten nennt das Tutorium nach ihrer Entstehungsursache?",
+      "question": "Welche Begriffe klassifizieren Erdbeben nach ihrem Entstehungsmechanismus?",
       "options": [
         {
           "id": "A",
@@ -1331,7 +1331,7 @@
       "format": "single",
       "topic": "Vulkanische Begriffe und Zahlen",
       "level": "Verständnis",
-      "question": "Welche Gegenüberstellung von Maar und Caldera ist durch die Vorlesung belegt?",
+      "question": "Welche Zuordnung beschreibt die Entstehung eines Maars und einer Einsturzcaldera korrekt?",
       "options": [
         {
           "id": "A",
