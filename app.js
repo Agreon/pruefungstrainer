@@ -8,6 +8,7 @@
 // ---------------------------------------------------------------------------
 
 const STORE_KEY = 'pruefungstrainer-v1';
+const DISCLAIMER_KEY = 'pruefungstrainer-disclaimer-v1';
 const INTERVALS = [0, 1, 2, 4, 8, 16];
 const MAX_REPEATS = 2; // wie oft eine falsche Frage in derselben Runde nochmal kommt
 const REINSERT_GAP = 3; // ... und zwar so viele Fragen später
@@ -149,6 +150,7 @@ function progressBar(s) {
 }
 
 async function renderHome() {
+  const catalogsExpanded = app.querySelector('#catalog-picker')?.open;
   session = null;
   barInfo.textContent = '';
   try {
@@ -206,9 +208,6 @@ async function renderHome() {
       <span><i class="seg-bad"></i>falsch</span><span><i style="background:var(--seg-new)"></i>neu</span>
     </div>
 
-    <h2>Fragenkataloge</h2>
-    <div class="stack">${catalogHtml}</div>
-
     <h2>Modus</h2>
     <div class="modes">${modeHtml}</div>
 
@@ -218,7 +217,12 @@ async function renderHome() {
         <select class="btn" id="count">${[10, 15, 20, 30, 50].map((n) => `<option ${n === count ? 'selected' : ''}>${n}</option>`).join('')}</select></label>` : ''}
       <span style="flex:1"></span>
       <button type="button" class="btn link" id="reset">Fortschritt zurücksetzen</button>
-    </div>`;
+    </div>
+
+    <details class="catalog-picker" id="catalog-picker"${catalogsExpanded ? ' open' : ''}>
+      <summary>Fragenkataloge <span class="muted small">${sel.length} von ${catalogs.length} ausgewählt</span></summary>
+      <div class="catalog-list">${catalogHtml}</div>
+    </details>`;
 
   app.querySelectorAll('[data-catalog]').forEach((el) =>
     el.addEventListener('change', () => {
@@ -436,5 +440,19 @@ document.getElementById('home-link').addEventListener('click', () => {
   if (session && Object.keys(session.firstTry).length && !confirm('Runde abbrechen? Bisherige Antworten bleiben gespeichert.')) return;
   renderHome();
 });
+
+const disclaimer = document.getElementById('disclaimer');
+let disclaimerSeen = false;
+try {
+  disclaimerSeen = localStorage.getItem(DISCLAIMER_KEY) === 'seen';
+} catch {}
+if (!disclaimerSeen) {
+  disclaimer.addEventListener('close', () => {
+    try {
+      localStorage.setItem(DISCLAIMER_KEY, 'seen');
+    } catch {}
+  }, { once: true });
+  disclaimer.showModal();
+}
 
 renderHome();

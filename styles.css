@@ -48,13 +48,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 .bar {
   position: sticky; top: 0; z-index: 2;
-  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .85rem;
   padding: .75rem 1.25rem;
   background: color-mix(in srgb, var(--bg) 88%, transparent);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
 }
 .brand { background: none; border: 0; padding: 0; font-weight: 650; font-size: 1.05rem; }
+.bar-links { display: flex; gap: .75rem; margin-left: auto; font-size: .9rem; }
+.bar-links a { color: var(--accent); text-underline-offset: .2em; }
 .bar-info { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
 
 main { max-width: 760px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
@@ -72,7 +74,35 @@ h2 { font-size: 1.05rem; margin: 2rem 0 .75rem; }
 }
 .stack > * + * { margin-top: .75rem; }
 
+.disclaimer {
+  width: min(30rem, calc(100% - 2rem));
+  padding: 1.4rem;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.disclaimer::backdrop { background: rgb(0 0 0 / 55%); }
+.disclaimer h2 { margin: 0; font-size: 1.2rem; }
+.disclaimer p { margin: .65rem 0 1.15rem; }
+.disclaimer form { display: flex; justify-content: flex-end; }
+
 /* Katalogliste */
+.catalog-picker {
+  margin-top: 1.5rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.catalog-picker summary { cursor: pointer; padding: .65rem .85rem; font-weight: 600; }
+.catalog-picker summary span { margin-left: .35rem; font-weight: 400; }
+.catalog-list { padding: 0 .85rem; }
+.catalog-list .catalog {
+  padding: .5rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+}
 .catalog { display: grid; grid-template-columns: auto 1fr; gap: .25rem .85rem; align-items: start; }
 .catalog input { margin-top: .3rem; width: 1.1rem; height: 1.1rem; accent-color: var(--accent); }
 .catalog-title { font-weight: 600; }

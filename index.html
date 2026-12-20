@@ -10,8 +10,19 @@
   <header class="bar">
     <button class="brand" id="home-link" type="button">Prüfungstrainer</button>
     <span class="bar-info" id="bar-info"></span>
+    <nav class="bar-links" aria-label="Projektlinks">
+      <a href="https://github.com/Agreon/pruefungstrainer">GitHub</a>
+      <a href="https://agreon.de/">agreon.de</a>
+    </nav>
   </header>
   <main id="app" aria-live="polite"></main>
+  <dialog class="disclaimer" id="disclaimer" aria-labelledby="disclaimer-title" aria-describedby="disclaimer-text">
+    <h2 id="disclaimer-title">Hinweis zum Prüfungstrainer</h2>
+    <p id="disclaimer-text">Die Fragen und Lösungen dienen als Lernhilfe. Für ihre Richtigkeit und Vollständigkeit wird keine Gewähr übernommen. Für die Prüfung sind die offiziellen Lehrmaterialien maßgeblich.</p>
+    <form method="dialog">
+      <button class="btn primary" type="submit" autofocus>Verstanden</button>
+    </form>
+  </dialog>
   <script src="app.js"></script>
 </body>
 </html>
