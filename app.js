@@ -222,6 +222,21 @@ async function renderHome() {
     <details class="catalog-picker" id="catalog-picker"${catalogsExpanded ? ' open' : ''}>
       <summary>Fragenkataloge <span class="muted small">${sel.length} von ${catalogs.length} ausgewählt</span></summary>
       <div class="catalog-list">${catalogHtml}</div>
+    </details>
+
+    <details class="install-help">
+      <summary>Als App auf dem Handy installieren</summary>
+      <h2>iPhone · Safari</h2>
+      <ol>
+        <li>Öffne diese Seite in Safari und tippe auf <strong>Teilen</strong>.</li>
+        <li>Tippe auf <strong>Zu Home-Bildschirm hinzufügen</strong>.</li>
+        <li>Aktiviere <strong>Als Web-App öffnen</strong>, falls der Schalter angezeigt wird, und tippe auf <strong>Hinzufügen</strong>.</li>
+      </ol>
+      <h2>Android · Chrome</h2>
+      <ol>
+        <li>Öffne diese Seite in Chrome und tippe auf das <strong>Dreipunkt-Menü</strong>.</li>
+        <li>Wähle die Option zum Installieren oder Hinzufügen zum Startbildschirm und bestätige mit <strong>Installieren</strong>.</li>
+      </ol>
     </details>`;
 
   app.querySelectorAll('[data-catalog]').forEach((el) =>

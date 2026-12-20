@@ -10,7 +10,10 @@ for (const catalog of catalogs) {
 
 const output = new URL('./dist/', import.meta.url);
 await mkdir(output, { recursive: true });
-for (const file of ['index.html', 'app.js', 'styles.css', 'favicon.svg']) {
+for (const file of [
+  'index.html', 'app.js', 'styles.css', 'favicon.svg',
+  'app.webmanifest', 'app-icon-180.png', 'app-icon-192.png', 'app-icon-512.png',
+]) {
   await copyFile(new URL(file, import.meta.url), new URL(file, output));
 }
 await writeFile(new URL('catalogs.json', output), JSON.stringify({ catalogs }));

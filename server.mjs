@@ -12,6 +12,10 @@ const assets = new Map([
   ['/styles.css', 'text/css; charset=utf-8'],
   ['/app.js', 'text/javascript; charset=utf-8'],
   ['/favicon.svg', 'image/svg+xml'],
+  ['/app.webmanifest', 'application/manifest+json; charset=utf-8'],
+  ['/app-icon-180.png', 'image/png'],
+  ['/app-icon-192.png', 'image/png'],
+  ['/app-icon-512.png', 'image/png'],
 ]);
 
 const server = http.createServer(async (req, res) => {

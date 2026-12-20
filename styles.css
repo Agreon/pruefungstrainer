@@ -88,6 +88,15 @@ h2 { font-size: 1.05rem; margin: 2rem 0 .75rem; }
 .disclaimer p { margin: .65rem 0 1.15rem; }
 .disclaimer form { display: flex; justify-content: flex-end; }
 
+.install-help { margin-top: 1rem; font-size: .9rem; }
+.install-help summary { color: var(--accent); cursor: pointer; font-weight: 600; }
+.install-help h2 { margin: .85rem 0 .25rem; font-size: .95rem; }
+.install-help ol { margin: 0; padding-left: 1.4rem; }
+.install-help li + li { margin-top: .2rem; }
+@media (display-mode: standalone) {
+  .install-help { display: none; }
+}
+
 /* Katalogliste */
 .catalog-picker {
   margin-top: 1.5rem;
