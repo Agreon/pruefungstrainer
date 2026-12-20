@@ -190,9 +190,6 @@ select.btn { padding: .4rem .6rem; color: var(--ink); margin-left: .4rem; }
 .feedback.ok { background: var(--ok-bg); }
 .feedback.bad { background: var(--bad-bg); }
 .feedback strong { display: block; margin-bottom: .2rem; }
-.answer-details { margin-top: .55rem; font-size: .875rem; }
-.answer-details summary { width: fit-content; color: var(--accent); cursor: pointer; font-weight: 600; }
-.source-list { margin: .4rem 0 0; padding-left: 1.2rem; color: var(--muted); overflow-wrap: anywhere; }
 .report-link { display: inline-block; margin-top: .6rem; padding: .35rem .7rem; color: var(--ink); text-decoration: none; }
 .report-link:hover { border-color: var(--accent); }
 

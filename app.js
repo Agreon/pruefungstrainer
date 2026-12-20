@@ -410,17 +410,12 @@ function check() {
     else if (correct.has(id)) el.classList.add(cur.multi ? 'missed' : 'correct');
     else if (cur.selected.has(id)) el.classList.add('wrong');
   });
-  const sources = Array.isArray(item.source) ? item.source : item.source ? [item.source] : [];
   const willRepeat = !ok && entry.repeat < MAX_REPEATS;
   app.querySelector('#after').innerHTML = `
     <div class="feedback ${ok ? 'ok' : 'bad'}">
       <strong>${ok ? 'Richtig!' : 'Leider falsch.'}${willRepeat ? ' <span class="small muted">Kommt in dieser Runde nochmal.</span>' : ''}</strong>
       ${item.explanation ? `<div>${esc(item.explanation)}</div>` : ''}
-      <details class="answer-details">
-        <summary>${sources.length === 1 ? 'Quelle und Fehler melden' : sources.length ? 'Quellen und Fehler melden' : 'Fehler melden'}</summary>
-        ${sources.length ? `<ul class="source-list">${sources.map((source) => `<li>${esc(source)}</li>`).join('')}</ul>` : ''}
-        <a class="btn report-link" href="${esc(errorReportUrl(entry))}">Fehler melden</a>
-      </details>
+      <a class="btn report-link" href="${esc(errorReportUrl(entry))}">Fehler melden</a>
     </div>`;
   const btn = app.querySelector('#action');
   btn.hidden = false;
@@ -457,7 +452,7 @@ function renderSummary() {
 
 document.addEventListener('keydown', (e) => {
   if (!session || !session.current || e.metaKey || e.ctrlKey || e.altKey) return;
-  if (e.target.closest?.('a, summary')) return;
+  if (e.target.closest?.('a')) return;
   const cur = session.current;
   const n = Number(e.key);
   if (n >= 1 && n <= cur.options.length && !cur.answered) {
