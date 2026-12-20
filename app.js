@@ -415,7 +415,7 @@ function check() {
     <div class="feedback ${ok ? 'ok' : 'bad'}">
       <strong>${ok ? 'Richtig!' : 'Leider falsch.'}${willRepeat ? ' <span class="small muted">Kommt in dieser Runde nochmal.</span>' : ''}</strong>
       ${item.explanation ? `<div>${esc(item.explanation)}</div>` : ''}
-      <a class="btn report-link" href="${esc(errorReportUrl(entry))}">Fehler melden</a>
+      <a class="report-link" href="${esc(errorReportUrl(entry))}">Fehler melden</a>
     </div>`;
   const btn = app.querySelector('#action');
   btn.hidden = false;
